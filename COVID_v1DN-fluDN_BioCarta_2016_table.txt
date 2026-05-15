@@ -1,0 +1,117 @@
+pathway	Overlap	p_value	adjusted_p_value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+Lck and Fyn tyrosine kinases in initiation of TCR Activation Homo sapiens h tcraPathway	13-Aug	6.88E-10	7.98E-08	0	0	52.6020339	1109.785848	ZAP70;CD4;LCK;CD3G;FYN;CD247;CD3E;CD3D
+The Co-Stimulatory Signal During T-cell Activation Homo sapiens h ctla4Pathway	20-Aug	5.59E-08	3.24E-06	0	0	21.90960452	365.881588	CD86;ITK;LCK;CD28;CD3G;CD247;CD3E;CD3D
+Role of MEF2D in T-cell Apoptosis Homo sapiens h mef2dPathway	30-Sep	1.47E-07	5.67E-06	0	0	14.10211011	221.8914132	ZAP70;CD4;LCK;CD3G;FYN;NFATC1;CD247;CD3E;CD3D
+Activation of Csk by cAMP-dependent Protein Kinase Inhibits Signaling through the T Cell Receptor Homo sapiens h CSKPathway	Sep-43	4.09E-06	1.19E-04	0	0	8.70428443	107.9979341	ZAP70;CD4;LCK;CD3G;ADRB2;CD247;CD3E;CD3D;PRKACB
+T Cell Receptor Signaling Pathway Homo sapiens h tcrPathway	Sep-55	3.35E-05	6.68E-04	0	0	6.429615413	66.25092137	ZAP70;CD4;LCK;CD3G;FYN;NFATC1;CD247;CD3E;CD3D
+Ras-Independent pathway in NK cell-mediated cytotoxicity Homo sapiens h nkcellsPathway	22-Jun	3.45E-05	6.68E-04	0	0	12.27998311	126.1581832	CD2;KLRC3;KLRC4;CD28;KLRD1;KLRC1
+Stathmin and breast cancer resistance to antimicrotubule agents Homo sapiens h stathminPathway	24-May	6.23E-04	0.010325154	0	0	8.60166859	63.487645	CD2;CAMK2D;CAMK4;CD247;PRKACB
+Keratinocyte Differentiation Homo sapiens h keratinocytePathway	Jul-53	9.64E-04	0.01397893	0	0	4.983888766	34.60988153	PRKCH;BCL2;FASLG;PRKCQ;TRAF1;ETS1;BIRC3
+GATA3 participate in activating the Th2 cytokine genes expression Homo sapiens h GATA3pathway	19-Apr	0.002144113	0.027635232	0	0	8.703479237	53.48313603	MAF;NFATC1;GATA3;PRKACB
+Induction of apoptosis through DR3 and DR4/5 Death Receptors  Homo sapiens h deathPathway	23-Apr	0.004456366	0.050431385	0	0	6.869750133	37.18885394	TNFSF12;TNFRSF10B;TNFRSF25;MAP3K14
+Granzyme A mediated Apoptosis Pathway Homo sapiens h setPathway	12-Mar	0.004782287	0.050431385	0	0	10.86442577	58.04685054	GZMA;PRF1;GZMB
+IL-7 Signal Transduction Homo sapiens h il7Pathway	15-Mar	0.009252789	0.089443627	0	0	8.147058824	38.15129358	LCK;BCL2;FYN
+IL-2 Receptor Beta Chain in T cell Activation Homo sapiens h il2rbPathway	May-49	0.015173293	0.135392463	0	0	3.709566151	15.53647328	MYC;IL2RB;BCL2;FASLG;IKZF3
+TSP-1 Induced Apoptosis in Microvascular Endothelial Cell  Homo sapiens h tsp1Pathway	7-Feb	0.016962691	0.14054801	0	0	13.01812081	53.07148084	GZMA;FYN
+HIV-1 Nef: negative effector of Fas and TNF Homo sapiens h HivnefPathway	May-53	0.020732973	0.150509041	0	0	3.399732996	13.17746683	BCL2;FASLG;TRAF1;MAP3K14;BIRC3
+Regulation of PGC-1a Homo sapiens h pgc1aPathway	20-Mar	0.020759868	0.150509041	0	0	5.749382106	22.277324	CAMK2D;MEF2C;CAMK4
+Ca++/ Calmodulin-dependent Protein Kinase Activation Homo sapiens h CaCaMPathway	8-Feb	0.02217323	0.15129969	0	0	10.84787472	41.31813975	CAMK2D;CAMK4
+MAPKinase Signaling Pathway Homo sapiens h mapkPathway	May-56	0.025675842	0.16546654	0	0	3.19925272	11.71631838	MAP4K1;MEF2C;MYC;MAP3K14;MAP3K4
+Cycling of Ran in nucleocytoplasmic transport Homo sapiens h ranPathway	9-Feb	0.027950609	0.166802453	0	0	9.297698945	33.26080984	NUP210;NUP62
+Eicosanoid Metabolism Homo sapiens h eicosanoidPathway	23-Mar	0.030196996	0.166802453	0	0	4.886218487	17.10182743	PTGER4;EPHX2;PLCB1
+Caspase Cascade in Apoptosis Homo sapiens h caspasePathway	23-Mar	0.030196996	0.166802453	0	0	4.886218487	17.10182743	PRF1;GZMB;BIRC3
+TNFR2 Signaling Pathway Homo sapiens h tnfr2Pathway	12-Feb	0.048308258	0.232202126	0	0	6.50738255	19.7183632	TRAF1;MAP3K14
+Phospholipase C-epsilon pathway Homo sapiens h plcePathway	12-Feb	0.048308258	0.232202126	0	0	6.50738255	19.7183632	ADRB2;PRKACB
+Mechanism of Protein Import into the Nucleus Homo sapiens h npcPathway	12-Feb	0.048308258	0.232202126	0	0	6.50738255	19.7183632	NUP210;NUP62
+Visual Signal Transduction Homo sapiens h rhodopsinPathway	13-Feb	0.055986111	0.232202126	0	0	5.915497254	17.05231786	GNGT2;ARRB1
+Role of Mitochondria in Apoptotic Signaling Homo sapiens h mitochondriaPathway	13-Feb	0.055986111	0.232202126	0	0	5.915497254	17.05231786	BCL2;BIRC3
+Attenuation of GPCR Signaling Homo sapiens h agpcrPathway	13-Feb	0.055986111	0.232202126	0	0	5.915497254	17.05231786	ARRB1;PRKACB
+Stress Induction of HSP Regulation Homo sapiens h hsp27Pathway	14-Feb	0.064055759	0.232202126	0	0	5.422259508	14.90037641	BCL2;FASLG
+IL 2 signaling pathway Homo sapiens h il2Pathway	14-Feb	0.064055759	0.232202126	0	0	5.422259508	14.90037641	LCK;IL2RB
+Transcription Regulation by Methyltransferase of CARM1 Homo sapiens h carm1Pathway	14-Feb	0.064055759	0.232202126	0	0	5.422259508	14.90037641	BCL2;PRKACB
+AKAP95 role in mitosis and chromosome dynamics Homo sapiens h akap95Pathway	14-Feb	0.064055759	0.232202126	0	0	5.422259508	14.90037641	AKAP8;PRKACB
+Sumoylation by RanBP2 Regulates Transcriptional Repression Homo sapiens h ranbp2Pathway	14-Feb	0.064055759	0.232202126	0	0	5.422259508	14.90037641	NUP210;NUP62
+"Telomeres, Telomerase, Cellular Aging, and  Immortality Homo sapiens h telPathway"	15-Feb	0.072486996	0.254802772	0	0	5.004904491	13.13461162	MYC;BCL2
+Cadmium induces DNA synthesis and proliferation in macrophages Homo sapiens h cdMacPathway	16-Feb	0.081251066	0.277209518	0	0	4.64717162	11.66538291	MYC;PLCB1
+Cystic fibrosis transmembrane conductance regulator (CFTR) and beta 2 adrenergic receptor (b2AR) pathway Homo sapiens h cftrPathway	20-Feb	0.119108075	0.394758192	0	0	3.613721104	7.68900113	ADRB2;PRKACB
+Control of skeletal myogenesis by HDAC and calcium/calmodulin-dependent kinase (CaMK) Homo sapiens h hdacPathway	21-Feb	0.129151714	0.413682534	0	0	3.42334864	7.006798691	MEF2C;NFATC1
+Inhibition of Cellular Proliferation by Gleevec Homo sapiens h gleevecpathway	22-Feb	0.13938294	0.413682534	0	0	3.252013423	6.40819056	MYC;BCL2
+Phospholipase C Signaling Pathway Homo sapiens h plcPathway	5-Jan	0.140836123	0.413682534	0	0	8.123115578	15.92259255	PLCB1
+NFAT and Hypertrophy of the heart Homo sapiens h nfatPathway	Mar-44	0.143857045	0.413682534	0	0	2.380938717	4.616485925	MEF2C;CAMK4;NFATC1
+CTCF: First Multivalent Nuclear Factor Homo sapiens h ctcfPathway	23-Feb	0.149781607	0.413682534	0	0	3.096995845	5.879885077	CD79A;MYC
+Regulation of BAD phosphorylation Homo sapiens h badPathway	23-Feb	0.149781607	0.413682534	0	0	3.096995845	5.879885077	BCL2;PRKACB
+Tumor Suppressor Arf Inhibits Ribosomal Biogenesis Homo sapiens h arfPathway	23-Feb	0.149781607	0.413682534	0	0	3.096995845	5.879885077	MYC;POLR1C
+Regulation of ck1/cdk5 by type 1 glutamate receptors Homo sapiens h ck1Pathway	24-Feb	0.160328603	0.43251437	0	0	2.956070775	5.411175656	PLCB1;PRKACB
+Signaling Pathway from G-Protein Families Homo sapiens h gpcrPathway	26-Feb	0.181796036	0.470104865	0	0	2.709451902	4.619262993	NFATC1;PRKACB
+Transcription factor CREB and its extracellular signals Homo sapiens h crebPathway	27-Feb	0.192683032	0.470104865	0	0	2.600939597	4.282990021	CAMK2D;PRKACB
+Beta-arrestins in GPCR Desensitization Homo sapiens h bArrestinPathway	28-Feb	0.203651393	0.470104865	0	0	2.500774393	3.979596339	ARRB1;ADRB2
+"Activation of cAMP-dependent protein kinase, PKA Homo sapiens h gsPathway"	Feb-29	0.214686552	0.470104865	0	0	2.408028834	3.704935888	ADRB2;PRKACB
+Inhibition of Matrix Metalloproteinases Homo sapiens h reckPathway	8-Jan	0.215643448	0.470104865	0	0	4.641062455	7.119988217	RECK
+TACI and BCMA stimulation of B cell immune responses Homo sapiens h tall1Pathway	8-Jan	0.215643448	0.470104865	0	0	4.641062455	7.119988217	TRAF5
+RNA polymerase III transcription Homo sapiens h RNApol3Pathway	8-Jan	0.215643448	0.470104865	0	0	4.641062455	7.119988217	BRF1
+Signal Dependent Regulation of Myogenesis by Corepressor MITR Homo sapiens h MITRPathway	8-Jan	0.215643448	0.470104865	0	0	4.641062455	7.119988217	MEF2C
+Role of Parkin in Ubiquitin-Proteasomal Pathway Homo sapiens h parkinPathway	8-Jan	0.215643448	0.470104865	0	0	4.641062455	7.119988217	UBE2G2
+p38 MAPK Signaling Pathway  Homo sapiens h p38mapkPathway	Feb-30	0.225774736	0.470104865	0	0	2.321907958	3.455504099	MEF2C;MYC
+fMLP induced chemokine gene expression in HMC-1 cells Homo sapiens h fMLPpathway	Feb-30	0.225774736	0.470104865	0	0	2.321907958	3.455504099	NFATC1;PLCB1
+Role of Beta-arrestins in the activation and targeting of MAP kinases Homo sapiens h barr-mapkPathway	Feb-30	0.225774736	0.470104865	0	0	2.321907958	3.455504099	ARRB1;ADRB2
+BCR Signaling Pathway Homo sapiens h bcrPathway	Feb-31	0.236902937	0.470104865	0	0	2.241726452	3.228320954	CD79A;NFATC1
+NO2-dependent IL 12 Pathway in NK cells Homo sapiens h no2il12Pathway	9-Jan	0.239105061	0.470104865	0	0	4.060720268	5.810290688	STAT4
+CD40L Signaling Pathway Homo sapiens h cd40Pathway	9-Jan	0.239105061	0.470104865	0	0	4.060720268	5.810290688	CD40LG
+SODD/TNFR1 Signaling Pathway Homo sapiens h soddPathway	9-Jan	0.239105061	0.470104865	0	0	4.060720268	5.810290688	BIRC3
+Ceramide Signaling Pathway Homo sapiens h ceramidePathway	Feb-33	0.259230955	0.477360583	0	0	2.096882442	2.830866567	BCL2;BIRC3
+Bioactive Peptide Induced Signaling Pathway Homo sapiens h biopeptidesPathway	Feb-33	0.259230955	0.477360583	0	0	2.096882442	2.830866567	CAMK2D;FYN
+Integrin Signaling Pathway Homo sapiens h integrinPathway	Feb-33	0.259230955	0.477360583	0	0	2.096882442	2.830866567	NOLC1;FYN
+Overview of telomerase protein component gene hTert Transcriptional Regulation  Homo sapiens h tertpathway	10-Jan	0.261866029	0.477360583	0	0	3.609343011	4.83623899	MYC
+Roles of Beta-arrestin-dependent Recruitment of Src Kinases in GPCR Signaling Homo sapiens h bArrestin-srcPathway	Feb-34	0.270408266	0.477360583	0	0	2.03125	2.656514178	ARRB1;ADRB2
+Toll-Like Receptor Pathway Homo sapiens h tollPathway	Feb-35	0.281580522	0.477360583	0	0	1.969595282	2.49614063	TLR7;MAP3K14
+IL22 Soluble Receptor Signaling Pathway  Homo sapiens h il22bppathway	11-Jan	0.283947243	0.477360583	0	0	3.248241206	4.089427907	IL10RA
+Apoptotic DNA fragmentation and tissue homeostasis Homo sapiens h DNAfragmentPathway	11-Jan	0.283947243	0.477360583	0	0	3.248241206	4.089427907	GZMB
+Rho-Selective Guanine Exchange Factor AKAP13 Mediates Stress Fiber Formation Homo sapiens h akap13Pathway	11-Jan	0.283947243	0.477360583	0	0	3.248241206	4.089427907	PRKACB
+Activation of PKC through G-protein coupled receptors Homo sapiens h pkcPathway	11-Jan	0.283947243	0.477360583	0	0	3.248241206	4.089427907	PLCB1
+CARM1 and Regulation of the Estrogen Receptor Homo sapiens h carm-erPathway	12-Jan	0.30536897	0.491983341	0	0	2.952794274	3.502706424	MEF2C
+Antigen Processing and Presentation Homo sapiens h mhcPathway	12-Jan	0.30536897	0.491983341	0	0	2.952794274	3.502706424	CD74
+Protein Kinase A at the Centrosome Homo sapiens h akapCentrosomePathway	12-Jan	0.30536897	0.491983341	0	0	2.952794274	3.502706424	PRKACB
+IL-10 Anti-inflammatory Signaling Pathway Homo sapiens h il10Pathway	13-Jan	0.326150875	0.49780923	0	0	2.706588498	3.032448756	IL10RA
+Melanocyte Development and Pigmentation Pathway Homo sapiens h melanocytepathway	13-Jan	0.326150875	0.49780923	0	0	2.706588498	3.032448756	BCL2
+Effects of calcineurin in Keratinocyte Differentiation Homo sapiens h calcineurinPathway	13-Jan	0.326150875	0.49780923	0	0	2.706588498	3.032448756	NFATC1
+p53 Signaling Pathway Homo sapiens h p53Pathway	13-Jan	0.326150875	0.49780923	0	0	2.706588498	3.032448756	BCL2
+ChREBP regulation by carbohydrates and cAMP Homo sapiens h chrebpPathway	Feb-40	0.337047149	0.507759341	0	0	1.709996468	1.85967665	ADRB2;PRKACB
+Apoptotic Signaling in Response to DNA Damage Homo sapiens h chemicalPathway	14-Jan	0.346312036	0.508508813	0	0	2.498260533	2.649193122	BCL2
+The PRC2 Complex Sets Long-term Gene Silencing Through Modification of Histone Tails Homo sapiens h prc2Pathway	14-Jan	0.346312036	0.508508813	0	0	2.498260533	2.649193122	RBBP4
+IL12 and Stat4 Dependent Signaling Pathway in Th1 Development Homo sapiens h IL12Pathway	15-Jan	0.365870965	0.51757356	0	0	2.319693707	2.332393014	STAT4
+PTEN dependent cell cycle arrest and apoptosis Homo sapiens h ptenPathway	15-Jan	0.365870965	0.51757356	0	0	2.319693707	2.332393014	FASLG
+Repression of Pain Sensation by the Transcriptional Regulator DREAM Homo sapiens h dreampathway	15-Jan	0.365870965	0.51757356	0	0	2.319693707	2.332393014	PRKACB
+"Endocytotic role of NDK, Phosphins and Dynamin Homo sapiens h ndkDynaminPathway"	16-Jan	0.384845621	0.537856531	0	0	2.16493579	2.067325348	BIN1
+TNFR1 Signaling Pathway Homo sapiens h tnfr1Pathway	17-Jan	0.403253431	0.543923232	0	0	2.029522613	1.843192252	BIRC3
+Aspirin Blocks Signaling Pathway Involved in Platelet Activation Homo sapiens h sppaPathway	17-Jan	0.403253431	0.543923232	0	0	2.029522613	1.843192252	PLCB1
+Role of nicotinic acetylcholine receptors in the regulation of apoptosis Homo sapiens h achPathway	17-Jan	0.403253431	0.543923232	0	0	2.029522613	1.843192252	FASLG
+AKT Signaling Pathway Homo sapiens h aktPathway	18-Jan	0.421111299	0.548864165	0	0	1.910040398	1.651913932	FASLG
+Prion Pathway Homo sapiens h prionPathway	18-Jan	0.421111299	0.548864165	0	0	1.910040398	1.651913932	BCL2
+METS affect on Macrophage Differentiation Homo sapiens h etsPathway	18-Jan	0.421111299	0.548864165	0	0	1.910040398	1.651913932	ETS1
+Role of MAL in Rho-Mediated Activation of SRF Homo sapiens h malPathway	19-Jan	0.43843563	0.552810142	0	0	1.803833985	1.487337376	MAL
+Nitric Oxide Signaling Pathway Homo sapiens h nos1Pathway	19-Jan	0.43843563	0.552810142	0	0	1.803833985	1.487337376	PRKACB
+ER?associated degradation (ERAD) Pathway Homo sapiens h eradPathway	19-Jan	0.43843563	0.552810142	0	0	1.803833985	1.487337376	MAN1C1
+TGF beta signaling pathway Homo sapiens h tgfbPathway	20-Jan	0.455242337	0.561788416	0	0	1.708807194	1.344703772	SMAD3
+FAS signaling pathway ( CD95 ) Homo sapiens h fasPathway	20-Jan	0.455242337	0.561788416	0	0	1.708807194	1.344703772	FASLG
+Mechanism of Gene Regulation by Peroxisome Proliferators via PPARa Homo sapiens h pparaPathway	Feb-52	0.463336719	0.563911711	0	0	1.298791946	0.999162247	MYC;PRKACB
+Phosphoinositides and their downstream targets. Homo sapiens h ptdinsPathway	21-Jan	0.471546862	0.563911711	0	0	1.623283082	1.220281619	VAV2
+PKC-catalyzed phosphorylation of inhibitory phosphoprotein of myosin phosphatase Homo sapiens h myosinPathway	21-Jan	0.471546862	0.563911711	0	0	1.623283082	1.220281619	PLCB1
+Erk1/Erk2 Mapk Signaling pathway Homo sapiens h erkPathway	22-Jan	0.487364184	0.576880055	0	0	1.545904124	1.111108732	MYC
+CCR3 signaling in Eosinophils Homo sapiens h CCR3Pathway	23-Jan	0.50270884	0.583142254	0	0	1.475559616	1.014807456	PLCB1
+How Progesterone Initiates the Oocyte Maturation Homo sapiens h mPRPathway	23-Jan	0.50270884	0.583142254	0	0	1.475559616	1.014807456	PRKACB
+Corticosteroids and cardioprotection Homo sapiens h gcrPathway	25-Jan	0.532036135	0.611051403	0	0	1.352456728	0.853459526	ADRB2
+Role of Erk5 in Neuronal Survival Homo sapiens h erk5Pathway	26-Jan	0.546045731	0.612432501	0	0	1.298291457	0.785534558	MEF2C
+Cell Cycle: G1/S Check Point  Homo sapiens h g1Pathway	26-Jan	0.546045731	0.612432501	0	0	1.298291457	0.785534558	SMAD3
+ALK in cardiac myocytes Homo sapiens h alkPathway	27-Jan	0.559636595	0.612432501	0	0	1.248292746	0.724593548	MEF2C
+Thrombin signaling and protease-activated receptors Homo sapiens h Par1Pathway	27-Jan	0.559636595	0.612432501	0	0	1.248292746	0.724593548	PLCB1
+Multi-step Regulation of Transcription by Pitx2 Homo sapiens h pitx2Pathway	27-Jan	0.559636595	0.612432501	0	0	1.248292746	0.724593548	LEF1
+Role of ERBB2 in Signal Transduction and Oncology Homo sapiens h her2Pathway	28-Jan	0.572821224	0.621002448	0	0	1.201997643	0.669730983	ERBB2
+NFkB activation by Nontypeable Hemophilus influenzae Homo sapiens h nthiPathway	29-Jan	0.585611739	0.628990386	0	0	1.159009332	0.620183889	SMAD3
+mCalpain and friends in Cell motility Homo sapiens h mCalpainPathway	30-Jan	0.598019903	0.63063917	0	0	1.118985733	0.575305527	PRKACB
+WNT Signaling Pathway Homo sapiens h wntPathway	30-Jan	0.598019903	0.63063917	0	0	1.118985733	0.575305527	MYC
+Role of EGF Receptor Transactivation by GPCRs in Cardiac Hypertrophy Homo sapiens h cardiacegfPathway	Jan-33	0.633062705	0.661579043	0	0	1.013923786	0.463551558	MYC
+Angiotensin II mediated activation of JNK Pathway via Pyk2 dependent signaling Homo sapiens h At1rPathway	Jan-34	0.644052224	0.667054089	0	0	0.983148064	0.432561024	MEF2C
+Trefoil Factors Initiate  Mucosal Healing Homo sapiens h tffPathway	Jan-36	0.665055283	0.682711618	0	0	0.926872458	0.378057474	ERBB2
+Inactivation of Gsk3 by AKT causes accumulation of b-catenin in Alveolar Macrophages Homo sapiens h gsk3Pathway	Jan-39	0.69426273	0.706442777	0	0	0.853566076	0.311470373	LEF1
+Actions of Nitric Oxide in the Heart Homo sapiens h no1Pathway	Jan-42	0.720927135	0.727196067	0	0	0.790987458	0.258824707	PRKACB
+Ion Channels and Their Functional Role in Vascular Endothelium Homo sapiens h raccPathway	Jan-45	0.74526958	0.74526958	0	0	0.736942287	0.216667867	ADRB2
