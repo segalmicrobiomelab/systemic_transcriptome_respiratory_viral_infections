@@ -1,0 +1,3166 @@
+,Pathways,z.score,NegLog.p.value,cohort,which_week
+1,Neutrophil degranulation,2.77,27.3,NYU,week1
+2,Cell Cycle Checkpoints,-5.571,12.6,NYU,week1
+3,Interferon alpha/beta signaling,4.264,10.1,NYU,week1
+4,Nucleosome assembly,-3.153,9.3,NYU,week1
+5,Activation of the pre-replicative complex,-3.742,8.71,NYU,week1
+6,Cell Cycle Control of Chromosomal Replication,-3.873,7.29,NYU,week1
+7,RHO GTPase cycle,0.137,6.65,NYU,week1
+8,DNA Replication Pre-Initiation,-2.4,6.64,NYU,week1
+9,Synthesis of DNA,-3.545,6.63,NYU,week1
+10,Major pathway of rRNA processing in the nucleolus and cytosol,-5.385,6.32,NYU,week1
+11,Mitotic Metaphase and Anaphase,-4.352,5.99,NYU,week1
+12,HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA),-2.4,5.94,NYU,week1
+13,RHO GTPases Activate Formins,-3.545,5.55,NYU,week1
+14,Kinetochore Metaphase Signaling Pathway,-1.387,5.41,NYU,week1
+15,Mitotic Prometaphase,-4.914,4.99,NYU,week1
+16,Mitochondrial protein import,-3.742,4.97,NYU,week1
+17,IL-8 Signaling,3.411,4.87,NYU,week1
+18,Meiotic recombination,-1.732,4.85,NYU,week1
+19,Generic Transcription Pathway,-5.898,4.78,NYU,week1
+20,rRNA modification in the nucleus and cytosol,-3.742,4.66,NYU,week1
+21,Interferon Signaling,2.236,4.62,NYU,week1
+22,Natural Killer Cell Signaling,-0.218,4.58,NYU,week1
+23,Telomere Maintenance,-1,4.54,NYU,week1
+24,Mitotic Prophase,-3.153,4.24,NYU,week1
+25,Protein Ubiquitination Pathway,-2.191,4.06,NYU,week1
+26,PRC2 methylates histones and DNA,-1.667,4.03,NYU,week1
+27,Th2 Pathway,0,3.97,NYU,week1
+28,Th1 and Th2 Activation Pathway,NA,3.91,NYU,week1
+29,Neutrophil Extracellular Trap Signaling Pathway,-2.197,3.9,NYU,week1
+30,Mitotic G1 phase and G1/S transition,1.606,3.89,NYU,week1
+31,Sirtuin Signaling Pathway,0.688,3.87,NYU,week1
+32,Response of EIF2AK4 (GCN2) to amino acid deficiency,-3.5,3.75,NYU,week1
+33,ISG15 antiviral mechanism,-0.832,3.7,NYU,week1
+34,RAN Signaling,-1.342,3.67,NYU,week1
+35,RNA Polymerase II Transcription,-2.683,3.6,NYU,week1
+36,Interferon gamma signaling,2.84,3.49,NYU,week1
+37,Mitochondrial protein degradation,-3.357,3.49,NYU,week1
+38,Oxidative Stress Induced Senescence,-0.832,3.47,NYU,week1
+39,PKR-mediated signaling,-0.832,3.46,NYU,week1
+40,Processing of Capped Intron-Containing Pre-mRNA,-4.49,3.46,NYU,week1
+41,Protein Kinase A Signaling,1.134,3.42,NYU,week1
+42,Activation of gene expression by SREBF (SREBP),-2.121,3.38,NYU,week1
+43,RHO GTPases activate CIT,0.816,3.37,NYU,week1
+44,Transcriptional regulation of granulopoiesis,-1.265,3.37,NYU,week1
+45,G alpha (12/13) signalling events,0.832,3.35,NYU,week1
+46,RHOA Signaling,1.807,3.33,NYU,week1
+47,Chromatin organization,-3.024,3.32,NYU,week1
+48,Unfolded protein response,0,3.22,NYU,week1
+49,Eukaryotic Translation Initiation,-4.359,3.17,NYU,week1
+50,Senescence-Associated Secretory Phenotype (SASP),-0.577,3.13,NYU,week1
+51,HIF1Œ± Signaling,0.894,3.12,NYU,week1
+52,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,-0.408,3.03,NYU,week1
+53,Interleukin-3# Interleukin-5 and GM-CSF signaling,1.897,3.03,NYU,week1
+54,OAS antiviral response,1,3.02,NYU,week1
+55,Fanconi Anemia Pathway,-2.828,3.01,NYU,week1
+56,Mitotic Roles of Polo-Like Kinase,-1.667,2.96,NYU,week1
+57,Mismatch Repair,-1.342,2.86,NYU,week1
+58,Role of BRCA1 in DNA Damage Response,-0.333,2.82,NYU,week1
+59,Gene Silencing by RNA,-2.138,2.77,NYU,week1
+60,Regulation of endogenous retroelements,-2.673,2.73,NYU,week1
+61,EPH-Ephrin signaling,2.496,2.73,NYU,week1
+62,Apoptotic execution phase,0.333,2.68,NYU,week1
+63,Nonsense-Mediated Decay (NMD),-3.873,2.67,NYU,week1
+64,Signaling by Rho Family GTPases,2.132,2.67,NYU,week1
+65,Smooth Muscle Contraction,0.707,2.64,NYU,week1
+66,Activation of anterior HOX genes in hindbrain during early embryogenesis,-0.577,2.64,NYU,week1
+67,Transcriptional Regulation by E2F6,2.646,2.64,NYU,week1
+68,Sheddase Signaling Pathway,0,2.61,NYU,week1
+69,Pyrimidine Deoxyribonucleotides De Novo Biosynthesis I,-1.342,2.59,NYU,week1
+70,UFMylation Signaling Pathway,-1.414,2.58,NYU,week1
+71,GPVI-mediated activation cascade,1.89,2.56,NYU,week1
+72,Senescence Pathway,0.816,2.55,NYU,week1
+73,Glucocorticoid Receptor Signaling,NA,2.5,NYU,week1
+74,RHO GTPases Activate ROCKs,2.236,2.5,NYU,week1
+75,Mismatch Repair in Eukaryotes,-2.236,2.5,NYU,week1
+76,Regulation of mitotic cell cycle,-2.309,2.47,NYU,week1
+77,Metabolism of non-coding RNA,-3,2.45,NYU,week1
+78,SUMOylation of DNA replication proteins,-2.828,2.45,NYU,week1
+79,ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,-1.134,2.42,NYU,week1
+80,Ribonucleotide Reductase Signaling Pathway,-0.5,2.42,NYU,week1
+81,Cellular response to heat stress,-0.707,2.41,NYU,week1
+82,Asparagine N-linked glycosylation,-1.807,2.4,NYU,week1
+83,Interleukin-2 family signaling,0.707,2.39,NYU,week1
+84,Resolution of Abasic Sites (AP sites),-1.89,2.35,NYU,week1
+85,SIRT1 negatively regulates rRNA expression,-0.816,2.34,NYU,week1
+86,Class I MHC mediated antigen processing and presentation,-2.058,2.33,NYU,week1
+87,NER (Nucleotide Excision Repair# Enhanced Pathway),-1,2.31,NYU,week1
+88,Branched-chain amino acid catabolism,-1.342,2.29,NYU,week1
+89,Pathogen Induced Cytokine Storm Signaling Pathway,1.732,2.28,NYU,week1
+90,Nonhomologous End-Joining (NHEJ),-1.414,2.28,NYU,week1
+91,TP53 Regulates Transcription of Cell Cycle Genes,-2.828,2.28,NYU,week1
+92,Signaling by ROBO receptors,1,2.26,NYU,week1
+93,Protein ubiquitination,0,2.26,NYU,week1
+94,Signaling by TGFBR3,0.707,2.22,NYU,week1
+95,Transcriptional Regulation by VENTX,-1.134,2.22,NYU,week1
+96,Assembly of RNA Polymerase II Complex,-0.707,2.17,NYU,week1
+97,Coronavirus Pathogenesis Pathway,2.357,2.14,NYU,week1
+98,EIF2 Signaling,-1.941,2.14,NYU,week1
+99,Chromatin modifications during the maternal to zygotic transition (MZT),0,2.12,NYU,week1
+100,Eukaryotic Translation Elongation,-3.742,2.1,NYU,week1
+101,Semaphorin interactions,1.667,2.06,NYU,week1
+102,Androgen Signaling,2,2.05,NYU,week1
+103,ATM Signaling,-1.897,2.02,NYU,week1
+104,Histone Modification Signaling Pathway,-2.041,2.01,NYU,week1
+105,Hereditary Breast Cancer Signaling,0,2,NYU,week1
+106,Pre-NOTCH Expression and Processing,0.333,2,NYU,week1
+107,Opioid Signalling,0.333,1.95,NYU,week1
+108,Pathogenesis of Multiple Sclerosis,NA,1.95,NYU,week1
+109,Leucine Degradation I,NA,1.95,NYU,week1
+110,DNA Damage/Telomere Stress Induced Senescence,-1.414,1.93,NYU,week1
+111,CXCR4 Signaling,3.742,1.93,NYU,week1
+112,Leukocyte Extravasation Signaling,0.471,1.92,NYU,week1
+113,Protein methylation,-2,1.9,NYU,week1
+114,DNA damage-induced 14-3-3œÉ Signaling,-1.342,1.89,NYU,week1
+115,DNA methylation,-0.447,1.88,NYU,week1
+116,Chemokine Signaling,1.667,1.85,NYU,week1
+117,Role of CHK Proteins in Cell Cycle Checkpoint Control,0.447,1.84,NYU,week1
+118,Epithelial Adherens Junction Signaling,1.604,1.82,NYU,week1
+119,TP53 Regulates Transcription of DNA Repair Genes,-1.667,1.82,NYU,week1
+120,Costimulation by the CD28 family,-1.604,1.82,NYU,week1
+121,Cholesterol biosynthesis,-2.236,1.82,NYU,week1
+122,RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs),NA,1.81,NYU,week1
+123,Metabolism of water-soluble vitamins and cofactors,-2.53,1.81,NYU,week1
+124,Detoxification of Reactive Oxygen Species,-1.633,1.81,NYU,week1
+125,Fatty acyl-CoA biosynthesis,-2.449,1.81,NYU,week1
+126,Isoleucine Degradation I,NA,1.81,NYU,week1
+127,DNA Double Strand Break Response,-1.414,1.8,NYU,week1
+128,Selenoamino acid metabolism,-3.873,1.79,NYU,week1
+129,DNA Damage Bypass,-1.134,1.79,NYU,week1
+130,Cell surface interactions at the vascular wall,-1.789,1.77,NYU,week1
+131,Transcription from mitochondrial promoters,NA,1.76,NYU,week1
+132,tRNA Charging,-0.816,1.76,NYU,week1
+133,Immunogenic Cell Death Signaling Pathway,-0.707,1.76,NYU,week1
+134,Sulfur amino acid metabolism,-1.342,1.75,NYU,week1
+135,RHO GTPases activate PKNs,2.236,1.75,NYU,week1
+136,Activated PKN1 stimulates transcription of AR regulated genes KLK2 and KLK3,-0.447,1.75,NYU,week1
+137,Nucleotide Excision Repair,-1.732,1.74,NYU,week1
+138,RAR Activation,0.87,1.74,NYU,week1
+139,Necroptosis Signaling Pathway,-2.5,1.73,NYU,week1
+140,Superpathway of Geranylgeranyldiphosphate Biosynthesis I (via Mevalonate),NA,1.72,NYU,week1
+141,Interconversion of nucleotide di- and triphosphates,-2.236,1.69,NYU,week1
+142,L1CAM interactions,-1.941,1.69,NYU,week1
+143,RNA Polymerase I Transcription,-1.667,1.67,NYU,week1
+144,Salvage Pathways of Pyrimidine Ribonucleotides,1.508,1.67,NYU,week1
+145,mRNA 3 Prime End Processing Signaling Pathway,-0.302,1.66,NYU,week1
+146,NR1H2 and NR1H3-mediated signaling,-0.816,1.66,NYU,week1
+147,Cell Cycle: G2/M DNA Damage Checkpoint Regulation,1.633,1.66,NYU,week1
+148,Mitophagy,-2.449,1.65,NYU,week1
+149,RHOGDI Signaling,-2.138,1.65,NYU,week1
+150,Cohesin Chromatin Regulation Pathway,-3.153,1.65,NYU,week1
+151,Cyclophilin Signaling Pathway,-1.279,1.64,NYU,week1
+152,STAT3 Pathway,0.378,1.64,NYU,week1
+153,TCR signaling,-0.832,1.64,NYU,week1
+154,Thrombin Signaling,1.155,1.63,NYU,week1
+155,Activation of kainate receptors upon glutamate binding,0.447,1.63,NYU,week1
+156,mRNA Capping,-1.342,1.63,NYU,week1
+157,Superpathway of Cholesterol Biosynthesis,-2,1.63,NYU,week1
+158,Sumoylation Pathway,1,1.61,NYU,week1
+159,SRP-dependent cotranslational protein targeting to membrane,-3.742,1.57,NYU,week1
+160,Pyridoxal 5'-phosphate Salvage Pathway,1.414,1.57,NYU,week1
+161,Agranulocyte Adhesion and Diapedesis,NA,1.56,NYU,week1
+162,dTMP De Novo Biosynthesis,NA,1.56,NYU,week1
+163,RAB GEFs exchange GTP for GDP on RABs,0.632,1.56,NYU,week1
+164,Hypoxia Signaling in the Cardiovascular System,NA,1.54,NYU,week1
+165,Germ Cell-Sertoli Cell Junction Signaling,NA,1.54,NYU,week1
+166,IL-12 Signaling and Production in Macrophages,0.535,1.53,NYU,week1
+167,p75 NTR receptor-mediated signalling,0.258,1.52,NYU,week1
+168,G-protein beta:gamma signalling,1.342,1.52,NYU,week1
+169,Thrombin signalling through proteinase activated receptors (PARs),1.342,1.52,NYU,week1
+170,Vasopressin regulates renal water homeostasis via Aquaporins,0,1.51,NYU,week1
+171,ESR-mediated signaling,-0.632,1.5,NYU,week1
+172,Role of Hypercytokinemia/hyperchemokinemia in the Pathogenesis of Influenza,1.89,1.5,NYU,week1
+173,Meiotic synapsis,-1.134,1.5,NYU,week1
+174,Neddylation,-1.091,1.47,NYU,week1
+175,Signal amplification,0.447,1.47,NYU,week1
+176,tRNA Splicing,0,1.43,NYU,week1
+177,Folate Signaling Pathway,-1.342,1.42,NYU,week1
+178,Cardiac Hypertrophy Signaling (Enhanced),0.87,1.42,NYU,week1
+179,Granulocyte Adhesion and Diapedesis,NA,1.41,NYU,week1
+180,Eukaryotic Translation Termination,-3.464,1.41,NYU,week1
+181,Acetyl-CoA Biosynthesis I (Pyruvate Dehydrogenase Complex),NA,1.4,NYU,week1
+182,UDP-N-acetyl-D-glucosamine Biosynthesis II,NA,1.4,NYU,week1
+183,GM-CSF Signaling,1,1.4,NYU,week1
+184,RUNX1 regulates megakaryocyte differentiation and platelet function,1.134,1.39,NYU,week1
+185,SUMOylation of SUMOylation proteins,-2.236,1.37,NYU,week1
+186,Glioma Invasiveness Signaling,2.121,1.37,NYU,week1
+187,Interleukin-4 and Interleukin-13 signaling,0.302,1.35,NYU,week1
+188,Coronavirus Replication Pathway,NA,1.34,NYU,week1
+189,Role of PKR in Interferon Induction and Antiviral Response,2.53,1.34,NYU,week1
+190,Mitochondrial Dysfunction,1.569,1.33,NYU,week1
+191,Response of EIF2AK1 (HRI) to heme deficiency,NA,1.33,NYU,week1
+192,Mevalonate Pathway I,NA,1.33,NYU,week1
+193,Growth hormone receptor signaling,2,1.32,NYU,week1
+194,Complex III assembly,-2,1.32,NYU,week1
+195,Glucose metabolism,-1,1.31,NYU,week1
+196,IL-10 Signaling,0.277,1.3,NYU,week1
+197,Huntington's Disease Signaling,1.89,1.3,NYU,week1
+198,Gamma carboxylation# hypusinylation# hydroxylation# and arylsulfatase activation,-1.89,1.29,NYU,week1
+199,Actin Cytoskeleton Signaling,1,1.28,NYU,week1
+200,Gene and protein expression by JAK-STAT signaling after IL-12 stimulation,-1.342,1.28,NYU,week1
+201,Replacement of protamines by nucleosomes in the male pronucleus,1.342,1.28,NYU,week1
+202,Nucleotide Excision Repair Pathway,NA,1.28,NYU,week1
+203,Glycerophospholipid biosynthesis,-0.577,1.28,NYU,week1
+204,Estrogen-mediated S-phase Entry,-2,1.27,NYU,week1
+205,HER-2 Signaling in Breast Cancer,1.604,1.27,NYU,week1
+206,TYSND1 cleaves peroxisomal proteins,NA,1.27,NYU,week1
+207,Glycogen Biosynthesis II (from UDP-D-Glucose),NA,1.27,NYU,week1
+208,Aldosterone Signaling in Epithelial Cells,NA,1.27,NYU,week1
+209,Melatonin Degradation III,NA,1.26,NYU,week1
+210,Lanosterol Biosynthesis,NA,1.26,NYU,week1
+211,ROBO SLIT Signaling Pathway,0,1.25,NYU,week1
+212,Signal regulatory protein family interactions,NA,1.25,NYU,week1
+213,Rap1 signalling,NA,1.25,NYU,week1
+214,Platelet Adhesion to exposed collagen,NA,1.25,NYU,week1
+215,Processing of SMDT1,NA,1.25,NYU,week1
+216,PI3K/AKT Signaling,0,1.23,NYU,week1
+217,Macrophage Classical Activation Signaling Pathway,2.887,1.22,NYU,week1
+218,Hepatitis B Chronic Liver Pathogenesis Signaling Pathway,-0.535,1.22,NYU,week1
+219,Pyroptosis,0,1.22,NYU,week1
+220,Cholecystokinin/Gastrin-mediated Signaling,3.317,1.21,NYU,week1
+221,Multiple Sclerosis Signaling Pathway,0.471,1.21,NYU,week1
+222,SUMOylation of ubiquitinylation proteins,-2.236,1.2,NYU,week1
+223,Complement System,NA,1.2,NYU,week1
+224,Mitochondrial biogenesis,-1.89,1.19,NYU,week1
+225,Peroxisomal protein import,-1.89,1.19,NYU,week1
+226,Chronic Myeloid Leukemia Signaling,-0.853,1.17,NYU,week1
+227,B-WICH complex positively regulates rRNA expression,-0.816,1.17,NYU,week1
+228,NF-Œ∫B Activation by Viruses,-0.378,1.17,NYU,week1
+229,RAB geranylgeranylation,1.89,1.16,NYU,week1
+230,NFE2L2 regulates pentose phosphate pathway genes,NA,1.16,NYU,week1
+231,Spliceosomal Cycle,-1.342,1.14,NYU,week1
+232,Regulation of TP53 Activity through Phosphorylation,-2.333,1.13,NYU,week1
+233,FcŒ≥ Receptor-mediated Phagocytosis in Macrophages and Monocytes,2.828,1.13,NYU,week1
+234,Peroxisomal lipid metabolism,-2,1.13,NYU,week1
+235,SUMOylation of intracellular receptors,-1,1.13,NYU,week1
+236,Processing of Capped Intronless Pre-mRNA,-2,1.13,NYU,week1
+237,NOD1/2 Signaling Pathway,1.732,1.13,NYU,week1
+238,NAD Signaling Pathway,-1.265,1.12,NYU,week1
+239,DAG and IP3 signaling,0,1.12,NYU,week1
+240,IL-17A Signaling in Fibroblasts,0.707,1.12,NYU,week1
+241,CCR3 Signaling in Eosinophils,1.633,1.12,NYU,week1
+242,Ferroptosis Signaling Pathway,0.905,1.12,NYU,week1
+243,Signaling by VEGF,1.897,1.11,NYU,week1
+244,NoRC negatively regulates rRNA expression,-1.134,1.11,NYU,week1
+245,UVB-Induced MAPK Signaling,0,1.11,NYU,week1
+246,Fcgamma receptor (FCGR) dependent phagocytosis,-0.832,1.1,NYU,week1
+247,HOTAIR Regulatory Pathway,-0.577,1.1,NYU,week1
+248,Oxidative Phosphorylation,-3,1.09,NYU,week1
+249,Pyrimidine Ribonucleotides Interconversion,-1,1.09,NYU,week1
+250,Circadian Rhythm Signaling,NA,1.08,NYU,week1
+251,Signaling by PTK6,2.449,1.08,NYU,week1
+252,Sperm Motility,1.134,1.07,NYU,week1
+253,Signaling by Activin,NA,1.07,NYU,week1
+254,RHO GTPases Activate Rhotekin and Rhophilins,NA,1.07,NYU,week1
+255,Lipophagy,NA,1.07,NYU,week1
+256,GDP-glucose Biosynthesis,NA,1.07,NYU,week1
+257,Hematoma Resolution Signaling Pathway,-1.147,1.06,NYU,week1
+258,Signaling by SCF-KIT,0.447,1.05,NYU,week1
+259,B Cell Activating Factor Signaling,0.447,1.05,NYU,week1
+260,E3 ubiquitin ligases ubiquitinate target proteins,0,1.05,NYU,week1
+261,CD27 Signaling in Lymphocytes,0.447,1.05,NYU,week1
+262,Sonic Hedgehog Signaling,NA,1.04,NYU,week1
+263,mTOR Signaling,1.667,1.04,NYU,week1
+264,Regulation of Actin-based Motility by Rho,2.121,1.03,NYU,week1
+265,TBC/RABGAPs,2.236,1.02,NYU,week1
+266,BER (Base Excision Repair) Pathway,-2.236,1.02,NYU,week1
+267,Class I peroxisomal membrane protein import,NA,1.02,NYU,week1
+268,Formation of ATP by chemiosmotic coupling,NA,1.02,NYU,week1
+269,PD-1# PD-L1 cancer immunotherapy pathway,2.53,0.989,NYU,week1
+270,Deubiquitination,0,0.988,NYU,week1
+271,Pyrimidine Ribonucleotides De Novo Biosynthesis,-1,0.987,NYU,week1
+272,Caspase activation via Dependence Receptors in the absence of ligand,NA,0.986,NYU,week1
+273,Protein lipoylation,NA,0.986,NYU,week1
+274,Glucose and Glucose-1-phosphate Degradation,NA,0.986,NYU,week1
+275,Glycogen Degradation II,NA,0.986,NYU,week1
+276,Folate Transformations I,NA,0.986,NYU,week1
+277,S Phase,-1,0.982,NYU,week1
+278,Cilium Assembly,-3,0.98,NYU,week1
+279,Serotonin Receptor Signaling,3.286,0.98,NYU,week1
+280,Cyclins and Cell Cycle Regulation,-1.633,0.979,NYU,week1
+281,Ovarian Cancer Signaling,NA,0.975,NYU,week1
+282,Beta-catenin independent WNT signaling,-0.577,0.966,NYU,week1
+283,Transport of glycerol from adipocytes to the liver by Aquaporins,NA,0.966,NYU,week1
+284,UDP-D-xylose and UDP-D-glucuronate Biosynthesis,NA,0.966,NYU,week1
+285,Dolichol and Dolichyl Phosphate Biosynthesis,NA,0.966,NYU,week1
+286,Epoxysqualene Biosynthesis,NA,0.966,NYU,week1
+287,S-methyl-5-thio-Œ±-D-ribose 1-phosphate Degradation,NA,0.966,NYU,week1
+288,L-glutamine Biosynthesis II (tRNA-dependent),NA,0.966,NYU,week1
+289,Fatty Acid Biosynthesis Initiation II,NA,0.966,NYU,week1
+290,Cardiolipin Biosynthesis II,NA,0.966,NYU,week1
+291,Glutamate Biosynthesis II,NA,0.966,NYU,week1
+292,Glutamate Degradation X,NA,0.966,NYU,week1
+293,RHO GTPases activate PAKs,NA,0.966,NYU,week1
+294,Methionine Degradation I (to Homocysteine),NA,0.966,NYU,week1
+295,Semaphorin Signaling in Neurons,NA,0.964,NYU,week1
+296,Activation of Matrix Metalloproteinases,1,0.964,NYU,week1
+297,Cristae formation,-2,0.964,NYU,week1
+298,Airway Inflammation in Asthma,NA,0.964,NYU,week1
+299,D-myo-inositol (1#4#5#6)-Tetrakisphosphate Biosynthesis,-0.905,0.963,NYU,week1
+300,D-myo-inositol (3#4#5#6)-tetrakisphosphate Biosynthesis,-0.905,0.963,NYU,week1
+301,Fc epsilon receptor (FCERI) signaling,-0.302,0.953,NYU,week1
+302,D-myo-inositol-5-phosphate Metabolism,-0.577,0.953,NYU,week1
+303,Iron uptake and transport,-0.816,0.938,NYU,week1
+304,ABRA Signaling Pathway,0,0.936,NYU,week1
+305,Macrophage Alternative Activation Signaling Pathway,0.832,0.935,NYU,week1
+306,Production of Nitric Oxide and Reactive Oxygen Species in Macrophages,2.53,0.935,NYU,week1
+307,Signaling by NOTCH2,0,0.928,NYU,week1
+308,Late endosomal microautophagy,0,0.928,NYU,week1
+309,SUMOylation of RNA binding proteins,-2.236,0.927,NYU,week1
+310,GPER1 signaling,-0.333,0.924,NYU,week1
+311,Superpathway of D-myo-inositol (1#4#5)-trisphosphate Metabolism,NA,0.919,NYU,week1
+312,Regulation of mRNA stability by proteins that bind AU-rich elements,0.707,0.915,NYU,week1
+313,RHO GTPases activate KTN1,NA,0.914,NYU,week1
+314,Metallothioneins bind metals,NA,0.914,NYU,week1
+315,Pentose Phosphate Pathway,NA,0.914,NYU,week1
+316,Ketolysis,NA,0.914,NYU,week1
+317,Role of Tissue Factor in Cancer,0.5,0.914,NYU,week1
+318,Integrin Signaling,0.905,0.914,NYU,week1
+319,Semaphorin Neuronal Repulsive Signaling Pathway,1.897,0.913,NYU,week1
+320,Retinoic acid Mediated Apoptosis Signaling,1.633,0.913,NYU,week1
+321,Glycation Signaling Pathway,1.698,0.907,NYU,week1
+322,Oncogene Induced Senescence,-1,0.894,NYU,week1
+323,Molecular Mechanisms of Cancer,1.82,0.884,NYU,week1
+324,PTEN Regulation,0,0.883,NYU,week1
+325,Mitochondrial Division Signaling Pathway,-0.832,0.871,NYU,week1
+326,Antimicrobial peptides,-2.236,0.87,NYU,week1
+327,Pyruvate metabolism,-2.236,0.87,NYU,week1
+328,Signaling by NOTCH1,1.134,0.868,NYU,week1
+329,SUMOylation of DNA damage response and repair proteins,-2.646,0.868,NYU,week1
+330,Cardiac Hypertrophy Signaling,2.138,0.865,NYU,week1
+331,Transcriptional Regulation by MECP2,0.816,0.864,NYU,week1
+332,Transcriptional regulation by RUNX1,-1.155,0.853,NYU,week1
+333,HDR through MMEJ (alt-NHEJ),NA,0.851,NYU,week1
+334,Z-decay: degradation of maternal mRNAs by zygotically expressed factors,NA,0.851,NYU,week1
+335,Ketogenesis,NA,0.851,NYU,week1
+336,Glycogen Degradation III,NA,0.851,NYU,week1
+337,Œ≥-glutamyl Cycle,NA,0.851,NYU,week1
+338,Purine Nucleotides De Novo Biosynthesis II,NA,0.851,NYU,week1
+339,UDP-N-acetyl-D-galactosamine Biosynthesis II,NA,0.851,NYU,week1
+340,Pulmonary Fibrosis Idiopathic Signaling Pathway,-1.043,0.842,NYU,week1
+341,Tumoricidal Function of Hepatic Natural Killer Cells,NA,0.835,NYU,week1
+342,Tryptophan Degradation III (Eukaryotic),NA,0.835,NYU,week1
+343,Cysteine Biosynthesis III (mammalia),NA,0.835,NYU,week1
+344,RAC Signaling,2.714,0.835,NYU,week1
+345,Mitotic G2-G2/M phases,-2.84,0.831,NYU,week1
+346,Mitochondrial Fatty Acid Beta-Oxidation,-1,0.83,NYU,week1
+347,Superpathway of Methionine Degradation,-2,0.83,NYU,week1
+348,3-phosphoinositide Degradation,-0.905,0.819,NYU,week1
+349,Reelin Signaling in Neurons,0,0.805,NYU,week1
+350,Glioblastoma Multiforme Signaling,1.414,0.803,NYU,week1
+351,RHO GTPases regulate CFTR trafficking,NA,0.802,NYU,week1
+352,MTF1 activates gene expression,NA,0.802,NYU,week1
+353,NFE2L2 regulating TCA cycle genes,NA,0.802,NYU,week1
+354,Diphthamide Biosynthesis,NA,0.802,NYU,week1
+355,Thyronamine and Iodothyronamine Metabolism,NA,0.802,NYU,week1
+356,Glutathione Biosynthesis,NA,0.802,NYU,week1
+357,Palmitate Biosynthesis I (Animals),NA,0.802,NYU,week1
+358,Geranylgeranyldiphosphate Biosynthesis,NA,0.802,NYU,week1
+359,Anandamide Degradation,NA,0.802,NYU,week1
+360,Biotin-carboxyl Carrier Protein Assembly,NA,0.802,NYU,week1
+361,Thyroid Hormone Metabolism I (via Deiodination),NA,0.802,NYU,week1
+362,Formaldehyde Oxidation II (Glutathione-dependent),NA,0.802,NYU,week1
+363,Th1 Pathway,0.333,0.802,NYU,week1
+364,Sphingolipid metabolism,2,0.8,NYU,week1
+365,Notch Signaling,NA,0.8,NYU,week1
+366,Estrogen Receptor Signaling,1.342,0.798,NYU,week1
+367,Activation of IRF by Cytosolic Pattern Recognition Receptors,0,0.797,NYU,week1
+368,Mitochondrial iron-sulfur cluster biogenesis,NA,0.794,NYU,week1
+369,Cytosolic iron-sulfur cluster assembly,NA,0.794,NYU,week1
+370,Dissolution of Fibrin Clot,NA,0.794,NYU,week1
+371,Advanced glycosylation endproduct receptor signaling,NA,0.794,NYU,week1
+372,Mitochondrial calcium ion transport,NA,0.794,NYU,week1
+373,Cleavage and Polyadenylation of Pre-mRNA,NA,0.794,NYU,week1
+374,Cholesterol Biosynthesis I,NA,0.794,NYU,week1
+375,Cholesterol Biosynthesis II (via 24#25-dihydrolanosterol),NA,0.794,NYU,week1
+376,Cholesterol Biosynthesis III (via Desmosterol),NA,0.794,NYU,week1
+377,TNFR1 Signaling,0.447,0.792,NYU,week1
+378,Pancreatic Secretion Signaling Pathway,2.183,0.79,NYU,week1
+379,DDX58/IFIH1-mediated induction of interferon-alpha/beta,1.134,0.787,NYU,week1
+380,IL-3 Signaling,0.447,0.787,NYU,week1
+381,MicroRNA Biogenesis Signaling Pathway,-1.604,0.786,NYU,week1
+382,Class B/2 (Secretin family receptors),1.414,0.783,NYU,week1
+383,Insulin Secretion Signaling Pathway,-0.243,0.771,NYU,week1
+384,Signaling by EGFR,-0.447,0.768,NYU,week1
+385,Mitochondrial translation,-2.828,0.766,NYU,week1
+386,IL-1 Signaling,2,0.766,NYU,week1
+387,MSP-RON Signaling in Cancer Cells Pathway,1,0.763,NYU,week1
+388,Cachexia Signaling Pathway,0.853,0.756,NYU,week1
+389,Agrin Interactions at Neuromuscular Junction,0.816,0.754,NYU,week1
+390,O-linked glycosylation,0.333,0.752,NYU,week1
+391,RNA polymerase II transcribes snRNA genes,-1.134,0.749,NYU,week1
+392,Small Cell Lung Cancer Signaling,-1,0.749,NYU,week1
+393,Death Receptor Signaling,0.378,0.749,NYU,week1
+394,Glutamate and glutamine metabolism,NA,0.742,NYU,week1
+395,Nucleotide biosynthesis,NA,0.742,NYU,week1
+396,Assembly of RNA Polymerase III Complex,NA,0.742,NYU,week1
+397,Hepatic Fibrosis / Hepatic Stellate Cell Activation,NA,0.738,NYU,week1
+398,GNRH Signaling,2.714,0.738,NYU,week1
+399,Nuclear Cytoskeleton Signaling Pathway,-2.5,0.737,NYU,week1
+400,Cell Cycle: G1/S Checkpoint Regulation,1.342,0.734,NYU,week1
+401,Role of JAK1# JAK2 and TYK2 in Interferon Signaling,NA,0.727,NYU,week1
+402,Intrinsic Pathway for Apoptosis,-1.342,0.722,NYU,week1
+403,Activation of NMDA receptors and postsynaptic events,-1.134,0.714,NYU,week1
+404,Superpathway of Inositol Phosphate Compounds,-0.277,0.707,NYU,week1
+405,Response to elevated platelet cytosolic Ca2+,1.897,0.7,NYU,week1
+406,Regulation of the Epithelial Mesenchymal Transition in Development Pathway,0.447,0.696,NYU,week1
+407,Regulation of cholesterol biosynthesis by SREBP (SREBF),NA,0.696,NYU,week1
+408,Pentose phosphate pathway,NA,0.696,NYU,week1
+409,SUMOylation of chromatin organization proteins,-2.449,0.695,NYU,week1
+410,MTOR signalling,NA,0.695,NYU,week1
+411,Activin Inhibin Signaling Pathway,2.138,0.694,NYU,week1
+412,Formation of WDR5-containing histone-modifying complexes,-2,0.691,NYU,week1
+413,April Mediated Signaling,NA,0.691,NYU,week1
+414,Retinoate Biosynthesis II,NA,0.689,NYU,week1
+415,Methionine Salvage II (Mammalian),NA,0.689,NYU,week1
+416,Inosine-5'-phosphate Biosynthesis II,NA,0.689,NYU,week1
+417,Proline Biosynthesis I,NA,0.689,NYU,week1
+418,Rapoport-Luebering Glycolytic Shunt,NA,0.689,NYU,week1
+419,NAD Biosynthesis III,NA,0.689,NYU,week1
+420,N-acetylglucosamine Degradation II,NA,0.689,NYU,week1
+421,RAF/MAP kinase cascade,0.5,0.68,NYU,week1
+422,BAG2 Signaling Pathway,-2,0.679,NYU,week1
+423,HSP90 chaperone cycle for steroid hormone receptors in the presence of ligand,1.342,0.679,NYU,week1
+424,Triacylglycerol Biosynthesis,1,0.679,NYU,week1
+425,GŒ±12/13 Signaling,2.646,0.673,NYU,week1
+426,Protein Sorting Signaling Pathway,-0.832,0.67,NYU,week1
+427,Transport of vitamins# nucleosides# and related molecules,-1,0.667,NYU,week1
+428,Oncostatin M Signaling,NA,0.667,NYU,week1
+429,TNFs bind their physiological receptors,NA,0.664,NYU,week1
+430,PAK Signaling,1.134,0.664,NYU,week1
+431,Respiratory electron transport,-2.646,0.663,NYU,week1
+432,Ephrin B Signaling,1,0.659,NYU,week1
+433,Circadian Clock,-0.447,0.659,NYU,week1
+434,Granzyme B Signaling,NA,0.653,NYU,week1
+435,D-myo-inositol (1#4#5)-trisphosphate Degradation,NA,0.653,NYU,week1
+436,3-phosphoinositide Biosynthesis,-0.905,0.653,NYU,week1
+437,Complement cascade,0,0.647,NYU,week1
+438,Amyloid fiber formation,0.378,0.647,NYU,week1
+439,NAP1L1 Transcription Regulation Signaling Pathway,0.816,0.647,NYU,week1
+440,KEAP1-NFE2L2 pathway,-0.905,0.647,NYU,week1
+441,TP53 Regulates Transcription of Cell Death Genes,0,0.643,NYU,week1
+442,Melatonin Signaling,0.816,0.641,NYU,week1
+443,Regulation of TP53 Activity through Acetylation,NA,0.635,NYU,week1
+444,Signaling by CSF3 (G-CSF),NA,0.635,NYU,week1
+445,Phosphatidylglycerol Biosynthesis II (Non-plastidic),NA,0.635,NYU,week1
+446,SNARE Signaling Pathway,0.333,0.635,NYU,week1
+447,Hepatic Fibrosis Signaling Pathway,1.279,0.634,NYU,week1
+448,trans-Golgi Network Vesicle Budding,-0.816,0.624,NYU,week1
+449,Granzyme A Signaling,2.236,0.624,NYU,week1
+450,IL-15 Production,-0.707,0.623,NYU,week1
+451,Role of Pattern Recognition Receptors in Recognition of Bacteria and Viruses,2.236,0.623,NYU,week1
+452,Bile acid and bile salt metabolism,0,0.621,NYU,week1
+453,Arachidonic acid metabolism,-1,0.621,NYU,week1
+454,RHO GTPases Activate WASPs and WAVEs,1,0.621,NYU,week1
+455,Interleukin-10 signaling,0,0.621,NYU,week1
+456,Degradation of beta-catenin by the destruction complex,-0.447,0.616,NYU,week1
+457,Prolactin receptor signaling,NA,0.614,NYU,week1
+458,Metabolism of folate and pterines,NA,0.614,NYU,week1
+459,Glutaryl-CoA Degradation,NA,0.614,NYU,week1
+460,D-myo-inositol (1#3#4)-trisphosphate Biosynthesis,NA,0.614,NYU,week1
+461,Extracellular matrix organization,-0.707,0.612,NYU,week1
+462,Pulmonary Healing Signaling Pathway,0.832,0.61,NYU,week1
+463,Signaling by BMP,NA,0.608,NYU,week1
+464,Glutamate binding# activation of AMPA receptors and synaptic plasticity,NA,0.608,NYU,week1
+465,MyD88 dependent cascade initiated on endosome,NA,0.608,NYU,week1
+466,Cellular response to hypoxia,0.816,0.607,NYU,week1
+467,Plasma lipoprotein assembly# remodeling# and clearance,0.816,0.607,NYU,week1
+468,Formation of xylulose-5-phosphate,NA,0.604,NYU,week1
+469,Intestinal absorption,NA,0.604,NYU,week1
+470,NFE2L2 regulating ER-stress associated genes,NA,0.604,NYU,week1
+471,Proline Biosynthesis II (from Arginine),NA,0.604,NYU,week1
+472,Protein Citrullination,NA,0.604,NYU,week1
+473,Pyruvate Fermentation to Lactate,NA,0.604,NYU,week1
+474,Pentose Phosphate Pathway (Oxidative Branch),NA,0.604,NYU,week1
+475,Tetrahydrofolate Salvage from 5#10-methenyltetrahydrofolate,NA,0.604,NYU,week1
+476,CMP-N-acetylneuraminate Biosynthesis I (Eukaryotes),NA,0.604,NYU,week1
+477,D-glucuronate Degradation I,NA,0.604,NYU,week1
+478,Myo-inositol Biosynthesis,NA,0.604,NYU,week1
+479,Tyrosine Degradation I,NA,0.604,NYU,week1
+480,Folate Polyglutamylation,NA,0.604,NYU,week1
+481,Fatty Acid Œ≤-oxidation III (Unsaturated# Odd Number),NA,0.604,NYU,week1
+482,ERK/MAPK Signaling,0.577,0.604,NYU,week1
+483,MAPK6/MAPK4 signaling,1.342,0.601,NYU,week1
+484,Actin Nucleation by ARP-WASP Complex,1.89,0.601,NYU,week1
+485,Signaling by Retinoic Acid,0,0.599,NYU,week1
+486,IL-23 Signaling Pathway,-1,0.599,NYU,week1
+487,Integration of energy metabolism,0.707,0.598,NYU,week1
+488,Regulation of eIF4 and p70S6K Signaling,NA,0.596,NYU,week1
+489,Signaling by NOTCH4,0,0.587,NYU,week1
+490,Ephrin A Signaling,1.414,0.587,NYU,week1
+491,Factors involved in megakaryocyte development and platelet production,-0.378,0.587,NYU,week1
+492,Primary Immunodeficiency Signaling,NA,0.583,NYU,week1
+493,RIPK1-mediated regulated necrosis,NA,0.582,NYU,week1
+494,Surfactant metabolism,NA,0.582,NYU,week1
+495,Netrin Signaling,0,0.582,NYU,week1
+496,RORA activates gene expression,NA,0.578,NYU,week1
+497,VDR/RXR Activation,-1,0.575,NYU,week1
+498,Microautophagy Signaling Pathway,-0.707,0.568,NYU,week1
+499,IL-2 Signaling,-1,0.565,NYU,week1
+500,MITF-M-dependent gene expression,-1.89,0.558,NYU,week1
+501,XBP1(S) activates chaperone genes,-2,0.558,NYU,week1
+502,G alpha (z) signalling events,1,0.558,NYU,week1
+503,Inositol phosphate metabolism,2,0.558,NYU,week1
+504,Complex IV assembly,-1,0.558,NYU,week1
+505,Sialic acid metabolism,NA,0.557,NYU,week1
+506,Inhibition of Angiogenesis by TSP1,NA,0.557,NYU,week1
+507,Glioma Signaling,-0.447,0.549,NYU,week1
+508,Collagen degradation,0.447,0.548,NYU,week1
+509,HEY1 Signaling Pathway,-0.905,0.547,NYU,week1
+510,Transcriptional regulation by RUNX3,0.447,0.545,NYU,week1
+511,Unfolded Protein Response (UPR),NA,0.545,NYU,week1
+512,GP6 Signaling Pathway,2.121,0.538,NYU,week1
+513,Synthesis of Lipoxins (LX),NA,0.537,NYU,week1
+514,NFE2L2 regulating inflammation associated genes,NA,0.537,NYU,week1
+515,Arginine Biosynthesis IV,NA,0.537,NYU,week1
+516,Acyl-CoA Hydrolysis,NA,0.537,NYU,week1
+517,Pentose Phosphate Pathway (Non-oxidative Branch),NA,0.537,NYU,week1
+518,Selenocysteine Biosynthesis II (Archaea and Eukaryotes),NA,0.537,NYU,week1
+519,Tryptophan Degradation to 2-amino-3-carboxymuconate Semialdehyde,NA,0.537,NYU,week1
+520,Cargo concentration in the ER,NA,0.534,NYU,week1
+521,Stearate Biosynthesis I (Animals),0,0.532,NYU,week1
+522,VEGF Signaling,1.342,0.532,NYU,week1
+523,Binding and Uptake of Ligands by Scavenger Receptors,-2.121,0.522,NYU,week1
+524,Airway Pathology in Chronic Obstructive Pulmonary Disease,-1,0.522,NYU,week1
+525,nNOS Signaling in Skeletal Muscle Cells,0,0.52,NYU,week1
+526,PPARŒ±/RXRŒ± Activation,0.333,0.52,NYU,week1
+527,DNA Methylation and Transcriptional Repression Signaling,-2.449,0.519,NYU,week1
+528,Crosstalk between Dendritic Cells and Natural Killer Cells,NA,0.519,NYU,week1
+529,LXR/RXR Activation,-2.449,0.515,NYU,week1
+530,TR/RXR Activation,-1.134,0.515,NYU,week1
+531,Maturation of TCA enzymes and regulation of TCA cycle,NA,0.514,NYU,week1
+532,Valine Degradation I,NA,0.514,NYU,week1
+533,Bile Acid Biosynthesis# Neutral Pathway,NA,0.514,NYU,week1
+534,Opioid Signaling Pathway,0.832,0.514,NYU,week1
+535,Tight Junction Signaling,NA,0.513,NYU,week1
+536,Coagulation System,NA,0.511,NYU,week1
+537,Fatty Acid Œ≤-oxidation I,NA,0.511,NYU,week1
+538,TCF dependent signaling in response to WNT,-0.277,0.511,NYU,week1
+539,p53 Signaling,-0.447,0.506,NYU,week1
+540,Protein folding,-1.134,0.506,NYU,week1
+541,HGF Signaling,1.89,0.505,NYU,week1
+542,UVC-Induced MAPK Signaling,NA,0.502,NYU,week1
+543,FAT10 Cancer Signaling Pathway,0,0.502,NYU,week1
+544,Ribavirin ADME,-1.342,0.501,NYU,week1
+545,fMLP Signaling in Neutrophils,1.89,0.494,NYU,week1
+546,Oxytocin Signaling Pathway,1.698,0.492,NYU,week1
+547,Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors,NA,0.49,NYU,week1
+548,Synaptic adhesion-like molecules,NA,0.485,NYU,week1
+549,Citric acid cycle (TCA cycle),NA,0.485,NYU,week1
+550,Endoplasmic Reticulum Stress Pathway,NA,0.485,NYU,week1
+551,IL-27 Signaling Pathway,2.121,0.483,NYU,week1
+552,Wax and plasmalogen biosynthesis,NA,0.482,NYU,week1
+553,Mitochondrial Uncoupling,NA,0.482,NYU,week1
+554,Arsenate Detoxification I (Glutaredoxin),NA,0.482,NYU,week1
+555,Creatine-phosphate Biosynthesis,NA,0.482,NYU,week1
+556,Arginine Degradation VI (Arginase 2 Pathway),NA,0.482,NYU,week1
+557,Thioredoxin Pathway,NA,0.482,NYU,week1
+558,Salvage Pathways of Pyrimidine Deoxyribonucleotides,NA,0.482,NYU,week1
+559,Glycoaminoglycan-protein Linkage Region Biosynthesis,NA,0.482,NYU,week1
+560,Colorectal Cancer Metastasis Signaling,1.941,0.477,NYU,week1
+561,Wound Healing Signaling Pathway,1.5,0.477,NYU,week1
+562,TP53 Regulates Metabolic Genes,0.816,0.476,NYU,week1
+563,Role of JAK1 and JAK3 in Œ≥c Cytokine Signaling,-0.447,0.471,NYU,week1
+564,BBSome Signaling Pathway,-0.6,0.471,NYU,week1
+565,Pyroptosis Signaling Pathway,-1.633,0.47,NYU,week1
+566,COPI-mediated anterograde transport,0.378,0.47,NYU,week1
+567,GŒ±q Signaling,1.667,0.47,NYU,week1
+568,Autophagy,1.069,0.468,NYU,week1
+569,Ephrin Receptor Signaling,2.111,0.468,NYU,week1
+570,Bladder Cancer Signaling,NA,0.466,NYU,week1
+571,Antioxidant Action of Vitamin C,NA,0.466,NYU,week1
+572,Chaperone Mediated Autophagy,NA,0.459,NYU,week1
+573,Formation of paraxial mesoderm,NA,0.459,NYU,week1
+574,Potassium Channels,-1.134,0.458,NYU,week1
+575,ABC-family proteins mediated transport,-1.134,0.458,NYU,week1
+576,Irritable Bowel Syndrome Signaling Pathway,2.357,0.457,NYU,week1
+577,Signaling by TGF-beta Receptor Complex,0,0.452,NYU,week1
+578,Metabolism of steroid hormones,NA,0.45,NYU,week1
+579,Triglyceride metabolism,NA,0.45,NYU,week1
+580,Cell Cycle Regulation by BTG Family Proteins,NA,0.45,NYU,week1
+581,TWEAK Signaling,NA,0.45,NYU,week1
+582,Inhibition of Matrix Metalloproteases,NA,0.45,NYU,week1
+583,Remodeling of Epithelial Adherens Junctions,NA,0.443,NYU,week1
+584,Axonal Guidance Signaling,NA,0.442,NYU,week1
+585,Hepatic Cholestasis,1.604,0.438,NYU,week1
+586,Somitogenesis,0,0.437,NYU,week1
+587,Regulation of NFE2L2 gene expression,NA,0.435,NYU,week1
+588,NFE2L2 regulating MDR associated enzymes,NA,0.435,NYU,week1
+589,Histidine Degradation III,NA,0.435,NYU,week1
+590,Superoxide Radicals Degradation,NA,0.435,NYU,week1
+591,Relaxin Signaling,2,0.434,NYU,week1
+592,Nucleotide salvage,NA,0.434,NYU,week1
+593,Azathioprine ADME,NA,0.434,NYU,week1
+594,Differential Regulation of Cytokine Production in Intestinal Epithelial Cells by IL-17A and IL-17F,NA,0.434,NYU,week1
+595,Androgen Biosynthesis,NA,0.434,NYU,week1
+596,Formation of Fibrin Clot (Clotting Cascade),NA,0.432,NYU,week1
+597,NAFLD Signaling Pathway,0.277,0.431,NYU,week1
+598,Breast Cancer Regulation by Stathmin1,1.219,0.43,NYU,week1
+599,Acute Phase Response Signaling,2.121,0.428,NYU,week1
+600,WNT/Œ≤-catenin Signaling,0,0.426,NYU,week1
+601,Deadenylation-dependent mRNA decay,-2,0.422,NYU,week1
+602,Phototransduction Pathway,0,0.422,NYU,week1
+603,COPII-mediated vesicle transport,0.447,0.417,NYU,week1
+604,Post-translational protein phosphorylation,1.89,0.415,NYU,week1
+605,Other interleukin signaling,NA,0.411,NYU,week1
+606,RHO GTPases Activate NADPH Oxidases,NA,0.411,NYU,week1
+607,Interleukin-6 family signaling,NA,0.411,NYU,week1
+608,Regulation of RUNX1 Expression and Activity,NA,0.411,NYU,week1
+609,Role of Lipids/Lipid Rafts in the Pathogenesis of Influenza,NA,0.411,NYU,week1
+610,Vitamin-C Transport,NA,0.411,NYU,week1
+611,CSDE1 Signaling Pathway,NA,0.407,NYU,week1
+612,IL-13 Signaling Pathway,1.414,0.405,NYU,week1
+613,HMGB1 Signaling,2.121,0.4,NYU,week1
+614,RNA Polymerase III Transcription,NA,0.397,NYU,week1
+615,TRAIL signaling,NA,0.395,NYU,week1
+616,Cellular response to mitochondrial stress,NA,0.395,NYU,week1
+617,Ribosomal Quality Control Signaling Pathway,-3.5,0.394,NYU,week1
+618,ISGylation Signaling Pathway,1.134,0.394,NYU,week1
+619,Cytoprotection by HMOX1,NA,0.393,NYU,week1
+620,Acute Myeloid Leukemia Signaling,NA,0.393,NYU,week1
+621,Extra-nuclear estrogen signaling,1.342,0.392,NYU,week1
+622,Hedgehog 'on' state,-0.333,0.389,NYU,week1
+623,Apelin Endothelial Signaling Pathway,2.449,0.389,NYU,week1
+624,Incretin synthesis# secretion# and inactivation,NA,0.389,NYU,week1
+625,MyD88 cascade initiated on plasma membrane,NA,0.389,NYU,week1
+626,Glycogen metabolism,NA,0.389,NYU,week1
+627,Mitochondrial RNA degradation,NA,0.389,NYU,week1
+628,Œ±-Adrenergic Signaling,NA,0.384,NYU,week1
+629,Role of Macrophages# Fibroblasts and Endothelial Cells in Rheumatoid Arthritis,0.943,0.383,NYU,week1
+630,RANK Signaling in Osteoclasts,0.447,0.382,NYU,week1
+631,Iron homeostasis signaling pathway,NA,0.381,NYU,week1
+632,Cardiac Œ≤-adrenergic Signaling,0,0.379,NYU,week1
+633,Tumor Microenvironment Pathway,1.508,0.379,NYU,week1
+634,Glycosaminoglycan metabolism,0,0.378,NYU,week1
+635,MHC class II antigen presentation,-0.707,0.378,NYU,week1
+636,ILK Signaling,1.265,0.375,NYU,week1
+637,Toll-like Receptor Signaling,2.236,0.369,NYU,week1
+638,IL-6 Signaling,1.89,0.369,NYU,week1
+639,Fertilization,NA,0.368,NYU,week1
+640,Metabolism of porphyrins,NA,0.368,NYU,week1
+641,Bupropion Degradation,NA,0.368,NYU,week1
+642,The Visual Cycle,NA,0.368,NYU,week1
+643,GABA receptor activation,0,0.367,NYU,week1
+644,Endometrial Cancer Signaling,NA,0.367,NYU,week1
+645,GADD45 Signaling,NA,0.367,NYU,week1
+646,DAP12 interactions,NA,0.366,NYU,week1
+647,NRF2-mediated Oxidative Stress Response,1.265,0.364,NYU,week1
+648,Ketone body metabolism,NA,0.361,NYU,week1
+649,mRNA Editing,NA,0.361,NYU,week1
+650,RHOBTB3 ATPase cycle,NA,0.361,NYU,week1
+651,Calcium Transport I,NA,0.361,NYU,week1
+652,G Beta Gamma Signaling,2.449,0.361,NYU,week1
+653,Neuroprotective Role of THOP1 in Alzheimer's Disease,-2.236,0.361,NYU,week1
+654,G-Protein Coupled Receptor Signaling,1.333,0.359,NYU,week1
+655,Calcium Signaling,-0.816,0.359,NYU,week1
+656,Renal Cell Carcinoma Signaling,1,0.358,NYU,week1
+657,Ion channel transport,-1.508,0.357,NYU,week1
+658,Prolactin Signaling,1,0.352,NYU,week1
+659,Non-Small Cell Lung Cancer Signaling,NA,0.352,NYU,week1
+660,Collagen chain trimerization,NA,0.351,NYU,week1
+661,Assembly and cell surface presentation of NMDA receptors,NA,0.351,NYU,week1
+662,Sertoli Cell-Germ Cell Junction Signaling Pathway (Enhanced),2.138,0.35,NYU,week1
+663,Effects of PIP2 hydrolysis,NA,0.349,NYU,week1
+664,BMAL1:CLOCK#NPAS2 activates circadian gene expression,NA,0.349,NYU,week1
+665,Syndecan interactions,NA,0.349,NYU,week1
+666,Integrin signaling,NA,0.349,NYU,week1
+667,Hedgehog 'off' state,0.447,0.348,NYU,week1
+668,TREM1 Signaling,-1.342,0.347,NYU,week1
+669,ID1 Signaling Pathway,0,0.335,NYU,week1
+670,Intra-Golgi and retrograde Golgi-to-ER traffic,-0.577,0.335,NYU,week1
+671,UVA-Induced MAPK Signaling,NA,0.333,NYU,week1
+672,Osteoarthritis Pathway,0.277,0.332,NYU,week1
+673,CDP-diacylglycerol Biosynthesis I,NA,0.331,NYU,week1
+674,Glycolysis I,NA,0.331,NYU,week1
+675,Processing and activation of SUMO,NA,0.331,NYU,week1
+676,Phenylalanine and tyrosine metabolism,NA,0.331,NYU,week1
+677,Pexophagy,NA,0.331,NYU,week1
+678,NFE2L2 regulating tumorigenic genes,NA,0.331,NYU,week1
+679,NAD biosynthesis II (from tryptophan),NA,0.331,NYU,week1
+680,Oleate Biosynthesis II (Animals),NA,0.331,NYU,week1
+681,NAD Phosphorylation and Dephosphorylation,NA,0.331,NYU,week1
+682,Synaptic Long Term Potentiation,0.378,0.328,NYU,week1
+683,Signaling by the B Cell Receptor (BCR),-1.265,0.325,NYU,week1
+684,M-decay: degradation of maternal mRNAs by maternally stored factors,NA,0.323,NYU,week1
+685,Role of OCT4 in Mammalian Embryonic Stem Cell Pluripotency,NA,0.323,NYU,week1
+686,Cytosolic sensors of pathogen-associated DNA,0,0.319,NYU,week1
+687,Apelin Cardiomyocyte Signaling Pathway,2,0.315,NYU,week1
+688,Sphingosine-1-phosphate Signaling,2.449,0.314,NYU,week1
+689,GPCR-Mediated Nutrient Sensing in Enteroendocrine Cells,2.236,0.314,NYU,week1
+690,Heme signaling,NA,0.31,NYU,week1
+691,Sensory perception of taste,NA,0.31,NYU,week1
+692,Estrogen Biosynthesis,NA,0.31,NYU,week1
+693,Role of JAK2 in Hormone-like Cytokine Signaling,NA,0.309,NYU,week1
+694,JAK/STAT Signaling,0.447,0.307,NYU,week1
+695,BEX2 Signaling Pathway,NA,0.307,NYU,week1
+696,Neuropathic Pain Signaling in Dorsal Horn Neurons,0,0.307,NYU,week1
+697,Regulation of lipid metabolism by PPARalpha,-0.378,0.306,NYU,week1
+698,Peptide hormone biosynthesis,NA,0.304,NYU,week1
+699,Signaling by Leptin,NA,0.304,NYU,week1
+700,GP1b-IX-V activation signalling,NA,0.304,NYU,week1
+701,Butyrophilin (BTN) family interactions,NA,0.304,NYU,week1
+702,Assembly of RNA Polymerase I Complex,NA,0.304,NYU,week1
+703,AMPK Signaling,2.121,0.304,NYU,week1
+704,Signaling by NTRK3 (TRKC),NA,0.299,NYU,week1
+705,Regulation of CDH11 Expression and Function,NA,0.299,NYU,week1
+706,Glutathione Redox Reactions I,NA,0.299,NYU,week1
+707,Role of NFAT in Cardiac Hypertrophy,1.508,0.298,NYU,week1
+708,White Adipose Tissue Browning Pathway,1.134,0.298,NYU,week1
+709,Virus Entry via Endocytic Pathways,0.447,0.298,NYU,week1
+710,Induction of Apoptosis by HIV1,-2,0.298,NYU,week1
+711,G alpha (q) signalling events,1.265,0.292,NYU,week1
+712,Renin-Angiotensin Signaling,2.646,0.291,NYU,week1
+713,NGF Signaling,1.89,0.291,NYU,week1
+714,Integrin cell surface interactions,1.342,0.289,NYU,week1
+715,Collagen biosynthesis and modifying enzymes,0,0.288,NYU,week1
+716,Abacavir ADME,-1,0.288,NYU,week1
+717,Regulation of the Epithelial-Mesenchymal Transition Pathway,NA,0.286,NYU,week1
+718,iNOS Signaling,NA,0.286,NYU,week1
+719,Apelin Muscle Signaling Pathway,NA,0.286,NYU,week1
+720,Signaling by ALK,NA,0.284,NYU,week1
+721,Endosomal Sorting Complex Required For Transport (ESCRT),NA,0.284,NYU,week1
+722,Transcriptional regulation of brown and beige adipocyte differentiation,NA,0.284,NYU,week1
+723,FXR/RXR Activation,-0.302,0.281,NYU,week1
+724,Trafficking and processing of endosomal TLR,NA,0.28,NYU,week1
+725,Passive transport by Aquaporins,NA,0.28,NYU,week1
+726,Nephron development,NA,0.28,NYU,week1
+727,Dolichyl-diphosphooligosaccharide Biosynthesis,NA,0.28,NYU,week1
+728,Signaling by ERBB2,NA,0.275,NYU,week1
+729,Signaling by NOTCH3,NA,0.275,NYU,week1
+730,IGF-1 Signaling,1.342,0.274,NYU,week1
+731,Apoptosis Signaling,NA,0.274,NYU,week1
+732,HIPPO signaling,NA,0.272,NYU,week1
+733,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by IGFBPs,1.89,0.269,NYU,week1
+734,Phospholipases,NA,0.269,NYU,week1
+735,Sleep REM Signaling Pathway,-1.633,0.267,NYU,week1
+736,Transcriptional activity of SMAD2/SMAD3:SMAD4 heterotrimer,NA,0.264,NYU,week1
+737,Transcriptional regulation by RUNX2,NA,0.264,NYU,week1
+738,Transcriptional and post-translational regulation of MITF-M expression and activity,NA,0.264,NYU,week1
+739,Carnitine metabolism,NA,0.259,NYU,week1
+740,Tryptophan catabolism,NA,0.259,NYU,week1
+741,Formation of axial mesoderm,NA,0.259,NYU,week1
+742,DNA Double-Strand Break Repair by Homologous Recombination,NA,0.259,NYU,week1
+743,Role of IL-17A in Psoriasis,NA,0.259,NYU,week1
+744,Choline Biosynthesis III,NA,0.259,NYU,week1
+745,Toll Like Receptor 3 (TLR3) Cascade,NA,0.256,NYU,week1
+746,MAPK targets/ Nuclear events mediated by MAP kinases,NA,0.256,NYU,week1
+747,TNFR2 Signaling,NA,0.256,NYU,week1
+748,Chondroitin Sulfate Biosynthesis,-1,0.251,NYU,week1
+749,4-1BB Signaling in T Lymphocytes,NA,0.244,NYU,week1
+750,Regulation of Apoptosis,NA,0.243,NYU,week1
+751,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),NA,0.24,NYU,week1
+752,Mitotic Telophase/Cytokinesis,NA,0.24,NYU,week1
+753,Interleukin-15 signaling,NA,0.24,NYU,week1
+754,Telomere Extension by Telomerase,NA,0.24,NYU,week1
+755,Oxytocin in Spinal Neurons Signaling Pathway,NA,0.232,NYU,week1
+756,Nucleotide catabolism,NA,0.232,NYU,week1
+757,Transcriptional Regulation by NPAS4,NA,0.232,NYU,week1
+758,IL-9 Signaling,NA,0.232,NYU,week1
+759,Caspase activation via Death Receptors in the presence of ligand,NA,0.222,NYU,week1
+760,FOXO-mediated transcription of cell death genes,NA,0.222,NYU,week1
+761,Extrinsic Prothrombin Activation Pathway,NA,0.222,NYU,week1
+762,Transcriptional regulation of pluripotent stem cells,NA,0.206,NYU,week1
+763,Germ layer formation at gastrulation,NA,0.206,NYU,week1
+764,Specification of the neural plate border,NA,0.206,NYU,week1
+765,Chondroitin Sulfate Degradation (Metazoa),NA,0.206,NYU,week1
+766,1D-myo-inositol Hexakisphosphate Biosynthesis II (Mammalian),NA,0.206,NYU,week1
+767,Dilated Cardiomyopathy Signaling Pathway,0,0,NYU,week1
+768,Neurovascular Coupling Signaling Pathway,-0.632,0,NYU,week1
+769,Oxytocin in Brain Signaling Pathway,1,0,NYU,week1
+770,CLEAR Signaling Pathway,-0.277,0,NYU,week1
+771,CDX Gastrointestinal Cancer Signaling Pathway,0.707,0,NYU,week1
+772,Role of Chondrocytes in Rheumatoid Arthritis Signaling Pathway,0,0,NYU,week1
+773,Role of Osteoblasts in Rheumatoid Arthritis Signaling Pathway,2.121,0,NYU,week1
+774,Role of Osteoclasts in Rheumatoid Arthritis Signaling Pathway,0.775,0,NYU,week1
+775,S100 Family Signaling Pathway,1.48,0,NYU,week1
+776,Neuregulin Signaling,1,0,NYU,week1
+777,Amyotrophic Lateral Sclerosis Signaling,NA,0,NYU,week1
+778,Fc Epsilon RI Signaling,1.342,0,NYU,week1
+779,Synaptic Long Term Depression,1.414,0,NYU,week1
+780,Chaperone Mediated Autophagy Signaling Pathway,-2.683,0,NYU,week1
+781,IL-33 Signaling Pathway,1.89,0,NYU,week1
+782,Myelination Signaling Pathway,-0.5,0,NYU,week1
+783,DHCR24 Signaling Pathway,0,0,NYU,week1
+784,WNK Renal Signaling Pathway,NA,0,NYU,week1
+785,Acetylcholine Receptor Signaling Pathway,1,0,NYU,week1
+786,Adrenergic Receptor Signaling Pathway (Enhanced),0.333,0,NYU,week1
+787,GABAergic Receptor Signaling Pathway (Enhanced),0,0,NYU,week1
+788,Glutaminergic Receptor Signaling Pathway (Enhanced),-1.213,0,NYU,week1
+789,NFKBIE Signaling Pathway,-1.265,0,NYU,week1
+790,Orexin Signaling Pathway,1.897,0,NYU,week1
+791,Aryl Hydrocarbon Receptor Signaling,-1.134,0,NYU,week1
+792,LPS/IL-1 Mediated Inhibition of RXR Function,0.816,0,NYU,week1
+793,PI3K Cascade,NA,0,NYU,week1
+794,Signaling by Insulin receptor,NA,0,NYU,week1
+795,G alpha (i) signalling events,1.387,0,NYU,week1
+796,Signaling by NODAL,NA,0,NYU,week1
+797,Signaling by ERBB4,NA,0,NYU,week1
+798,PIP3 activates AKT signaling,0.378,0,NYU,week1
+799,Degradation of the extracellular matrix,1,0,NYU,week1
+800,Translocation of SLC2A4 (GLUT4) to the plasma membrane,NA,0,NYU,week1
+801,Defensins,NA,0,NYU,week1
+802,PI Metabolism,1,0,NYU,week1
+803,Phase II - Conjugation of compounds,NA,0,NYU,week1
+804,Elastic fibre formation,NA,0,NYU,week1
+805,Gap junction trafficking and regulation,NA,0,NYU,week1
+806,Macroautophagy,NA,0,NYU,week1
+807,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,NA,0,NYU,week1
+808,Toll-like Receptor Cascades,NA,0,NYU,week1
+809,MyD88-independent TLR4 cascade,NA,0,NYU,week1
+810,NLR signaling pathways,NA,0,NYU,week1
+811,Regulation of beta-cell development,NA,0,NYU,week1
+812,Signaling by PDGF,NA,0,NYU,week1
+813,Signaling by NTRK1 (TRKA),1,0,NYU,week1
+814,Cellular hexose transport,NA,0,NYU,week1
+815,Nicotinate metabolism,NA,0,NYU,week1
+816,Assembly of collagen fibrils and other multimeric structures,NA,0,NYU,week1
+817,Metabolism of amine-derived hormones,NA,0,NYU,week1
+818,Phase I - Functionalization of compounds,-0.447,0,NYU,week1
+819,Visual phototransduction,NA,0,NYU,week1
+820,Metabolism of polyamines,NA,0,NYU,week1
+821,Class A/1 (Rhodopsin-like receptors),0.775,0,NYU,week1
+822,Netrin-1 signaling,NA,0,NYU,week1
+823,Nephrin family interactions,NA,0,NYU,week1
+824,NCAM signaling for neurite out-growth,NA,0,NYU,week1
+825,Energy dependent regulation of mTOR by LKB1-AMPK,NA,0,NYU,week1
+826,ATF4 activates genes in response to endoplasmic reticulum stress,NA,0,NYU,week1
+827,Transcriptional regulation of white adipocyte differentiation,NA,0,NYU,week1
+828,Olfactory Signaling Pathway,NA,0,NYU,week1
+829,SUMOylation of transcription cofactors,NA,0,NYU,week1
+830,Striated Muscle Contraction,NA,0,NYU,week1
+831,Platelet homeostasis,1,0,NYU,week1
+832,G alpha (s) signalling events,1.633,0,NYU,week1
+833,Transport of bile salts and organic acids# metal ions and amine compounds,NA,0,NYU,week1
+834,Transport of inorganic cations/anions and amino acids/oligopeptides,-2.449,0,NYU,week1
+835,TAK1-dependent IKK and NF-kappa-B activation,NA,0,NYU,week1
+836,Interleukin-1 family signaling,0,0,NYU,week1
+837,Cell junction organization,0,0,NYU,week1
+838,Myogenesis,NA,0,NYU,week1
+839,Hedgehog ligand biogenesis,NA,0,NYU,week1
+840,Cardiac conduction,-0.447,0,NYU,week1
+841,C-type lectin receptors (CLRs),2.121,0,NYU,week1
+842,RHO GTPases activate IQGAPs,NA,0,NYU,week1
+843,Signaling by FGFR1,NA,0,NYU,week1
+844,Signaling by FGFR2,NA,0,NYU,week1
+845,Signaling by FGFR3,NA,0,NYU,week1
+846,TNFR2 non-canonical NF-kB pathway,NA,0,NYU,week1
+847,NIK-->noncanonical NF-kB signaling,NA,0,NYU,week1
+848,tRNA processing in the mitochondrion,NA,0,NYU,week1
+849,rRNA processing,NA,0,NYU,week1
+850,Keratinization,NA,0,NYU,week1
+851,Signaling by MET,NA,0,NYU,week1
+852,TNF signaling,NA,0,NYU,week1
+853,RET signaling,NA,0,NYU,week1
+854,Interleukin-20 family signaling,NA,0,NYU,week1
+855,Cargo recognition for clathrin-mediated endocytosis,1.342,0,NYU,week1
+856,Clathrin-mediated endocytosis,0.378,0,NYU,week1
+857,GABA synthesis# release# reuptake and degradation,NA,0,NYU,week1
+858,Digestion,NA,0,NYU,week1
+859,Regulation of RUNX2 expression and activity,NA,0,NYU,week1
+860,Metabolism of cofactors,NA,0,NYU,week1
+861,Signaling by Erythropoietin,NA,0,NYU,week1
+862,NGF-stimulated transcription,NA,0,NYU,week1
+863,FLT3 Signaling,NA,0,NYU,week1
+864,Insertion of tail-anchored proteins into the endoplasmic reticulum membrane,NA,0,NYU,week1
+865,FOXO-mediated transcription,NA,0,NYU,week1
+866,Amino acids regulate mTORC1,NA,0,NYU,week1
+867,Sensory processing of sound by inner hair cells of the cochlea,NA,0,NYU,week1
+868,Sensory processing of sound by outer hair cells of the cochlea,NA,0,NYU,week1
+869,Signaling by CSF1 (M-CSF) in myeloid cells,NA,0,NYU,week1
+870,NFE2L2 regulating anti-oxidant/detoxification enzymes,NA,0,NYU,week1
+871,Kinesins,NA,0,NYU,week1
+872,Autism Signaling Pathway,1.069,0,NYU,week1
+873,CGAS-STING Signaling Pathway,1.134,0,NYU,week1
+874,Sleep NREM Signaling Pathway,-2,0,NYU,week1
+875,WNT/SHH Axonal Guidance Signaling Pathway,0,0,NYU,week1
+876,Post-translational modification: synthesis of GPI-anchored proteins,NA,0,NYU,week1
+877,Cardiogenesis,NA,0,NYU,week1
+878,Formation of the ureteric bud,NA,0,NYU,week1
+879,Complex I biogenesis,NA,0,NYU,week1
+880,Lung Ionic Balance Signaling Pathway,1.043,0,NYU,week1
+881,TRIM21 Intracellular Antibody Signaling Pathway,-2.236,0,NYU,week1
+882,Ceramide Signaling,1,0,NYU,week1
+883,PXR/RXR Activation,NA,0,NYU,week1
+884,Erythropoietin Signaling Pathway,-0.333,0,NYU,week1
+885,14-3-3-mediated Signaling,2.236,0,NYU,week1
+886,Caveolar-mediated Endocytosis Signaling,NA,0,NYU,week1
+887,Clathrin-mediated Endocytosis Signaling,NA,0,NYU,week1
+888,Role of RIG1-like Receptors in Antiviral Innate Immunity,NA,0,NYU,week1
+889,MIF Regulation of Innate Immunity,NA,0,NYU,week1
+890,Role of NFAT in Regulation of the Immune Response,0.5,0,NYU,week1
+891,FcŒ≥RIIB Signaling in B Lymphocytes,NA,0,NYU,week1
+892,LPS-stimulated MAPK Signaling,NA,0,NYU,week1
+893,CCR5 Signaling in Macrophages,NA,0,NYU,week1
+894,IL-22 Signaling,NA,0,NYU,week1
+895,CD40 Signaling,NA,0,NYU,week1
+896,Calcium-induced T Lymphocyte Apoptosis,-1.134,0,NYU,week1
+897,Cytotoxic T Lymphocyte-mediated Apoptosis of Target Cells,-1.342,0,NYU,week1
+898,Lymphotoxin Œ≤ Receptor Signaling,NA,0,NYU,week1
+899,IL-17 Signaling,1.265,0,NYU,week1
+900,Thrombopoietin Signaling,NA,0,NYU,week1
+901,CTLA4 Signaling in Cytotoxic T Lymphocytes,0.229,0,NYU,week1
+902,T Helper Cell Differentiation,NA,0,NYU,week1
+903,CD28 Signaling in T Helper Cells,-0.333,0,NYU,week1
+904,IL-15 Signaling,0,0,NYU,week1
+905,Role of Cytokines in Mediating Communication between Immune Cells,NA,0,NYU,week1
+906,Dendritic Cell Maturation,1.414,0,NYU,week1
+907,Mechanisms of Viral Exit from Host Cells,NA,0,NYU,week1
+908,Angiopoietin Signaling,NA,0,NYU,week1
+909,Cellular Effects of Sildenafil (Viagra),0.756,0,NYU,week1
+910,Endothelin-1 Signaling,1.414,0,NYU,week1
+911,Factors Promoting Cardiogenesis in Vertebrates,-0.707,0,NYU,week1
+912,CNTF Signaling,NA,0,NYU,week1
+913,Docosahexaenoic Acid (DHA) Signaling,1,0,NYU,week1
+914,CDK5 Signaling,NA,0,NYU,week1
+915,ICOS-ICOSL Signaling in T Helper Cells,-2.53,0,NYU,week1
+916,Lipid Antigen Presentation by CD1,-2.121,0,NYU,week1
+917,Corticotropin Releasing Hormone Signaling,0,0,NYU,week1
+918,Maturity Onset Diabetes of Young (MODY) Signaling,NA,0,NYU,week1
+919,FLT3 Signaling in Hematopoietic Progenitor Cells,NA,0,NYU,week1
+920,Polyamine Regulation in Colon Cancer,NA,0,NYU,week1
+921,Human Embryonic Stem Cell Pluripotency,-0.378,0,NYU,week1
+922,Melanocyte Development and Pigmentation Signaling,NA,0,NYU,week1
+923,Antiproliferative Role of Somatostatin Receptor 2,NA,0,NYU,week1
+924,Role of NANOG in Mammalian Embryonic Stem Cell Pluripotency,NA,0,NYU,week1
+925,Growth Hormone Signaling,NA,0,NYU,week1
+926,CREB Signaling in Neurons,1.091,0,NYU,week1
+927,Melanoma Signaling,NA,0,NYU,week1
+928,Prostate Cancer Signaling,NA,0,NYU,week1
+929,Type I Diabetes Mellitus Signaling,-0.378,0,NYU,week1
+930,Basal Cell Carcinoma Signaling,NA,0,NYU,week1
+931,Allograft Rejection Signaling,NA,0,NYU,week1
+932,Autoimmune Thyroid Disease Signaling,NA,0,NYU,week1
+933,Thyroid Cancer Signaling,0,0,NYU,week1
+934,Graft-versus-Host Disease Signaling,NA,0,NYU,week1
+935,Type II Diabetes Mellitus Signaling,NA,0,NYU,week1
+936,p70S6K Signaling,1.633,0,NYU,week1
+937,ERK5 Signaling,NA,0,NYU,week1
+938,MYC Mediated Apoptosis Signaling,NA,0,NYU,week1
+939,Pancreatic Adenocarcinoma Signaling,NA,0,NYU,week1
+940,G Protein Signaling Mediated by Tubby,-0.832,0,NYU,week1
+941,Communication between Innate and Adaptive Immune Cells,-2.5,0,NYU,week1
+942,Systemic Lupus Erythematosus Signaling,NA,0,NYU,week1
+943,CDC42 Signaling,0.832,0,NYU,week1
+944,FAK Signaling,-0.295,0,NYU,week1
+945,Role of Osteoblasts# Osteoclasts and Chondrocytes in Rheumatoid Arthritis,NA,0,NYU,week1
+946,Phospholipase C Signaling,0.655,0,NYU,week1
+947,Altered T Cell and B Cell Signaling in Rheumatoid Arthritis,NA,0,NYU,week1
+948,Atherosclerosis Signaling,1,0,NYU,week1
+949,Estrogen-Dependent Breast Cancer Signaling,NA,0,NYU,week1
+950,Leptin Signaling in Obesity,NA,0,NYU,week1
+951,B Cell Development,NA,0,NYU,week1
+952,Regulation of IL-2 Expression in Activated and Anergic T Lymphocytes,-1.155,0,NYU,week1
+953,Role of WNT/GSK-3Œ≤ Signaling in the Pathogenesis of Influenza,NA,0,NYU,week1
+954,NUR77 Signaling in T Lymphocytes,0,0,NYU,week1
+955,PKCŒ∏ Signaling in T Lymphocytes,0,0,NYU,week1
+956,Role of MAPK Signaling in the Pathogenesis of Influenza,NA,0,NYU,week1
+957,Role of PI3K/AKT Signaling in the Pathogenesis of Influenza,NA,0,NYU,week1
+958,Antiproliferative Role of TOB in T Cell Signaling,2,0,NYU,week1
+959,MSP-RON Signaling Pathway,NA,0,NYU,week1
+960,OX40 Signaling Pathway,-0.447,0,NYU,week1
+961,PI3K Signaling in B Lymphocytes,0.707,0,NYU,week1
+962,MIF-mediated Glucocorticoid Regulation,NA,0,NYU,week1
+963,P2Y Purinergic Receptor Signaling Pathway,2.449,0,NYU,week1
+964,Intrinsic Prothrombin Activation Pathway,NA,0,NYU,week1
+965,IL-17A Signaling in Airway Cells,NA,0,NYU,week1
+966,Role of IL-17A in Arthritis,NA,0,NYU,week1
+967,IL-17A Signaling in Gastric Cells,NA,0,NYU,week1
+968,Role of IL-17F in Allergic Inflammatory Airway Diseases,NA,0,NYU,week1
+969,Differential Regulation of Cytokine Production in Macrophages and T Helper Cells by IL-17A and IL-17F,NA,0,NYU,week1
+970,Role of JAK family kinases in IL-6-type Cytokine Signaling,NA,0,NYU,week1
+971,Dopamine-DARPP32 Feedback in cAMP Signaling,0.378,0,NYU,week1
+972,Paxillin Signaling,0.447,0,NYU,week1
+973,Sertoli Cell-Sertoli Cell Junction Signaling,0.277,0,NYU,week1
+974,Gap Junction Signaling,0.535,0,NYU,week1
+975,Telomerase Signaling,-0.447,0,NYU,week1
+976,Mouse Embryonic Stem Cell Pluripotency,NA,0,NYU,week1
+977,Hematopoiesis from Pluripotent Stem Cells,NA,0,NYU,week1
+978,Transcriptional Regulatory Network in Embryonic Stem Cells,-1.89,0,NYU,week1
+979,eNOS Signaling,2.236,0,NYU,week1
+980,nNOS Signaling in Neurons,NA,0,NYU,week1
+981,VEGF Family Ligand-Receptor Interactions,1,0,NYU,week1
+982,ERBB Signaling,2.236,0,NYU,week1
+983,ERB2-ERBB3 Signaling,NA,0,NYU,week1
+984,ERBB4 Signaling,NA,0,NYU,week1
+985,GDNF Family Ligand-Receptor Interactions,1,0,NYU,week1
+986,Heparan Sulfate Biosynthesis,-0.447,0,NYU,week1
+987,Retinoate Biosynthesis I,NA,0,NYU,week1
+988,Thyroid Hormone Metabolism II (via Conjugation and/or Degradation),NA,0,NYU,week1
+989,Nicotine Degradation III,NA,0,NYU,week1
+990,Heparan Sulfate Biosynthesis (Late Stages),0,0,NYU,week1
+991,Melatonin Degradation I,NA,0,NYU,week1
+992,Triacylglycerol Degradation,NA,0,NYU,week1
+993,D-myo-inositol (1#4#5)-Trisphosphate Biosynthesis,NA,0,NYU,week1
+994,Tryptophan Degradation X (Mammalian# via Tryptamine),NA,0,NYU,week1
+995,Dermatan Sulfate Biosynthesis,-1,0,NYU,week1
+996,Dermatan Sulfate Biosynthesis (Late Stages),NA,0,NYU,week1
+997,Dermatan Sulfate Degradation (Metazoa),NA,0,NYU,week1
+998,Nicotine Degradation II,NA,0,NYU,week1
+999,Serotonin Degradation,NA,0,NYU,week1
+1000,TCA Cycle II (Eukaryotic),NA,0,NYU,week1
+1001,Retinol Biosynthesis,NA,0,NYU,week1
+1002,Gluconeogenesis I,NA,0,NYU,week1
+1003,Chondroitin Sulfate Biosynthesis (Late Stages),NA,0,NYU,week1
+1004,Superpathway of Melatonin Degradation,NA,0,NYU,week1
+1005,Noradrenaline and Adrenaline Degradation,NA,0,NYU,week1
+1006,Pregnenolone Biosynthesis,NA,0,NYU,week1
+1007,Acetone Degradation I (to Methylglyoxal),NA,0,NYU,week1
+1008,Glucocorticoid Biosynthesis,NA,0,NYU,week1
+1009,Mineralocorticoid Biosynthesis,NA,0,NYU,week1
+1010,Ethanol Degradation IV,NA,0,NYU,week1
+1011,Ethanol Degradation II,NA,0,NYU,week1
+1012,GŒ±i Signaling,1,0,NYU,week1
+1013,GŒ±s Signaling,0.447,0,NYU,week1
+1014,PEDF Signaling,NA,0,NYU,week1
+1015,Regulation of Cellular Mechanics by Calpain Protease,NA,0,NYU,week1
+1016,Role of p14/p19ARF in Tumor Suppression,NA,0,NYU,week1
+1017,TEC Kinase Signaling,0.832,0,NYU,week1
+1018,Adipogenesis pathway,1.134,0,NYU,week1
+1019,PCP (Planar Cell Polarity) Pathway,NA,0,NYU,week1
+1020,WNT/Ca+ pathway,NA,0,NYU,week1
+1021,Parkinson's Signaling Pathway,0.577,0,NYU,week1
+1022,EGF Signaling,NA,0,NYU,week1
+1023,SAPK/JNK Signaling,2.121,0,NYU,week1
+1024,PTEN Signaling,0.447,0,NYU,week1
+1025,Nitric Oxide Signaling in the Cardiovascular System,NA,0,NYU,week1
+1026,Amyloid Processing,NA,0,NYU,week1
+1027,FGF Signaling,NA,0,NYU,week1
+1028,GABA Receptor Signaling,NA,0,NYU,week1
+1029,Xenobiotic Metabolism Signaling,NA,0,NYU,week1
+1030,IL-4 Signaling,-0.943,0,NYU,week1
+1031,Antigen Presentation Pathway,NA,0,NYU,week1
+1032,B Cell Receptor Signaling,1.387,0,NYU,week1
+1033,Insulin Receptor Signaling,-0.816,0,NYU,week1
+1034,Neurotrophin/TRK Signaling,NA,0,NYU,week1
+1035,PPAR Signaling,-1.342,0,NYU,week1
+1036,Dopamine Receptor Signaling,NA,0,NYU,week1
+1037,cAMP-mediated signaling,-0.577,0,NYU,week1
+1038,p38 MAPK Signaling,NA,0,NYU,week1
+1039,Glutamate Receptor Signaling,NA,0,NYU,week1
+1040,TGF-Œ≤ Signaling,-0.447,0,NYU,week1
+1041,NF-Œ∫B Signaling,1.387,0,NYU,week1
+1042,T Cell Receptor Signaling,-1.606,0,NYU,week1
+1043,PDGF Signaling,NA,0,NYU,week1
+1044,BMP signaling pathway,1,0,NYU,week1
+1045,GPCR-Mediated Integration of Enteroendocrine Signaling Exemplified by an L Cell,NA,0,NYU,week1
+1046,Gustation Pathway,-0.378,0,NYU,week1
+1047,Phagosome Formation,1.616,0,NYU,week1
+1048,Phagosome Maturation,NA,0,NYU,week1
+1049,Macropinocytosis Signaling,NA,0,NYU,week1
+1050,Inflammasome pathway,NA,0,NYU,week1
+1051,Cancer Drug Resistance by Drug Efflux,NA,0,NYU,week1
+1052,IL-7 Signaling Pathway,NA,0,NYU,week1
+1053,Neuroinflammation Signaling Pathway,2.138,0,NYU,week1
+1054,Adrenomedullin signaling pathway,2.121,0,NYU,week1
+1055,Th17 Activation Pathway,0.378,0,NYU,week1
+1056,SPINK1 General Cancer Pathway,NA,0,NYU,week1
+1057,Endocannabinoid Neuronal Synapse Pathway,0.447,0,NYU,week1
+1058,Endocannabinoid Developing Neuron Pathway,NA,0,NYU,week1
+1059,Endocannabinoid Cancer Inhibition Pathway,-1.633,0,NYU,week1
+1060,Apelin Pancreas Signaling Pathway,NA,0,NYU,week1
+1061,Apelin Adipocyte Signaling Pathway,-1.342,0,NYU,week1
+1062,FAT10 Signaling Pathway,NA,0,NYU,week1
+1063,PFKFB4 Signaling Pathway,NA,0,NYU,week1
+1064,T Cell Exhaustion Signaling Pathway,-0.632,0,NYU,week1
+1065,Synaptogenesis Signaling Pathway,0.258,0,NYU,week1
+1066,Systemic Lupus Erythematosus in T Cell Signaling Pathway,1.213,0,NYU,week1
+1067,Systemic Lupus Erythematosus in B Cell Signaling Pathway,1.414,0,NYU,week1
+1068,Inhibition of ARE-Mediated mRNA Degradation Pathway,1.89,0,NYU,week1
+1069,Xenobiotic Metabolism General Signaling Pathway,0.707,0,NYU,week1
+1070,Xenobiotic Metabolism AHR Signaling Pathway,NA,0,NYU,week1
+1071,Xenobiotic Metabolism CAR Signaling Pathway,-1,0,NYU,week1
+1072,Xenobiotic Metabolism PXR Signaling Pathway,0.378,0,NYU,week1
+1073,Regulation of the Epithelial Mesenchymal Transition by Growth Factors Pathway,1.414,0,NYU,week1
+1074,MSP-RON Signaling in Macrophages Pathway,0.816,0,NYU,week1
+1075,Eicosanoid Signaling,0.577,0,NYU,week1
+1076,Role of MAPK Signaling in Promoting the Pathogenesis of Influenza,1.342,0,NYU,week1
+1077,Role of MAPK Signaling in Inhibiting the Pathogenesis of Influenza,NA,0,NYU,week1
+1078,Major pathway of rRNA processing in the nucleolus and cytosol,-3.9,11.1,NYU,week2
+1079,Eukaryotic Translation Initiation,-3.873,8.79,NYU,week2
+1080,Ribosomal Quality Control Signaling Pathway,-3.606,4.23,NYU,week2
+1081,Eukaryotic Translation Elongation,-3.464,7.07,NYU,week2
+1082,Eukaryotic Translation Termination,-3.464,7.07,NYU,week2
+1083,SRP-dependent cotranslational protein targeting to membrane,-3.464,6.35,NYU,week2
+1084,Response of EIF2AK4 (GCN2) to amino acid deficiency,-3.317,6.9,NYU,week2
+1085,Nonsense-Mediated Decay (NMD),-3.317,6.33,NYU,week2
+1086,Selenoamino acid metabolism,-3.051,7.1,NYU,week2
+1087,rRNA modification in the nucleus and cytosol,-2.449,3.51,NYU,week2
+1088,Dopamine-DARPP32 Feedback in cAMP Signaling,-2.449,1.9,NYU,week2
+1089,EIF2 Signaling,-2.309,7.65,NYU,week2
+1090,Regulation of IL-2 Expression in Activated and Anergic T Lymphocytes,-2.309,1.65,NYU,week2
+1091,CREB Signaling in Neurons,-2.111,1.16,NYU,week2
+1092,ICOS-ICOSL Signaling in T Helper Cells,-2,1.1,NYU,week2
+1093,G Protein Signaling Mediated by Tubby,-1.897,1.02,NYU,week2
+1094,FAK Signaling,-1.789,1.67,NYU,week2
+1095,T Cell Receptor Signaling,-1.698,2.38,NYU,week2
+1096,TCR signaling,-1.667,4.32,NYU,week2
+1097,Class A/1 (Rhodopsin-like receptors),-1.667,1.47,NYU,week2
+1098,BBSome Signaling Pathway,-1.667,1.18,NYU,week2
+1099,PKCŒ∏ Signaling in T Lymphocytes,-1.667,1.15,NYU,week2
+1100,Synaptic Long Term Potentiation,-1.633,2.68,NYU,week2
+1101,CDK5 Signaling,-1.633,2.36,NYU,week2
+1102,ROBO SLIT Signaling Pathway,-1.633,2.12,NYU,week2
+1103,Actin Cytoskeleton Signaling,-1.633,1.79,NYU,week2
+1104,CD28 Signaling in T Helper Cells,-1.633,1.33,NYU,week2
+1105,Chaperone Mediated Autophagy Signaling Pathway,-1.508,0.64,NYU,week2
+1106,Costimulation by the CD28 family,-1.414,3.41,NYU,week2
+1107,Macropinocytosis Signaling,-1.342,3.29,NYU,week2
+1108,Kinetochore Metaphase Signaling Pathway,-1.342,1.76,NYU,week2
+1109,Cardiac Œ≤-adrenergic Signaling,-1.342,1.48,NYU,week2
+1110,ERK/MAPK Signaling,-1.134,2.02,NYU,week2
+1111,Transcriptional Regulation by VENTX,-1,2.72,NYU,week2
+1112,Non-Small Cell Lung Cancer Signaling,-1,1.41,NYU,week2
+1113,Cargo recognition for clathrin-mediated endocytosis,-1,1.29,NYU,week2
+1114,PPAR Signaling,-1,1.26,NYU,week2
+1115,P2Y Purinergic Receptor Signaling Pathway,-1,0.997,NYU,week2
+1116,Phospholipase C Signaling,-1,0.627,NYU,week2
+1117,Th2 Pathway,-0.816,2.55,NYU,week2
+1118,Semaphorin Neuronal Repulsive Signaling Pathway,-0.816,1.85,NYU,week2
+1119,Production of Nitric Oxide and Reactive Oxygen Species in Macrophages,-0.816,1.37,NYU,week2
+1120,G-Protein Coupled Receptor Signaling,-0.775,1.82,NYU,week2
+1121,Chemokine Signaling,-0.707,5.9,NYU,week2
+1122,Th1 Pathway,-0.707,4.35,NYU,week2
+1123,Role of NFAT in Regulation of the Immune Response,-0.577,0.801,NYU,week2
+1124,Signaling by FGFR1,-0.447,3.21,NYU,week2
+1125,IL-10 Signaling,-0.447,2.33,NYU,week2
+1126,RHOA Signaling,-0.447,1.62,NYU,week2
+1127,Glioma Signaling,-0.447,1.55,NYU,week2
+1128,S100 Family Signaling Pathway,0.243,2.36,NYU,week2
+1129,Molecular Mechanisms of Cancer,0.243,1.93,NYU,week2
+1130,Breast Cancer Regulation by Stathmin1,0.258,2.48,NYU,week2
+1131,Chronic Myeloid Leukemia Signaling,0.333,1.88,NYU,week2
+1132,Pulmonary Fibrosis Idiopathic Signaling Pathway,0.333,1.52,NYU,week2
+1133,Ferroptosis Signaling Pathway,0.378,2.64,NYU,week2
+1134,Signaling by Rho Family GTPases,0.378,1.57,NYU,week2
+1135,Thrombopoietin Signaling,0.447,2.8,NYU,week2
+1136,Prolactin Signaling,0.447,2.75,NYU,week2
+1137,Neurotrophin/TRK Signaling,0.447,2.4,NYU,week2
+1138,STAT3 Pathway,0.447,1.97,NYU,week2
+1139,Mouse Embryonic Stem Cell Pluripotency,0.447,1.92,NYU,week2
+1140,D-myo-inositol (1#4#5#6)-Tetrakisphosphate Biosynthesis,0.447,1.87,NYU,week2
+1141,D-myo-inositol (3#4#5#6)-tetrakisphosphate Biosynthesis,0.447,1.87,NYU,week2
+1142,NAD Signaling Pathway,0.447,1.82,NYU,week2
+1143,Integrin Signaling,0.447,1.66,NYU,week2
+1144,HOTAIR Regulatory Pathway,0.447,1.63,NYU,week2
+1145,3-phosphoinositide Biosynthesis,0.447,1.59,NYU,week2
+1146,RAC Signaling,0.447,1.43,NYU,week2
+1147,MSP-RON Signaling in Cancer Cells Pathway,0.447,1.38,NYU,week2
+1148,Macrophage Alternative Activation Signaling Pathway,0.447,1.37,NYU,week2
+1149,Corticotropin Releasing Hormone Signaling,0.447,1.26,NYU,week2
+1150,Mitochondrial Division Signaling Pathway,0.447,1.15,NYU,week2
+1151,CXCR4 Signaling,0.447,1.14,NYU,week2
+1152,Endothelin-1 Signaling,0.447,0.935,NYU,week2
+1153,Synaptic Long Term Depression,0.447,0.902,NYU,week2
+1154,Multiple Sclerosis Signaling Pathway,0.447,0.785,NYU,week2
+1155,Type I Diabetes Mellitus Signaling,0.447,0.62,NYU,week2
+1156,Phagosome Formation,0.471,3.24,NYU,week2
+1157,Systemic Lupus Erythematosus in T Cell Signaling Pathway,0.535,2.97,NYU,week2
+1158,Ribonucleotide Reductase Signaling Pathway,0.707,3.26,NYU,week2
+1159,Cardiac Hypertrophy Signaling,0.707,1.64,NYU,week2
+1160,RAF/MAP kinase cascade,0.707,1.62,NYU,week2
+1161,Protein Ubiquitination Pathway,0.707,1.48,NYU,week2
+1162,Acute Myeloid Leukemia Signaling,0.816,3.65,NYU,week2
+1163,Role of JAK family kinases in IL-6-type Cytokine Signaling,0.816,3.08,NYU,week2
+1164,ERBB Signaling,0.816,2.83,NYU,week2
+1165,Role of MAPK Signaling in Promoting the Pathogenesis of Influenza,0.816,2.36,NYU,week2
+1166,Neuregulin Signaling,0.816,2.29,NYU,week2
+1167,Fcgamma receptor (FCGR) dependent phagocytosis,0.816,2.17,NYU,week2
+1168,Endocannabinoid Cancer Inhibition Pathway,0.816,1.87,NYU,week2
+1169,Fc epsilon receptor (FCERI) signaling,0.816,1.69,NYU,week2
+1170,HER-2 Signaling in Breast Cancer,0.816,1.48,NYU,week2
+1171,Intra-Golgi and retrograde Golgi-to-ER traffic,0.816,1.26,NYU,week2
+1172,Sheddase Signaling Pathway,0.816,1.25,NYU,week2
+1173,NRF2-mediated Oxidative Stress Response,0.816,1.16,NYU,week2
+1174,Neuroinflammation Signaling Pathway,0.816,0.815,NYU,week2
+1175,RHO GTPase cycle,0.832,2.13,NYU,week2
+1176,Hepatic Fibrosis Signaling Pathway,0.905,1.62,NYU,week2
+1177,Fc Epsilon RI Signaling,1,4.49,NYU,week2
+1178,Signaling by Erythropoietin,1,3.45,NYU,week2
+1179,GPVI-mediated activation cascade,1,2.94,NYU,week2
+1180,Signaling by EGFR,1,2.28,NYU,week2
+1181,Senescence Pathway,1,2.16,NYU,week2
+1182,IL-1 Signaling,1,2.02,NYU,week2
+1183,IL-2 Signaling,1,2.01,NYU,week2
+1184,Role of JAK1 and JAK3 in Œ≥c Cytokine Signaling,1,1.88,NYU,week2
+1185,ERK5 Signaling,1,1.77,NYU,week2
+1186,AMPK Signaling,1,1.77,NYU,week2
+1187,Angiopoietin Signaling,1,1.72,NYU,week2
+1188,TREM1 Signaling,1,1.68,NYU,week2
+1189,IL-17A Signaling in Fibroblasts,1,1.66,NYU,week2
+1190,Neutrophil Extracellular Trap Signaling Pathway,1,1.65,NYU,week2
+1191,Signaling by NTRK1 (TRKA),1,1.65,NYU,week2
+1192,Estrogen-Dependent Breast Cancer Signaling,1,1.61,NYU,week2
+1193,JAK/STAT Signaling,1,1.61,NYU,week2
+1194,Synaptogenesis Signaling Pathway,1,1.58,NYU,week2
+1195,LPS-stimulated MAPK Signaling,1,1.58,NYU,week2
+1196,Glucose metabolism,1,1.56,NYU,week2
+1197,FGF Signaling,1,1.56,NYU,week2
+1198,Macrophage Classical Activation Signaling Pathway,1,1.4,NYU,week2
+1199,TGF-Œ≤ Signaling,1,1.4,NYU,week2
+1200,Apelin Cardiomyocyte Signaling Pathway,1,1.36,NYU,week2
+1201,Interleukin-4 and Interleukin-13 signaling,1,1.22,NYU,week2
+1202,HMGB1 Signaling,1,1.21,NYU,week2
+1203,White Adipose Tissue Browning Pathway,1,0.954,NYU,week2
+1204,Ephrin Receptor Signaling,1,0.876,NYU,week2
+1205,Xenobiotic Metabolism General Signaling Pathway,1,0.767,NYU,week2
+1206,Dendritic Cell Maturation,1,0.735,NYU,week2
+1207,Th17 Activation Pathway,1,0.69,NYU,week2
+1208,Protein Sorting Signaling Pathway,1,0.654,NYU,week2
+1209,HIF1Œ± Signaling,1.069,5.99,NYU,week2
+1210,Serotonin Receptor Signaling,1.069,2.77,NYU,week2
+1211,Insulin Receptor Signaling,1.134,3.24,NYU,week2
+1212,mRNA 3 Prime End Processing Signaling Pathway,1.134,3.13,NYU,week2
+1213,IL-17 Signaling,1.134,1.88,NYU,week2
+1214,Adrenomedullin signaling pathway,1.134,1.73,NYU,week2
+1215,ID1 Signaling Pathway,1.134,1.71,NYU,week2
+1216,IL-8 Signaling,1.134,1.67,NYU,week2
+1217,Opioid Signaling Pathway,1.134,1.46,NYU,week2
+1218,TEC Kinase Signaling,1.134,1.34,NYU,week2
+1219,NF-Œ∫B Signaling,1.134,1.1,NYU,week2
+1220,Cardiac Hypertrophy Signaling (Enhanced),1.155,1.55,NYU,week2
+1221,Eicosanoid Signaling,1.265,2.83,NYU,week2
+1222,Systemic Lupus Erythematosus in B Cell Signaling Pathway,1.265,0.764,NYU,week2
+1223,CTLA4 Signaling in Cytotoxic T Lymphocytes,1.291,1.76,NYU,week2
+1224,Signaling by CSF1 (M-CSF) in myeloid cells,1.342,4.3,NYU,week2
+1225,Signaling by PDGF,1.342,2.99,NYU,week2
+1226,RAB geranylgeranylation,1.342,2.77,NYU,week2
+1227,GP6 Signaling Pathway,1.342,2.12,NYU,week2
+1228,ILK Signaling,1.342,1.78,NYU,week2
+1229,PD-1# PD-L1 cancer immunotherapy pathway,1.342,1.75,NYU,week2
+1230,IL-15 Production,1.342,1.63,NYU,week2
+1231,Endocannabinoid Developing Neuron Pathway,1.342,1.57,NYU,week2
+1232,Interleukin-1 family signaling,1.342,1.54,NYU,week2
+1233,Apelin Endothelial Signaling Pathway,1.342,1.37,NYU,week2
+1234,PIP3 activates AKT signaling,1.342,1.33,NYU,week2
+1235,GNRH Signaling,1.342,0.949,NYU,week2
+1236,Orexin Signaling Pathway,1.342,0.665,NYU,week2
+1237,Cyclophilin Signaling Pathway,1.342,0.624,NYU,week2
+1238,Tumor Microenvironment Pathway,1.414,2.55,NYU,week2
+1239,Role of Tissue Factor in Cancer,1.414,2.16,NYU,week2
+1240,Cell surface interactions at the vascular wall,1.414,2.09,NYU,week2
+1241,Pathogen Induced Cytokine Storm Signaling Pathway,1.508,2.26,NYU,week2
+1242,Estrogen Receptor Signaling,1.508,1.65,NYU,week2
+1243,GM-CSF Signaling,1.633,4.41,NYU,week2
+1244,FLT3 Signaling in Hematopoietic Progenitor Cells,1.633,3.11,NYU,week2
+1245,Cholecystokinin/Gastrin-mediated Signaling,1.633,2.33,NYU,week2
+1246,IL-6 Signaling,1.633,2.12,NYU,week2
+1247,Coronavirus Pathogenesis Pathway,1.633,1.64,NYU,week2
+1248,Ion channel transport,1.633,1.45,NYU,week2
+1249,Acute Phase Response Signaling,1.633,1.37,NYU,week2
+1250,Leukocyte Extravasation Signaling,1.633,1.35,NYU,week2
+1251,Sertoli Cell-Germ Cell Junction Signaling Pathway (Enhanced),1.633,1.02,NYU,week2
+1252,Neddylation,1.633,0.96,NYU,week2
+1253,Wound Healing Signaling Pathway,1.633,0.918,NYU,week2
+1254,Pulmonary Healing Signaling Pathway,1.667,2.78,NYU,week2
+1255,Pancreatic Secretion Signaling Pathway,1.667,2.19,NYU,week2
+1256,Insulin Secretion Signaling Pathway,1.667,1.85,NYU,week2
+1257,Role of Macrophages# Fibroblasts and Endothelial Cells in Rheumatoid Arthritis,1.667,1.83,NYU,week2
+1258,Myelination Signaling Pathway,1.667,1.49,NYU,week2
+1259,Class I MHC mediated antigen processing and presentation,1.732,2.29,NYU,week2
+1260,Cellular Effects of Sildenafil (Viagra),1.886,2.98,NYU,week2
+1261,Regulation of the Epithelial Mesenchymal Transition by Growth Factors Pathway,1.89,1.82,NYU,week2
+1262,T Cell Exhaustion Signaling Pathway,1.89,1.71,NYU,week2
+1263,Glycation Signaling Pathway,1.89,1.51,NYU,week2
+1264,Myogenesis,2,3.26,NYU,week2
+1265,FLT3 Signaling,2,2.76,NYU,week2
+1266,Signaling by SCF-KIT,2,2.61,NYU,week2
+1267,p38 MAPK Signaling,2,2.2,NYU,week2
+1268,Interleukin-3# Interleukin-5 and GM-CSF signaling,2,2.19,NYU,week2
+1269,Role of JAK2 in Hormone-like Cytokine Signaling,2,1.96,NYU,week2
+1270,Toll-like Receptor Signaling,2,1.72,NYU,week2
+1271,Platelet homeostasis,2,1.56,NYU,week2
+1272,Role of PKR in Interferon Induction and Antiviral Response,2,1.42,NYU,week2
+1273,IL-13 Signaling Pathway,2,1.07,NYU,week2
+1274,G alpha (s) signalling events,2,0.897,NYU,week2
+1275,Signaling by the B Cell Receptor (BCR),2,0.723,NYU,week2
+1276,Antiproliferative Role of TOB in T Cell Signaling,2,0.687,NYU,week2
+1277,IL-27 Signaling Pathway,2.236,1.48,NYU,week2
+1278,C-type lectin receptors (CLRs),2.236,1.36,NYU,week2
+1279,Nuclear Cytoskeleton Signaling Pathway,2.236,0.752,NYU,week2
+1280,B Cell Receptor Signaling,2.333,1.33,NYU,week2
+1281,Signaling by CSF3 (G-CSF),2.449,5.63,NYU,week2
+1282,Neutrophil degranulation,4.426,9.52,NYU,week2
+1283,Interferon alpha/beta signaling,3.9,8.76,External,week1
+1284,STAT3 Pathway,0.471,8.08,External,week1
+1285,Acute Myeloid Leukemia Signaling,-1.387,8.05,External,week1
+1286,Th1 and Th2 Activation Pathway,NA,7.15,External,week1
+1287,TREM1 Signaling,3.051,6.87,External,week1
+1288,Molecular Mechanisms of Cancer,0.602,6.46,External,week1
+1289,Pathogen Induced Cytokine Storm Signaling Pathway,3.773,6.34,External,week1
+1290,GM-CSF Signaling,0.302,6.11,External,week1
+1291,Neutrophil degranulation,4.907,6.08,External,week1
+1292,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,-1.89,5.89,External,week1
+1293,Pulmonary Healing Signaling Pathway,-0.577,5.84,External,week1
+1294,Th1 Pathway,0.471,5.76,External,week1
+1295,Prolactin Signaling,-0.728,5.61,External,week1
+1296,Cachexia Signaling Pathway,1.183,5.59,External,week1
+1297,Interferon gamma signaling,2.668,5.48,External,week1
+1298,IL-12 Signaling and Production in Macrophages,-0.2,5.34,External,week1
+1299,Class I MHC mediated antigen processing and presentation,2.082,5.23,External,week1
+1300,Glucocorticoid Receptor Signaling,NA,5.23,External,week1
+1301,Interferon Signaling,2.646,5.23,External,week1
+1302,FcŒ≥ Receptor-mediated Phagocytosis in Macrophages and Monocytes,1.807,5.15,External,week1
+1303,Hepatic Fibrosis Signaling Pathway,1,5.04,External,week1
+1304,Cardiac Hypertrophy Signaling (Enhanced),0,4.98,External,week1
+1305,Chronic Myeloid Leukemia Signaling,-0.365,4.92,External,week1
+1306,ID1 Signaling Pathway,-0.408,4.86,External,week1
+1307,Natural Killer Cell Signaling,0.229,4.86,External,week1
+1308,IL-8 Signaling,0.943,4.72,External,week1
+1309,Epithelial Adherens Junction Signaling,2.236,4.71,External,week1
+1310,Pyroptosis Signaling Pathway,3.162,4.62,External,week1
+1311,RHO GTPase cycle,1.543,4.6,External,week1
+1312,TCR signaling,0,4.55,External,week1
+1313,Breast Cancer Regulation by Stathmin1,-0.302,4.5,External,week1
+1314,Opioid Signaling Pathway,0,4.48,External,week1
+1315,JAK/STAT Signaling,0.277,4.48,External,week1
+1316,HER-2 Signaling in Breast Cancer,0,4.45,External,week1
+1317,Colorectal Cancer Metastasis Signaling,0,4.43,External,week1
+1318,Interleukin-10 signaling,3.162,4.41,External,week1
+1319,Hepatic Fibrosis / Hepatic Stellate Cell Activation,NA,4.37,External,week1
+1320,ERB2-ERBB3 Signaling,0.302,4.32,External,week1
+1321,Role of Macrophages# Fibroblasts and Endothelial Cells in Rheumatoid Arthritis,0.539,4.15,External,week1
+1322,HMGB1 Signaling,1.807,4.14,External,week1
+1323,p38 MAPK Signaling,0.775,4.1,External,week1
+1324,Phagosome Formation,1.697,4.08,External,week1
+1325,Generic Transcription Pathway,-4.323,4.07,External,week1
+1326,G-Protein Coupled Receptor Signaling,1.664,4.04,External,week1
+1327,Mouse Embryonic Stem Cell Pluripotency,-1.069,3.99,External,week1
+1328,Transcriptional Regulatory Network in Embryonic Stem Cells,0.229,3.99,External,week1
+1329,Lung Ionic Balance Signaling Pathway,1.043,3.98,External,week1
+1330,Transcriptional regulation of granulopoiesis,2.333,3.92,External,week1
+1331,Factors involved in megakaryocyte development and platelet production,0,3.92,External,week1
+1332,Tumor Microenvironment Pathway,1.606,3.88,External,week1
+1333,Regulation of the Epithelial Mesenchymal Transition by Growth Factors Pathway,1.091,3.85,External,week1
+1334,Role of Tissue Factor in Cancer,1.46,3.8,External,week1
+1335,Apelin Endothelial Signaling Pathway,-0.832,3.78,External,week1
+1336,NAFLD Signaling Pathway,2.711,3.73,External,week1
+1337,fMLP Signaling in Neutrophils,-0.577,3.73,External,week1
+1338,Renin-Angiotensin Signaling,-0.905,3.71,External,week1
+1339,GŒ±i Signaling,1.941,3.71,External,week1
+1340,Osteoarthritis Pathway,0.5,3.7,External,week1
+1341,Pyroptosis,2.646,3.69,External,week1
+1342,IL-15 Production,1.069,3.67,External,week1
+1343,Necroptosis Signaling Pathway,0.943,3.6,External,week1
+1344,Circadian Rhythm Signaling,NA,3.58,External,week1
+1345,Asparagine N-linked glycosylation,-2.5,3.55,External,week1
+1346,PKR-mediated signaling,1.732,3.53,External,week1
+1347,Multiple Sclerosis Signaling Pathway,2.558,3.53,External,week1
+1348,CGAS-STING Signaling Pathway,2.324,3.53,External,week1
+1349,Serotonin Receptor Signaling,0.973,3.52,External,week1
+1350,Role of PKR in Interferon Induction and Antiviral Response,2.714,3.49,External,week1
+1351,ERK/MAPK Signaling,-0.655,3.45,External,week1
+1352,Role of JAK1 and JAK3 in Œ≥c Cytokine Signaling,-0.302,3.42,External,week1
+1353,Th2 Pathway,-0.5,3.42,External,week1
+1354,Role of Hypercytokinemia/hyperchemokinemia in the Pathogenesis of Influenza,3.162,3.41,External,week1
+1355,IL-6 Signaling,0.775,3.39,External,week1
+1356,IL-10 Signaling,0.943,3.39,External,week1
+1357,Signaling by CSF3 (G-CSF),2.646,3.39,External,week1
+1358,FLT3 Signaling,1.414,3.39,External,week1
+1359,Cholecystokinin/Gastrin-mediated Signaling,0.535,3.37,External,week1
+1360,PPARŒ±/RXRŒ± Activation,-1,3.34,External,week1
+1361,Interleukin-15 signaling,1.342,3.32,External,week1
+1362,Signaling by TGFBR3,1.667,3.3,External,week1
+1363,cAMP-mediated signaling,0.688,3.29,External,week1
+1364,Costimulation by the CD28 family,-1,3.28,External,week1
+1365,Role of NFAT in Cardiac Hypertrophy,-0.229,3.26,External,week1
+1366,CREB Signaling in Neurons,-0.316,3.25,External,week1
+1367,PPAR Signaling,0.277,3.23,External,week1
+1368,IL-27 Signaling Pathway,1.807,3.21,External,week1
+1369,Primary Immunodeficiency Signaling,NA,3.2,External,week1
+1370,RIPK1-mediated regulated necrosis,2.646,3.2,External,week1
+1371,Hepatitis B Chronic Liver Pathogenesis Signaling Pathway,-1.147,3.2,External,week1
+1372,Oxytocin in Brain Signaling Pathway,-0.688,3.19,External,week1
+1373,Cardiac Hypertrophy Signaling,1.091,3.18,External,week1
+1374,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,2.121,3.16,External,week1
+1375,IL-2 Signaling,-0.632,3.15,External,week1
+1376,Tryptophan Degradation III (Eukaryotic),-1,3.14,External,week1
+1377,Inflammasome pathway,2,3.14,External,week1
+1378,Crosstalk between Dendritic Cells and Natural Killer Cells,-0.707,3.14,External,week1
+1379,Interleukin-4 and Interleukin-13 signaling,0.832,3.11,External,week1
+1380,Thrombopoietin Signaling,-1.265,3.09,External,week1
+1381,Granulocyte Adhesion and Diapedesis,NA,3.08,External,week1
+1382,HOTAIR Regulatory Pathway,-0.775,3.03,External,week1
+1383,Integrin Signaling,0.471,3,External,week1
+1384,CXCR4 Signaling,0.277,3,External,week1
+1385,Erythropoietin Signaling Pathway,-2,3,External,week1
+1386,Glycation Signaling Pathway,1.528,2.96,External,week1
+1387,Protein Kinase A Signaling,-2.236,2.96,External,week1
+1388,IL-9 Signaling,0,2.96,External,week1
+1389,RHO GTPases Activate WASPs and WAVEs,0.707,2.95,External,week1
+1390,Interleukin-20 family signaling,1.633,2.94,External,week1
+1391,Interleukin-3# Interleukin-5 and GM-CSF signaling,1.667,2.93,External,week1
+1392,Clathrin-mediated endocytosis,1.291,2.92,External,week1
+1393,Activin Inhibin Signaling Pathway,0.655,2.92,External,week1
+1394,HIF1Œ± Signaling,0.229,2.92,External,week1
+1395,FAK Signaling,0.492,2.88,External,week1
+1396,Germ Cell-Sertoli Cell Junction Signaling,NA,2.88,External,week1
+1397,IL-7 Signaling Pathway,-0.632,2.87,External,week1
+1398,Folate Signaling Pathway,-0.333,2.87,External,week1
+1399,Cellular Effects of Sildenafil (Viagra),-1.18,2.86,External,week1
+1400,ATF4 activates genes in response to endoplasmic reticulum stress,1.633,2.85,External,week1
+1401,Signaling by NTRK1 (TRKA),0.905,2.83,External,week1
+1402,Chemokine Signaling,0.632,2.83,External,week1
+1403,Interleukin-2 family signaling,0.707,2.82,External,week1
+1404,Neddylation,0.209,2.81,External,week1
+1405,Detoxification of Reactive Oxygen Species,1.89,2.81,External,week1
+1406,Gene and protein expression by JAK-STAT signaling after IL-12 stimulation,-2.646,2.81,External,week1
+1407,Ephrin Receptor Signaling,1.789,2.78,External,week1
+1408,RAR Activation,0.343,2.78,External,week1
+1409,S100 Family Signaling Pathway,1.286,2.77,External,week1
+1410,Telomerase Signaling,-0.632,2.74,External,week1
+1411,Acute Phase Response Signaling,1.5,2.72,External,week1
+1412,Deubiquitination,1.633,2.72,External,week1
+1413,Immunogenic Cell Death Signaling Pathway,1.897,2.72,External,week1
+1414,Ferroptosis Signaling Pathway,-0.775,2.69,External,week1
+1415,Mitochondrial translation,-3.464,2.68,External,week1
+1416,TGF-Œ≤ Signaling,-0.302,2.68,External,week1
+1417,Regulation of the Epithelial-Mesenchymal Transition Pathway,NA,2.64,External,week1
+1418,Protein folding,1.155,2.6,External,week1
+1419,ISG15 antiviral mechanism,1.897,2.6,External,week1
+1420,Class A/1 (Rhodopsin-like receptors),2.646,2.6,External,week1
+1421,BBSome Signaling Pathway,0.522,2.59,External,week1
+1422,Mitochondrial iron-sulfur cluster biogenesis,-1,2.59,External,week1
+1423,Protein Sorting Signaling Pathway,0.471,2.58,External,week1
+1424,Gap Junction Signaling,-0.6,2.58,External,week1
+1425,PDGF Signaling,0.302,2.57,External,week1
+1426,Sperm Motility,-1.342,2.54,External,week1
+1427,Irritable Bowel Syndrome Signaling Pathway,3.8,2.52,External,week1
+1428,Glycerophospholipid biosynthesis,1.069,2.52,External,week1
+1429,Mitochondrial biogenesis,-0.333,2.51,External,week1
+1430,Regulation of mRNA stability by proteins that bind AU-rich elements,0.302,2.5,External,week1
+1431,Salvage Pathways of Pyrimidine Deoxyribonucleotides,NA,2.49,External,week1
+1432,MSP-RON Signaling in Cancer Cells Pathway,-1.155,2.48,External,week1
+1433,Role of IL-17A in Psoriasis,NA,2.46,External,week1
+1434,RAF/MAP kinase cascade,0.471,2.46,External,week1
+1435,G Beta Gamma Signaling,0.832,2.46,External,week1
+1436,Autism Signaling Pathway,0.626,2.46,External,week1
+1437,Role of Chondrocytes in Rheumatoid Arthritis Signaling Pathway,1.941,2.45,External,week1
+1438,NF-Œ∫B Activation by Viruses,-1.667,2.43,External,week1
+1439,MicroRNA Biogenesis Signaling Pathway,-1.886,2.43,External,week1
+1440,C-type lectin receptors (CLRs),0.775,2.42,External,week1
+1441,Iron homeostasis signaling pathway,NA,2.42,External,week1
+1442,Degradation of beta-catenin by the destruction complex,0.378,2.42,External,week1
+1443,Ceramide Signaling,0,2.42,External,week1
+1444,Oncostatin M Signaling,0.378,2.42,External,week1
+1445,WNT/Œ≤-catenin Signaling,-0.832,2.41,External,week1
+1446,Regulation of TLR by endogenous ligand,2.236,2.41,External,week1
+1447,Endocannabinoid Cancer Inhibition Pathway,1.732,2.4,External,week1
+1448,Thyroid Cancer Signaling,-1.897,2.39,External,week1
+1449,IGF-1 Signaling,0,2.39,External,week1
+1450,MAPK6/MAPK4 signaling,-1.342,2.38,External,week1
+1451,Beta-catenin independent WNT signaling,-0.577,2.38,External,week1
+1452,CD40 Signaling,-0.707,2.37,External,week1
+1453,P2Y Purinergic Receptor Signaling Pathway,-2.111,2.37,External,week1
+1454,Eicosanoid Signaling,-1.091,2.35,External,week1
+1455,Estrogen Receptor Signaling,0,2.35,External,week1
+1456,Thrombin Signaling,-0.535,2.34,External,week1
+1457,GNRH Signaling,0,2.33,External,week1
+1458,Production of Nitric Oxide and Reactive Oxygen Species in Macrophages,1.291,2.33,External,week1
+1459,Neuroinflammation Signaling Pathway,3.273,2.33,External,week1
+1460,Inhibition of ARE-Mediated mRNA Degradation Pathway,0.302,2.32,External,week1
+1461,IL-3 Signaling,-1,2.31,External,week1
+1462,CLEAR Signaling Pathway,-1.706,2.3,External,week1
+1463,NOD1/2 Signaling Pathway,2.324,2.29,External,week1
+1464,CCR3 Signaling in Eosinophils,-1.414,2.28,External,week1
+1465,Fcgamma receptor (FCGR) dependent phagocytosis,0.258,2.25,External,week1
+1466,Caspase activation via Death Receptors in the presence of ligand,2,2.24,External,week1
+1467,Œ±-Adrenergic Signaling,-0.333,2.23,External,week1
+1468,RAC Signaling,0.832,2.22,External,week1
+1469,CDX Gastrointestinal Cancer Signaling Pathway,1.213,2.22,External,week1
+1470,PTEN Signaling,0.535,2.21,External,week1
+1471,Remodeling of Epithelial Adherens Junctions,NA,2.21,External,week1
+1472,PEDF Signaling,-1.667,2.2,External,week1
+1473,Formaldehyde Oxidation II (Glutathione-dependent),NA,2.19,External,week1
+1474,Role of Pattern Recognition Receptors in Recognition of Bacteria and Viruses,0.707,2.18,External,week1
+1475,GŒ±q Signaling,-0.632,2.18,External,week1
+1476,Reelin Signaling in Neurons,0.535,2.17,External,week1
+1477,Endometrial Cancer Signaling,-1.134,2.15,External,week1
+1478,Glutaryl-CoA Degradation,NA,2.14,External,week1
+1479,Protein Ubiquitination Pathway,0.853,2.13,External,week1
+1480,PI3K/AKT Signaling,0.707,2.11,External,week1
+1481,Glioma Signaling,-0.905,2.11,External,week1
+1482,Retinoic acid Mediated Apoptosis Signaling,1.89,2.1,External,week1
+1483,BMAL1:CLOCK#NPAS2 activates circadian gene expression,2.236,2.1,External,week1
+1484,BAG2 Signaling Pathway,NA,2.09,External,week1
+1485,Cyclophilin Signaling Pathway,0.218,2.08,External,week1
+1486,Macrophage Classical Activation Signaling Pathway,2.309,2.08,External,week1
+1487,Sirtuin Signaling Pathway,2.496,2.08,External,week1
+1488,Triglyceride metabolism,0.816,2.08,External,week1
+1489,tRNA Charging,-0.816,2.08,External,week1
+1490,Differential Regulation of Cytokine Production in Macrophages and T Helper Cells by IL-17A and IL-17F,NA,2.05,External,week1
+1491,Oxytocin Signaling Pathway,0.626,2.03,External,week1
+1492,Insulin Secretion Signaling Pathway,0,2.03,External,week1
+1493,Interleukin-9 signaling,NA,2,External,week1
+1494,Folate Transformations I,NA,2,External,week1
+1495,Mitotic G1 phase and G1/S transition,0.905,2,External,week1
+1496,HGF Signaling,0,2,External,week1
+1497,Semaphorin interactions,2.121,1.98,External,week1
+1498,UFMylation Signaling Pathway,0,1.98,External,week1
+1499,Growth Hormone Signaling,0,1.98,External,week1
+1500,RHO GTPases activate CIT,2,1.96,External,week1
+1501,RHO GTPases Activate ROCKs,2,1.96,External,week1
+1502,Apoptosis Signaling,1.414,1.96,External,week1
+1503,VDR/RXR Activation,0.816,1.94,External,week1
+1504,Stearate Biosynthesis I (Animals),0.816,1.94,External,week1
+1505,G alpha (i) signalling events,2.4,1.92,External,week1
+1506,Phosphatidylglycerol Biosynthesis II (Non-plastidic),1.342,1.9,External,week1
+1507,Carnitine synthesis,NA,1.9,External,week1
+1508,Mitochondrial Division Signaling Pathway,0.775,1.9,External,week1
+1509,KEAP1-NFE2L2 pathway,0,1.87,External,week1
+1510,WNT/SHH Axonal Guidance Signaling Pathway,0.535,1.87,External,week1
+1511,ERBB4 Signaling,-1.414,1.87,External,week1
+1512,Activation of gene expression by SREBF (SREBP),1.633,1.87,External,week1
+1513,ISGylation Signaling Pathway,2.714,1.84,External,week1
+1514,Signaling by CSF1 (M-CSF) in myeloid cells,1.342,1.84,External,week1
+1515,Somitogenesis,0.378,1.83,External,week1
+1516,SPINK1 General Cancer Pathway,0,1.83,External,week1
+1517,Signaling by SCF-KIT,0,1.82,External,week1
+1518,B Cell Activating Factor Signaling,-0.447,1.82,External,week1
+1519,FLT3 Signaling in Hematopoietic Progenitor Cells,-0.333,1.81,External,week1
+1520,Signaling by the B Cell Receptor (BCR),-1.291,1.81,External,week1
+1521,Transcriptional regulation by RUNX3,0,1.81,External,week1
+1522,Insulin Receptor Signaling,-0.832,1.8,External,week1
+1523,rRNA modification in the nucleus and cytosol,-2.828,1.79,External,week1
+1524,Parkinson's Signaling Pathway,2.065,1.79,External,week1
+1525,Glioblastoma Multiforme Signaling,-0.535,1.79,External,week1
+1526,RHO GTPases activate IQGAPs,2.236,1.78,External,week1
+1527,GŒ±s Signaling,0.378,1.78,External,week1
+1528,VEGF Signaling,0,1.78,External,week1
+1529,Ephrin A Signaling,0,1.78,External,week1
+1530,Netrin-1 signaling,-0.816,1.77,External,week1
+1531,Signaling by Leptin,NA,1.77,External,week1
+1532,Endocannabinoid Developing Neuron Pathway,-1,1.75,External,week1
+1533,Mitochondrial protein degradation,-2.53,1.75,External,week1
+1534,Sertoli Cell-Germ Cell Junction Signaling Pathway (Enhanced),0.688,1.74,External,week1
+1535,Huntington's Disease Signaling,-1.265,1.73,External,week1
+1536,Glioma Invasiveness Signaling,0.378,1.72,External,week1
+1537,Fc epsilon receptor (FCERI) signaling,-0.707,1.72,External,week1
+1538,LPS-stimulated MAPK Signaling,-1.414,1.72,External,week1
+1539,Cytoprotection by HMOX1,1.633,1.71,External,week1
+1540,PD-1# PD-L1 cancer immunotherapy pathway,1.897,1.71,External,week1
+1541,Hedgehog 'on' state,-0.277,1.71,External,week1
+1542,Interleukin-1 family signaling,0.905,1.71,External,week1
+1543,VEGF Family Ligand-Receptor Interactions,-1,1.69,External,week1
+1544,Role of IL-17F in Allergic Inflammatory Airway Diseases,1,1.68,External,week1
+1545,IL-23 Signaling Pathway,-0.447,1.68,External,week1
+1546,Dolichyl-diphosphooligosaccharide Biosynthesis,NA,1.67,External,week1
+1547,Sumoylation Pathway,-0.816,1.67,External,week1
+1548,Nucleotide salvage,1,1.67,External,week1
+1549,Differential Regulation of Cytokine Production in Intestinal Epithelial Cells by IL-17A and IL-17F,NA,1.67,External,week1
+1550,Leukocyte Extravasation Signaling,1,1.65,External,week1
+1551,Endothelin-1 Signaling,-0.277,1.65,External,week1
+1552,Heme signaling,0,1.64,External,week1
+1553,NIK-->noncanonical NF-kB signaling,1.134,1.64,External,week1
+1554,Actin Cytoskeleton Signaling,1.886,1.64,External,week1
+1555,GPVI-mediated activation cascade,0.447,1.63,External,week1
+1556,Oncogene Induced Senescence,0.447,1.63,External,week1
+1557,14-3-3-mediated Signaling,-1.667,1.61,External,week1
+1558,ESR-mediated signaling,0,1.61,External,week1
+1559,Interleukin-7 signaling,1,1.6,External,week1
+1560,RHO GTPases Activate NADPH Oxidases,2,1.6,External,week1
+1561,IL-22 Signaling,1,1.6,External,week1
+1562,Vitamin-C Transport,NA,1.6,External,week1
+1563,Granzyme A Signaling,0.816,1.6,External,week1
+1564,GŒ±12/13 Signaling,0,1.59,External,week1
+1565,Neuregulin Signaling,-1.265,1.59,External,week1
+1566,GDNF Family Ligand-Receptor Interactions,-0.707,1.57,External,week1
+1567,Macropinocytosis Signaling,-1.134,1.57,External,week1
+1568,Cargo recognition for clathrin-mediated endocytosis,-0.632,1.56,External,week1
+1569,Fc Epsilon RI Signaling,-0.905,1.56,External,week1
+1570,Virus Entry via Endocytic Pathways,-0.905,1.56,External,week1
+1571,Factors Promoting Cardiogenesis in Vertebrates,-2.496,1.56,External,week1
+1572,Growth hormone receptor signaling,2,1.54,External,week1
+1573,Antiproliferative Role of Somatostatin Receptor 2,-1.633,1.54,External,week1
+1574,Toll-like Receptor Signaling,NA,1.54,External,week1
+1575,Mitochondrial Fatty Acid Beta-Oxidation,-0.447,1.53,External,week1
+1576,NFE2L2 regulating inflammation associated genes,NA,1.53,External,week1
+1577,SLC15A4:TASL-dependent IRF5 activation,NA,1.53,External,week1
+1578,Acyl-CoA Hydrolysis,NA,1.53,External,week1
+1579,Pentose Phosphate Pathway (Non-oxidative Branch),NA,1.53,External,week1
+1580,Tryptophan Degradation to 2-amino-3-carboxymuconate Semialdehyde,NA,1.53,External,week1
+1581,MYC Mediated Apoptosis Signaling,0,1.52,External,week1
+1582,Human Embryonic Stem Cell Pluripotency,-1,1.52,External,week1
+1583,Actin Nucleation by ARP-WASP Complex,1.667,1.52,External,week1
+1584,NER (Nucleotide Excision Repair# Enhanced Pathway),0.816,1.52,External,week1
+1585,Paxillin Signaling,0.632,1.51,External,week1
+1586,Renal Cell Carcinoma Signaling,0,1.51,External,week1
+1587,Telomere Extension by Telomerase,NA,1.5,External,week1
+1588,Mevalonate Pathway I,NA,1.5,External,week1
+1589,EPH-Ephrin signaling,1.667,1.49,External,week1
+1590,ERBB Signaling,-1,1.49,External,week1
+1591,Integration of energy metabolism,1.265,1.49,External,week1
+1592,Mitotic Metaphase and Anaphase,1.886,1.49,External,week1
+1593,UVC-Induced MAPK Signaling,-1.633,1.48,External,week1
+1594,FAT10 Cancer Signaling Pathway,1.342,1.48,External,week1
+1595,Aldosterone Signaling in Epithelial Cells,-1.414,1.48,External,week1
+1596,Neurotrophin/TRK Signaling,0,1.48,External,week1
+1597,Pyridoxal 5'-phosphate Salvage Pathway,0,1.47,External,week1
+1598,RHO GTPases Activate Formins,1.155,1.46,External,week1
+1599,IL-13 Signaling Pathway,0.905,1.45,External,week1
+1600,Pancreatic Adenocarcinoma Signaling,-1.134,1.45,External,week1
+1601,Axonal Guidance Signaling,NA,1.45,External,week1
+1602,NGF-stimulated transcription,2.236,1.44,External,week1
+1603,Signaling by NOTCH4,0.577,1.44,External,week1
+1604,Induction of Apoptosis by HIV1,-0.447,1.44,External,week1
+1605,Role of JAK1# JAK2 and TYK2 in Interferon Signaling,NA,1.43,External,week1
+1606,Neutrophil Extracellular Trap Signaling Pathway,0,1.43,External,week1
+1607,Role of Osteoblasts in Rheumatoid Arthritis Signaling Pathway,3.3,1.43,External,week1
+1608,Signal regulatory protein family interactions,NA,1.43,External,week1
+1609,Hepatic Cholestasis,0.728,1.42,External,week1
+1610,mRNA 3 Prime End Processing Signaling Pathway,1.414,1.4,External,week1
+1611,Hematoma Resolution Signaling Pathway,-0.943,1.4,External,week1
+1612,Macrophage Alternative Activation Signaling Pathway,1.387,1.4,External,week1
+1613,Epithelial-Mesenchymal Transition (EMT) during gastrulation,NA,1.4,External,week1
+1614,IL-1 Signaling,0,1.39,External,week1
+1615,Sulfur amino acid metabolism,-2,1.38,External,week1
+1616,CDP-diacylglycerol Biosynthesis I,1,1.38,External,week1
+1617,TNFR2 non-canonical NF-kB pathway,0.378,1.38,External,week1
+1618,UVB-Induced MAPK Signaling,-2,1.38,External,week1
+1619,Myelination Signaling Pathway,0.209,1.37,External,week1
+1620,Estrogen-Dependent Breast Cancer Signaling,0.378,1.37,External,week1
+1621,Role of JAK family kinases in IL-6-type Cytokine Signaling,1.414,1.37,External,week1
+1622,ROBO SLIT Signaling Pathway,-1.897,1.37,External,week1
+1623,Coronavirus Pathogenesis Pathway,-0.277,1.36,External,week1
+1624,Germ layer formation at gastrulation,NA,1.36,External,week1
+1625,Hedgehog 'off' state,0.378,1.35,External,week1
+1626,FXR/RXR Activation,-0.258,1.35,External,week1
+1627,Signaling by PTK6,2.449,1.35,External,week1
+1628,PI Metabolism,0.707,1.34,External,week1
+1629,SUMOylation of intracellular receptors,0,1.33,External,week1
+1630,Interconversion of nucleotide di- and triphosphates,-1,1.33,External,week1
+1631,Myogenesis,0,1.33,External,week1
+1632,Xenobiotic Metabolism General Signaling Pathway,-0.832,1.33,External,week1
+1633,April Mediated Signaling,-1,1.33,External,week1
+1634,TP53 Regulates Metabolic Genes,1.414,1.32,External,week1
+1635,NLR signaling pathways,1.633,1.31,External,week1
+1636,DNA Damage/Telomere Stress Induced Senescence,1.633,1.31,External,week1
+1637,Deadenylation-dependent mRNA decay,-0.816,1.31,External,week1
+1638,CNTF Signaling,-0.816,1.31,External,week1
+1639,Senescence Pathway,0,1.31,External,week1
+1640,TCF dependent signaling in response to WNT,0.258,1.3,External,week1
+1641,RORA activates gene expression,NA,1.29,External,week1
+1642,DAP12 interactions,-0.447,1.29,External,week1
+1643,Transport of vitamins# nucleosides# and related molecules,-1.342,1.29,External,week1
+1644,Protein ubiquitination,1,1.29,External,week1
+1645,Superoxide Radicals Degradation,NA,1.28,External,week1
+1646,HSP90 chaperone cycle for steroid hormone receptors in the presence of ligand,1.633,1.28,External,week1
+1647,TNF signaling,0.816,1.28,External,week1
+1648,Triacylglycerol Biosynthesis,1.633,1.28,External,week1
+1649,COPI-mediated anterograde transport,1.667,1.28,External,week1
+1650,Ion channel transport,0.535,1.27,External,week1
+1651,Sphingosine-1-phosphate Signaling,0.378,1.27,External,week1
+1652,Synaptic Long Term Potentiation,-1.508,1.27,External,week1
+1653,GPER1 signaling,0.333,1.25,External,week1
+1654,Role of IL-17A in Arthritis,NA,1.25,External,week1
+1655,TP53 Regulates Transcription of Cell Death Genes,1.342,1.25,External,week1
+1656,PAK Signaling,0.333,1.25,External,week1
+1657,NRF2-mediated Oxidative Stress Response,-0.832,1.25,External,week1
+1658,Oxidative Stress Induced Senescence,-0.378,1.24,External,week1
+1659,Signaling by BMP,0,1.24,External,week1
+1660,Signaling by ALK,1,1.24,External,week1
+1661,MyD88 dependent cascade initiated on endosome,1,1.24,External,week1
+1662,Ephrin B Signaling,1.342,1.24,External,week1
+1663,Transcriptional regulation by RUNX1,0,1.24,External,week1
+1664,Type II Diabetes Mellitus Signaling,0,1.24,External,week1
+1665,Superpathway of Geranylgeranyldiphosphate Biosynthesis I (via Mevalonate),NA,1.23,External,week1
+1666,DNA Replication Pre-Initiation,1,1.23,External,week1
+1667,MSP-RON Signaling in Macrophages Pathway,0,1.23,External,week1
+1668,Autophagy,-0.258,1.22,External,week1
+1669,Metabolism of polyamines,0.816,1.22,External,week1
+1670,Cell Cycle Checkpoints,0.688,1.22,External,week1
+1671,Telomere Maintenance,0.707,1.22,External,week1
+1672,Regulation of Cellular Mechanics by Calpain Protease,-0.447,1.22,External,week1
+1673,Bile acid and bile salt metabolism,2.236,1.22,External,week1
+1674,Carboxyterminal post-translational modifications of tubulin,1.342,1.22,External,week1
+1675,Senescence-Associated Secretory Phenotype (SASP),1.89,1.22,External,week1
+1676,Melatonin Signaling,-0.378,1.22,External,week1
+1677,ERK5 Signaling,-0.378,1.22,External,week1
+1678,EIF2 Signaling,-0.832,1.21,External,week1
+1679,NGF Signaling,0.333,1.21,External,week1
+1680,Toll-like Receptor Cascades,2,1.2,External,week1
+1681,Thrombin signalling through proteinase activated receptors (PARs),2,1.2,External,week1
+1682,BMP signaling pathway,-1.89,1.2,External,week1
+1683,GABA receptor activation,2.449,1.19,External,week1
+1684,trans-Golgi Network Vesicle Budding,1.134,1.19,External,week1
+1685,Extra-nuclear estrogen signaling,1.134,1.19,External,week1
+1686,Interleukin-1 processing,NA,1.19,External,week1
+1687,TRAIL signaling,NA,1.19,External,week1
+1688,OAS antiviral response,NA,1.19,External,week1
+1689,Role of OCT4 in Mammalian Embryonic Stem Cell Pluripotency,NA,1.18,External,week1
+1690,DNA damage-induced 14-3-3œÉ Signaling,NA,1.18,External,week1
+1691,Apelin Pancreas Signaling Pathway,0,1.18,External,week1
+1692,IL-17 Signaling,0.277,1.18,External,week1
+1693,Regulation of eIF4 and p70S6K Signaling,-0.378,1.18,External,week1
+1694,Maturation of TCA enzymes and regulation of TCA cycle,NA,1.18,External,week1
+1695,Role of NANOG in Mammalian Embryonic Stem Cell Pluripotency,0,1.17,External,week1
+1696,WNK Renal Signaling Pathway,-2.646,1.17,External,week1
+1697,Signal amplification,2,1.16,External,week1
+1698,Sialic acid metabolism,1,1.16,External,week1
+1699,TNFR2 Signaling,NA,1.16,External,week1
+1700,SUMOylation of RNA binding proteins,-2.236,1.15,External,week1
+1701,Transport of inorganic cations/anions and amino acids/oligopeptides,0.333,1.15,External,week1
+1702,Netrin Signaling,-1.387,1.15,External,week1
+1703,Agranulocyte Adhesion and Diapedesis,NA,1.14,External,week1
+1704,Angiopoietin Signaling,0.447,1.14,External,week1
+1705,G alpha (q) signalling events,2.496,1.13,External,week1
+1706,Androgen Signaling,-0.447,1.13,External,week1
+1707,Unfolded protein response,0,1.13,External,week1
+1708,RHO GTPases activate PAKs,NA,1.13,External,week1
+1709,Methionine Degradation I (to Homocysteine),NA,1.13,External,week1
+1710,Cargo concentration in the ER,-1,1.12,External,week1
+1711,Complex IV assembly,-0.447,1.12,External,week1
+1712,Hypoxia Signaling in the Cardiovascular System,NA,1.12,External,week1
+1713,Synaptogenesis Signaling Pathway,0.894,1.11,External,week1
+1714,Glycogen Degradation II,NA,1.11,External,week1
+1715,Sertoli Cell-Sertoli Cell Junction Signaling,1.807,1.1,External,week1
+1716,iNOS Signaling,NA,1.09,External,week1
+1717,Apelin Muscle Signaling Pathway,NA,1.09,External,week1
+1718,MITF-M-dependent gene expression,-0.707,1.09,External,week1
+1719,Peroxisomal protein import,-1.633,1.09,External,week1
+1720,Nucleotide catabolism,2,1.09,External,week1
+1721,Fatty Acid Œ≤-oxidation I,0,1.09,External,week1
+1722,IL-33 Signaling Pathway,-0.302,1.08,External,week1
+1723,Formation of paraxial mesoderm,NA,1.08,External,week1
+1724,IL-17A Signaling in Fibroblasts,2.449,1.07,External,week1
+1725,Non-Small Cell Lung Cancer Signaling,-0.816,1.07,External,week1
+1726,Adrenergic Receptor Signaling Pathway (Enhanced),-1.069,1.07,External,week1
+1727,Cardiac Œ≤-adrenergic Signaling,-0.378,1.06,External,week1
+1728,Melanoma Signaling,-1.342,1.06,External,week1
+1729,Mitochondrial protein import,-2.449,1.06,External,week1
+1730,Signaling by Rho Family GTPases,1.508,1.06,External,week1
+1731,Cell surface interactions at the vascular wall,-1.291,1.06,External,week1
+1732,DDX58/IFIH1-mediated induction of interferon-alpha/beta,1.89,1.05,External,week1
+1733,Airway Pathology in Chronic Obstructive Pulmonary Disease,NA,1.04,External,week1
+1734,Activation of IRF by Cytosolic Pattern Recognition Receptors,0.447,1.04,External,week1
+1735,Transport of glycerol from adipocytes to the liver by Aquaporins,NA,1.03,External,week1
+1736,Alanine metabolism,NA,1.03,External,week1
+1737,Alanine Degradation III,NA,1.03,External,week1
+1738,S-methyl-5-thio-Œ±-D-ribose 1-phosphate Degradation,NA,1.03,External,week1
+1739,Alanine Biosynthesis II,NA,1.03,External,week1
+1740,GDP-L-fucose Biosynthesis II (from L-fucose),NA,1.03,External,week1
+1741,Glycine Degradation (Creatine Biosynthesis),NA,1.03,External,week1
+1742,Cardiolipin Biosynthesis II,NA,1.03,External,week1
+1743,Glycine Biosynthesis I,NA,1.03,External,week1
+1744,Glutamate Biosynthesis II,NA,1.03,External,week1
+1745,Glutamate Degradation X,NA,1.03,External,week1
+1746,Transcriptional activity of SMAD2/SMAD3:SMAD4 heterotrimer,1,1.03,External,week1
+1747,Processing and activation of SUMO,NA,1.03,External,week1
+1748,RHO GTPases activate KTN1,NA,1.03,External,week1
+1749,Alpha-protein kinase 1 signaling pathway,NA,1.03,External,week1
+1750,NAD biosynthesis II (from tryptophan),NA,1.03,External,week1
+1751,Pentose Phosphate Pathway,NA,1.03,External,week1
+1752,Ketolysis,NA,1.03,External,week1
+1753,RAF-independent MAPK1/3 activation,NA,1.03,External,week1
+1754,Apelin Cardiac Fibroblast Signaling Pathway,NA,1.03,External,week1
+1755,LXR/RXR Activation,-1.134,1.03,External,week1
+1756,Melanocyte Development and Pigmentation Signaling,-0.707,1.03,External,week1
+1757,Small Cell Lung Cancer Signaling,-2.236,1.03,External,week1
+1758,Mitotic G2-G2/M phases,0,1.02,External,week1
+1759,Fatty acyl-CoA biosynthesis,1,1.02,External,week1
+1760,Superpathway of Methionine Degradation,-2,1.02,External,week1
+1761,Pulmonary Fibrosis Idiopathic Signaling Pathway,-0.218,1.02,External,week1
+1762,Ribavirin ADME,-0.816,1.01,External,week1
+1763,Role of PI3K/AKT Signaling in the Pathogenesis of Influenza,0,1.01,External,week1
+1764,Salvage Pathways of Pyrimidine Ribonucleotides,0.378,1.01,External,week1
+1765,BEX2 Signaling Pathway,-0.816,1.01,External,week1
+1766,TNFR1 Signaling,NA,1,External,week1
+1767,Sleep NREM Signaling Pathway,1,1,External,week1
+1768,Prostate Cancer Signaling,-1,1,External,week1
+1769,S Phase,0,0.991,External,week1
+1770,Other interleukin signaling,NA,0.989,External,week1
+1771,Interleukin-6 family signaling,NA,0.989,External,week1
+1772,Tumoricidal Function of Hepatic Natural Killer Cells,NA,0.989,External,week1
+1773,Cysteine Biosynthesis III (mammalia),NA,0.989,External,week1
+1774,IL-17A Signaling in Airway Cells,0,0.988,External,week1
+1775,Transcriptional regulation of white adipocyte differentiation,2.646,0.986,External,week1
+1776,Metabolism of steroid hormones,-2,0.983,External,week1
+1777,Major pathway of rRNA processing in the nucleolus and cytosol,-3.051,0.979,External,week1
+1778,Regulation of Apoptosis,0.447,0.978,External,week1
+1779,Cilium Assembly,-1.069,0.973,External,week1
+1780,GPCR-Mediated Nutrient Sensing in Enteroendocrine Cells,-0.333,0.967,External,week1
+1781,Reversible hydration of carbon dioxide,NA,0.966,External,week1
+1782,Vitamin D (calciferol) metabolism,NA,0.966,External,week1
+1783,HDR through MMEJ (alt-NHEJ),NA,0.966,External,week1
+1784,Specification of primordial germ cells,NA,0.966,External,week1
+1785,Ketogenesis,NA,0.966,External,week1
+1786,Glycogen Degradation III,NA,0.966,External,week1
+1787,Cell Cycle: G1/S Checkpoint Regulation,2.236,0.966,External,week1
+1788,Orexin Signaling Pathway,-0.5,0.957,External,week1
+1789,Systemic Lupus Erythematosus in B Cell Signaling Pathway,0,0.953,External,week1
+1790,Signaling by TGF-beta Receptor Complex,0.447,0.952,External,week1
+1791,MyD88 cascade initiated on plasma membrane,NA,0.948,External,week1
+1792,Glucose metabolism,-1.134,0.946,External,week1
+1793,FGF Signaling,0.378,0.946,External,week1
+1794,Regulation of the Epithelial Mesenchymal Transition in Development Pathway,NA,0.946,External,week1
+1795,Corticotropin Releasing Hormone Signaling,-0.302,0.939,External,week1
+1796,Lymphotoxin Œ≤ Receptor Signaling,-1,0.927,External,week1
+1797,Mitotic Prophase,0,0.919,External,week1
+1798,Role of Osteoclasts in Rheumatoid Arthritis Signaling Pathway,1.213,0.914,External,week1
+1799,Cytosolic iron-sulfur cluster assembly,NA,0.907,External,week1
+1800,POU5F1 (OCT4)# SOX2# NANOG activate genes related to proliferation,NA,0.907,External,week1
+1801,Mitochondrial calcium ion transport,NA,0.907,External,week1
+1802,EGF Signaling,0.447,0.902,External,week1
+1803,FAT10 Signaling Pathway,NA,0.902,External,week1
+1804,Synthesis of DNA,-0.333,0.902,External,week1
+1805,Mechanisms of Viral Exit from Host Cells,NA,0.893,External,week1
+1806,NAP1L1 Transcription Regulation Signaling Pathway,1.134,0.889,External,week1
+1807,RHOA Signaling,1.414,0.886,External,week1
+1808,Sleep REM Signaling Pathway,-1.414,0.885,External,week1
+1809,Integrin signaling,NA,0.873,External,week1
+1810,Cardiogenesis,NA,0.873,External,week1
+1811,L1CAM interactions,1,0.871,External,week1
+1812,Opioid Signalling,0.816,0.871,External,week1
+1813,RAB GEFs exchange GTP for GDP on RABs,1.134,0.871,External,week1
+1814,Ovarian Cancer Signaling,-1.633,0.87,External,week1
+1815,Pyrophosphate hydrolysis,NA,0.868,External,week1
+1816,L-carnitine Biosynthesis,NA,0.868,External,week1
+1817,Uracil Degradation II (Reductive),NA,0.868,External,week1
+1818,Uridine-5'-phosphate Biosynthesis,NA,0.868,External,week1
+1819,Thymine Degradation,NA,0.868,External,week1
+1820,Circadian Clock,0.447,0.855,External,week1
+1821,Carnitine metabolism,NA,0.853,External,week1
+1822,Metabolism of nitric oxide: NOS3 activation and regulation,NA,0.853,External,week1
+1823,Tryptophan catabolism,NA,0.853,External,week1
+1824,Formation of axial mesoderm,NA,0.853,External,week1
+1825,Nucleotide biosynthesis,NA,0.853,External,week1
+1826,DNA Double-Strand Break Repair by Homologous Recombination,NA,0.853,External,week1
+1827,Choline Biosynthesis III,NA,0.853,External,week1
+1828,Signaling by VEGF,0.707,0.852,External,week1
+1829,Processing of Capped Intron-Containing Pre-mRNA,-0.943,0.848,External,week1
+1830,HEY1 Signaling Pathway,0.905,0.844,External,week1
+1831,mTOR Signaling,-0.302,0.843,External,week1
+1832,Acetylcholine Receptor Signaling Pathway,-1.508,0.842,External,week1
+1833,RHO GTPases activate PKNs,NA,0.838,External,week1
+1834,Vasopressin regulates renal water homeostasis via Aquaporins,0,0.838,External,week1
+1835,Nucleotide Excision Repair,-0.707,0.836,External,week1
+1836,Semaphorin Signaling in Neurons,NA,0.833,External,week1
+1837,Polyamine Regulation in Colon Cancer,-2.236,0.833,External,week1
+1838,Wound Healing Signaling Pathway,1,0.828,External,week1
+1839,Cellular response to hypoxia,0.816,0.821,External,week1
+1840,Leptin Signaling in Obesity,-1,0.821,External,week1
+1841,Sphingolipid metabolism,NA,0.821,External,week1
+1842,Synaptic Long Term Depression,0.832,0.819,External,week1
+1843,Tight Junction Signaling,NA,0.818,External,week1
+1844,Assembly and cell surface presentation of NMDA receptors,1,0.812,External,week1
+1845,BER (Base Excision Repair) Pathway,-1,0.812,External,week1
+1846,Iron uptake and transport,0.447,0.811,External,week1
+1847,GADD45 Signaling,0.447,0.811,External,week1
+1848,Chromatin organization,-0.5,0.809,External,week1
+1849,Xenobiotic Metabolism Signaling,NA,0.805,External,week1
+1850,Regulation of cholesterol biosynthesis by SREBP (SREBF),NA,0.804,External,week1
+1851,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),NA,0.804,External,week1
+1852,Pentose phosphate pathway,NA,0.804,External,week1
+1853,Fatty Acid Activation,NA,0.804,External,week1
+1854,SUMOylation of DNA damage response and repair proteins,-2.449,0.802,External,week1
+1855,Aryl Hydrocarbon Receptor Signaling,-1.265,0.794,External,week1
+1856,Pyrimidine Ribonucleotides De Novo Biosynthesis,NA,0.787,External,week1
+1857,Adrenomedullin signaling pathway,0.577,0.786,External,week1
+1858,Role of WNT/GSK-3Œ≤ Signaling in the Pathogenesis of Influenza,NA,0.784,External,week1
+1859,Signaling by NTRK3 (TRKC),NA,0.774,External,week1
+1860,Superpathway of Cholesterol Biosynthesis,NA,0.774,External,week1
+1861,HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA),-1.414,0.761,External,week1
+1862,Rap1 signalling,NA,0.759,External,week1
+1863,Platelet Adhesion to exposed collagen,NA,0.759,External,week1
+1864,Granzyme B Signaling,NA,0.759,External,week1
+1865,NAD Signaling Pathway,-0.333,0.756,External,week1
+1866,Neurotransmitter uptake and metabolism In glial cells,NA,0.753,External,week1
+1867,Transcription from mitochondrial promoters,NA,0.753,External,week1
+1868,Heme Biosynthesis from Uroporphyrinogen-III I,NA,0.753,External,week1
+1869,Coenzyme A Biosynthesis,NA,0.753,External,week1
+1870,Methionine Salvage II (Mammalian),NA,0.753,External,week1
+1871,Inosine-5'-phosphate Biosynthesis II,NA,0.753,External,week1
+1872,NAD Biosynthesis III,NA,0.753,External,week1
+1873,Molybdenum Cofactor Biosynthesis,NA,0.753,External,week1
+1874,NCAM signaling for neurite out-growth,-0.447,0.75,External,week1
+1875,Nicotinate metabolism,NA,0.745,External,week1
+1876,Sonic Hedgehog Signaling,NA,0.745,External,week1
+1877,Death Receptor Signaling,1.342,0.738,External,week1
+1878,Metabolism of folate and pterines,NA,0.718,External,week1
+1879,Transcriptional regulation of pluripotent stem cells,NA,0.718,External,week1
+1880,RAN Signaling,NA,0.718,External,week1
+1881,Adenosine Nucleotides Degradation II,NA,0.718,External,week1
+1882,G alpha (z) signalling events,1,0.717,External,week1
+1883,DNA Damage Bypass,1,0.717,External,week1
+1884,G-protein beta:gamma signalling,NA,0.716,External,week1
+1885,Chromatin modifications during the maternal to zygotic transition (MZT),NA,0.716,External,week1
+1886,Hedgehog ligand biogenesis,0.447,0.712,External,week1
+1887,RNA polymerase II transcribes snRNA genes,0,0.699,External,week1
+1888,nNOS Signaling in Neurons,NA,0.696,External,week1
+1889,PFKFB4 Signaling Pathway,0,0.696,External,week1
+1890,Cellular response to heat stress,-0.447,0.693,External,week1
+1891,Neuropathic Pain Signaling in Dorsal Horn Neurons,-1.134,0.693,External,week1
+1892,Antioxidant Action of Vitamin C,NA,0.692,External,week1
+1893,MAPK targets/ Nuclear events mediated by MAP kinases,NA,0.689,External,week1
+1894,Airway Inflammation in Asthma,NA,0.689,External,week1
+1895,Inhibition of Angiogenesis by TSP1,NA,0.689,External,week1
+1896,Relaxin Signaling,NA,0.685,External,week1
+1897,Activation of anterior HOX genes in hindbrain during early embryogenesis,0.816,0.683,External,week1
+1898,TEC Kinase Signaling,0.471,0.682,External,week1
+1899,Isoleucine Degradation I,NA,0.68,External,week1
+1900,Abacavir ADME,-0.447,0.675,External,week1
+1901,Pancreatic Secretion Signaling Pathway,-1.069,0.672,External,week1
+1902,Activation of NMDA receptors and postsynaptic events,0,0.667,External,week1
+1903,Role of MAPK Signaling in the Pathogenesis of Influenza,NA,0.667,External,week1
+1904,FasL/ CD95L signaling,NA,0.666,External,week1
+1905,Reelin signalling pathway,NA,0.666,External,week1
+1906,Pyruvate Fermentation to Lactate,NA,0.666,External,week1
+1907,Superpathway of Serine and Glycine Biosynthesis I,NA,0.666,External,week1
+1908,Glutathione Redox Reactions II,NA,0.666,External,week1
+1909,D-glucuronate Degradation I,NA,0.666,External,week1
+1910,Trans# trans-farnesyl Diphosphate Biosynthesis,NA,0.666,External,week1
+1911,dTMP De Novo Biosynthesis,NA,0.666,External,week1
+1912,Folate Polyglutamylation,NA,0.666,External,week1
+1913,Gene Silencing by RNA,-1.134,0.665,External,week1
+1914,ABC-family proteins mediated transport,0.378,0.665,External,week1
+1915,4-1BB Signaling in T Lymphocytes,NA,0.664,External,week1
+1916,Docosahexaenoic Acid (DHA) Signaling,-0.535,0.663,External,week1
+1917,Agrin Interactions at Neuromuscular Junction,0.447,0.658,External,week1
+1918,GABAergic Receptor Signaling Pathway (Enhanced),1,0.657,External,week1
+1919,Gap junction trafficking and regulation,2,0.654,External,week1
+1920,NR1H2 and NR1H3-mediated signaling,NA,0.654,External,week1
+1921,Platelet homeostasis,1.633,0.652,External,week1
+1922,Unfolded Protein Response (UPR),NA,0.645,External,week1
+1923,Œ≥-linolenate Biosynthesis II (Animals),NA,0.645,External,week1
+1924,Mitochondrial L-carnitine Shuttle Pathway,NA,0.645,External,week1
+1925,SUMOylation of SUMOylation proteins,NA,0.639,External,week1
+1926,Activation of the pre-replicative complex,NA,0.639,External,week1
+1927,ILK Signaling,1.508,0.637,External,week1
+1928,Signaling by FGFR1,-1,0.635,External,week1
+1929,Regulation of mitotic cell cycle,0.816,0.623,External,week1
+1930,Signaling by EGFR,1,0.616,External,week1
+1931,Interleukin-12 family signaling,NA,0.612,External,week1
+1932,Purine Nucleotides Degradation II (Aerobic),NA,0.612,External,week1
+1933,SUMOylation of chromatin organization proteins,-1.342,0.609,External,week1
+1934,Basal Cell Carcinoma Signaling,NA,0.609,External,week1
+1935,RHOGDI Signaling,-2.646,0.601,External,week1
+1936,Protein repair,NA,0.597,External,week1
+1937,Arginine Biosynthesis IV,NA,0.597,External,week1
+1938,Trehalose Degradation II (Trehalase),NA,0.597,External,week1
+1939,Chondroitin and Dermatan Biosynthesis,NA,0.597,External,week1
+1940,Glycerol Degradation I,NA,0.597,External,week1
+1941,Translocation of SLC2A4 (GLUT4) to the plasma membrane,0.447,0.593,External,week1
+1942,Regulation of RUNX2 expression and activity,0.447,0.593,External,week1
+1943,Replacement of protamines by nucleosomes in the male pronucleus,NA,0.593,External,week1
+1944,Methylglyoxal Degradation III,NA,0.593,External,week1
+1945,Phase II - Conjugation of compounds,-1.89,0.587,External,week1
+1946,Branched-chain amino acid catabolism,NA,0.581,External,week1
+1947,Endoplasmic Reticulum Stress Pathway,NA,0.581,External,week1
+1948,PIP3 activates AKT signaling,-0.333,0.58,External,week1
+1949,Intrinsic Pathway for Apoptosis,0,0.58,External,week1
+1950,Meiotic synapsis,1,0.58,External,week1
+1951,Amino acids regulate mTORC1,0,0.58,External,week1
+1952,COPII-mediated vesicle transport,-1.342,0.578,External,week1
+1953,Mitotic Prometaphase,0,0.573,External,week1
+1954,MyD88-independent TLR4 cascade,NA,0.572,External,week1
+1955,Resolution of Abasic Sites (AP sites),NA,0.572,External,week1
+1956,TWEAK Signaling,NA,0.572,External,week1
+1957,MIF-mediated Glucocorticoid Regulation,NA,0.572,External,week1
+1958,CD27 Signaling in Lymphocytes,NA,0.563,External,week1
+1959,Dopamine-DARPP32 Feedback in cAMP Signaling,-1,0.562,External,week1
+1960,Endocannabinoid Neuronal Synapse Pathway,1.134,0.56,External,week1
+1961,Regulation of TP53 Activity through Phosphorylation,-0.816,0.555,External,week1
+1962,RANK Signaling in Osteoclasts,-1.342,0.555,External,week1
+1963,Regulation of Actin-based Motility by Rho,2.449,0.551,External,week1
+1964,Complement System,NA,0.551,External,week1
+1965,CSDE1 Signaling Pathway,NA,0.546,External,week1
+1966,Cell Cycle Control of Chromosomal Replication,-2,0.546,External,week1
+1967,Fructose metabolism,NA,0.54,External,week1
+1968,TYSND1 cleaves peroxisomal proteins,NA,0.54,External,week1
+1969,Mitochondrial Uncoupling,NA,0.54,External,week1
+1970,Thioredoxin Pathway,NA,0.54,External,week1
+1971,Phosphatidylcholine Biosynthesis I,NA,0.54,External,week1
+1972,Aspartate Degradation II,NA,0.54,External,week1
+1973,Phase I - Functionalization of compounds,0.378,0.54,External,week1
+1974,O-linked glycosylation,1.134,0.54,External,week1
+1975,Clathrin-mediated Endocytosis Signaling,NA,0.539,External,week1
+1976,Phagosome Maturation,NA,0.533,External,week1
+1977,Transcriptional Regulation by VENTX,NA,0.531,External,week1
+1978,Cancer Drug Resistance by Drug Efflux,-1,0.53,External,week1
+1979,Nephrin family interactions,NA,0.526,External,week1
+1980,NFE2L2 regulating anti-oxidant/detoxification enzymes,NA,0.526,External,week1
+1981,NAD Salvage Pathway II,NA,0.526,External,week1
+1982,TCA Cycle II (Eukaryotic),NA,0.526,External,week1
+1983,Pre-NOTCH Expression and Processing,2,0.521,External,week1
+1984,Class B/2 (Secretin family receptors),0.816,0.518,External,week1
+1985,CDK5 Signaling,-1.89,0.518,External,week1
+1986,Role of MAPK Signaling in Promoting the Pathogenesis of Influenza,-0.378,0.518,External,week1
+1987,NF-Œ∫B Signaling,-0.209,0.515,External,week1
+1988,DNA Double Strand Break Response,1,0.514,External,week1
+1989,Amyotrophic Lateral Sclerosis Signaling,0,0.507,External,week1
+1990,Regulation of RUNX1 Expression and Activity,NA,0.501,External,week1
+1991,DNA Methylation and Transcriptional Repression Signaling,NA,0.495,External,week1
+1992,Formation of WDR5-containing histone-modifying complexes,NA,0.494,External,week1
+1993,Pyrimidine Ribonucleotides Interconversion,NA,0.494,External,week1
+1994,Histidine catabolism,NA,0.492,External,week1
+1995,STAT5 Activation,NA,0.492,External,week1
+1996,Miro GTPase Cycle,NA,0.492,External,week1
+1997,NFE2L2 regulates pentose phosphate pathway genes,NA,0.492,External,week1
+1998,Regulation of NFE2L2 gene expression,NA,0.492,External,week1
+1999,Adenine and Adenosine Salvage III,NA,0.492,External,week1
+2000,Purine Ribonucleosides Degradation to Ribose-1-phosphate,NA,0.492,External,week1
+2001,Atherosclerosis Signaling,1.633,0.489,External,week1
+2002,Gamma carboxylation# hypusinylation# hydroxylation# and arylsulfatase activation,-1,0.485,External,week1
+2003,3-phosphoinositide Biosynthesis,1.89,0.484,External,week1
+2004,G alpha (12/13) signalling events,1.342,0.482,External,week1
+2005,Role of MAPK Signaling in Inhibiting the Pathogenesis of Influenza,1,0.482,External,week1
+2006,Hereditary Breast Cancer Signaling,-0.707,0.48,External,week1
+2007,Adipogenesis pathway,0.707,0.48,External,week1
+2008,White Adipose Tissue Browning Pathway,-0.707,0.48,External,week1
+2009,Incretin synthesis# secretion# and inactivation,NA,0.477,External,week1
+2010,Metabolism of cofactors,NA,0.477,External,week1
+2011,Mitochondrial RNA degradation,NA,0.477,External,week1
+2012,Complex III assembly,NA,0.477,External,week1
+2013,Smooth Muscle Contraction,NA,0.477,External,week1
+2014,Antigen Presentation Pathway,NA,0.477,External,week1
+2015,Regulation of lipid metabolism by PPARalpha,2.646,0.476,External,week1
+2016,Apelin Cardiomyocyte Signaling Pathway,-0.447,0.472,External,week1
+2017,Microautophagy Signaling Pathway,-0.333,0.467,External,week1
+2018,Elastic fibre formation,NA,0.46,External,week1
+2019,SUMOylation of transcription cofactors,NA,0.46,External,week1
+2020,Aggrephagy,NA,0.46,External,week1
+2021,Metabolism of water-soluble vitamins and cofactors,-0.447,0.458,External,week1
+2022,Transcriptional Regulation by MECP2,0,0.457,External,week1
+2023,Histone Modification Signaling Pathway,0.577,0.456,External,week1
+2024,Miscellaneous transport and binding events,NA,0.455,External,week1
+2025,Signaling by Erythropoietin,NA,0.455,External,week1
+2026,Cardiomyocyte Differentiation via BMP Receptors,NA,0.455,External,week1
+2027,IL-17A Signaling in Gastric Cells,NA,0.455,External,week1
+2028,Estrogen-mediated S-phase Entry,NA,0.455,External,week1
+2029,RHO GTPases Activate Rhotekin and Rhophilins,NA,0.451,External,week1
+2030,Lipophagy,NA,0.451,External,week1
+2031,Malate-aspartate shuttle,NA,0.451,External,week1
+2032,Pathogenesis of Multiple Sclerosis,NA,0.451,External,week1
+2033,Heme Biosynthesis II,NA,0.451,External,week1
+2034,GDP-glucose Biosynthesis,NA,0.451,External,week1
+2035,eNOS Signaling,-0.816,0.45,External,week1
+2036,3-phosphoinositide Degradation,2.449,0.449,External,week1
+2037,tRNA Splicing,NA,0.444,External,week1
+2038,Cytosolic sensors of pathogen-associated DNA,1,0.443,External,week1
+2039,Superpathway of Inositol Phosphate Compounds,2.121,0.435,External,week1
+2040,Transport of bile salts and organic acids# metal ions and amine compounds,-0.447,0.435,External,week1
+2041,Effects of PIP2 hydrolysis,NA,0.434,External,week1
+2042,Cholesterol biosynthesis,NA,0.434,External,week1
+2043,Syndecan interactions,NA,0.434,External,week1
+2044,SUMOylation of DNA replication proteins,NA,0.428,External,week1
+2045,MIF Regulation of Innate Immunity,NA,0.428,External,week1
+2046,Nuclear Cytoskeleton Signaling Pathway,0.632,0.428,External,week1
+2047,DHCR24 Signaling Pathway,-0.707,0.427,External,week1
+2048,Ribosomal Quality Control Signaling Pathway,-0.277,0.424,External,week1
+2049,Signaling by ROBO receptors,0,0.416,External,week1
+2050,POU5F1 (OCT4)# SOX2# NANOG repress genes related to differentiation,NA,0.415,External,week1
+2051,ATF6 (ATF6-alpha) activates chaperone genes,NA,0.415,External,week1
+2052,Creatine metabolism,NA,0.415,External,week1
+2053,Ketone body metabolism,NA,0.415,External,week1
+2054,mRNA Editing,NA,0.415,External,week1
+2055,RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs),NA,0.415,External,week1
+2056,Protein lipoylation,NA,0.415,External,week1
+2057,Glucose and Glucose-1-phosphate Degradation,NA,0.415,External,week1
+2058,Calcium Transport I,NA,0.415,External,week1
+2059,Role of RIG1-like Receptors in Antiviral Innate Immunity,NA,0.413,External,week1
+2060,Cyclins and Cell Cycle Regulation,-1.342,0.413,External,week1
+2061,Glutaminergic Receptor Signaling Pathway (Enhanced),-0.728,0.406,External,week1
+2062,Macroautophagy,1,0.406,External,week1
+2063,XBP1(S) activates chaperone genes,NA,0.399,External,week1
+2064,Energy dependent regulation of mTOR by LKB1-AMPK,NA,0.395,External,week1
+2065,TNFs bind their physiological receptors,NA,0.395,External,week1
+2066,Gluconeogenesis I,NA,0.395,External,week1
+2067,Role of Osteoblasts# Osteoclasts and Chondrocytes in Rheumatoid Arthritis,NA,0.395,External,week1
+2068,Semaphorin Neuronal Repulsive Signaling Pathway,1.89,0.394,External,week1
+2069,Complex I biogenesis,-2,0.394,External,week1
+2070,Glutamate Receptor Signaling,NA,0.394,External,week1
+2071,MHC class II antigen presentation,2.646,0.393,External,week1
+2072,ABRA Signaling Pathway,1.342,0.392,External,week1
+2073,Antimicrobial peptides,NA,0.385,External,week1
+2074,Nonhomologous End-Joining (NHEJ),NA,0.385,External,week1
+2075,D-myo-inositol (1#4#5#6)-Tetrakisphosphate Biosynthesis,2.236,0.384,External,week1
+2076,D-myo-inositol (3#4#5#6)-tetrakisphosphate Biosynthesis,2.236,0.384,External,week1
+2077,Erythrocytes take up carbon dioxide and release oxygen,NA,0.383,External,week1
+2078,NFE2L2 regulating tumorigenic genes,NA,0.383,External,week1
+2079,Formation of the anterior neural plate,NA,0.383,External,week1
+2080,Prostanoid Biosynthesis,NA,0.383,External,week1
+2081,NAD Phosphorylation and Dephosphorylation,NA,0.383,External,week1
+2082,Glycine Betaine Degradation,NA,0.383,External,week1
+2083,RNA Polymerase II Transcription,-1.414,0.379,External,week1
+2084,PTEN Regulation,0.378,0.379,External,week1
+2085,Activation of kainate receptors upon glutamate binding,NA,0.378,External,week1
+2086,Regulation of TP53 Activity through Acetylation,NA,0.378,External,week1
+2087,Regulation of CDH11 Expression and Function,NA,0.378,External,week1
+2088,Response to elevated platelet cytosolic Ca2+,0.378,0.361,External,week1
+2089,Transcriptional regulation of brown and beige adipocyte differentiation,NA,0.361,External,week1
+2090,Presynaptic depolarization and calcium channel opening,NA,0.355,External,week1
+2091,Lysine catabolism,NA,0.355,External,week1
+2092,Butyrophilin (BTN) family interactions,NA,0.355,External,week1
+2093,Z-decay: degradation of maternal mRNAs by zygotically expressed factors,NA,0.355,External,week1
+2094,Assembly of RNA Polymerase I Complex,NA,0.355,External,week1
+2095,Œ≥-glutamyl Cycle,NA,0.355,External,week1
+2096,Purine Nucleotides De Novo Biosynthesis II,NA,0.355,External,week1
+2097,UDP-N-acetyl-D-galactosamine Biosynthesis II,NA,0.355,External,week1
+2098,Ribonucleotide Reductase Signaling Pathway,-0.378,0.354,External,week1
+2099,Apoptotic execution phase,NA,0.347,External,week1
+2100,Surfactant metabolism,NA,0.345,External,week1
+2101,Apelin Adipocyte Signaling Pathway,-0.447,0.345,External,week1
+2102,Signaling by FGFR2,-1,0.34,External,week1
+2103,Calcium Signaling,0.333,0.338,External,week1
+2104,Complement cascade,0.378,0.331,External,week1
+2105,Toll Like Receptor 3 (TLR3) Cascade,NA,0.33,External,week1
+2106,Passive transport by Aquaporins,NA,0.33,External,week1
+2107,SUMOylation of immune response proteins,NA,0.33,External,week1
+2108,Advanced glycosylation endproduct receptor signaling,NA,0.33,External,week1
+2109,p75 NTR receptor-mediated signalling,0,0.323,External,week1
+2110,Signaling by NOTCH2,NA,0.316,External,week1
+2111,Glutamate and glutamine metabolism,NA,0.307,External,week1
+2112,Assembly of RNA Polymerase III Complex,NA,0.307,External,week1
+2113,DNA Double-Strand Break Repair by Non-Homologous End Joining,NA,0.307,External,week1
+2114,Guanosine Nucleotides Degradation III,NA,0.307,External,week1
+2115,AMPK Signaling,0,0.305,External,week1
+2116,Bladder Cancer Signaling,-1.342,0.303,External,week1
+2117,UVA-Induced MAPK Signaling,-1,0.303,External,week1
+2118,Signaling by NOTCH1,1,0.302,External,week1
+2119,Oxytocin in Spinal Neurons Signaling Pathway,NA,0.302,External,week1
+2120,PRC2 methylates histones and DNA,NA,0.302,External,week1
+2121,Transcriptional Regulation by NPAS4,NA,0.302,External,week1
+2122,E3 ubiquitin ligases ubiquitinate target proteins,NA,0.302,External,week1
+2123,Nitric Oxide Signaling in the Cardiovascular System,-1.633,0.296,External,week1
+2124,Sheddase Signaling Pathway,1.265,0.294,External,week1
+2125,Neurexins and neuroligins,NA,0.292,External,week1
+2126,D-myo-inositol-5-phosphate Metabolism,2.236,0.288,External,week1
+2127,YAP1- and WWTR1 (TAZ)-stimulated gene expression,NA,0.286,External,week1
+2128,Mitotic Telophase/Cytokinesis,NA,0.286,External,week1
+2129,Response of EIF2AK1 (HRI) to heme deficiency,NA,0.286,External,week1
+2130,Urate Biosynthesis/Inosine 5'-phosphate Degradation,NA,0.286,External,week1
+2131,T Cell Exhaustion Signaling Pathway,0.728,0.286,External,week1
+2132,Signaling by PDGF,NA,0.282,External,week1
+2133,RUNX1 regulates megakaryocyte differentiation and platelet function,NA,0.282,External,week1
+2134,Role of CHK Proteins in Cell Cycle Checkpoint Control,NA,0.282,External,week1
+2135,Nucleotide Excision Repair Pathway,NA,0.277,External,week1
+2136,Caveolar-mediated Endocytosis Signaling,NA,0.277,External,week1
+2137,G alpha (s) signalling events,1.134,0.272,External,week1
+2138,SUMOylation of DNA methylation proteins,NA,0.267,External,week1
+2139,Mismatch Repair,NA,0.267,External,week1
+2140,Processing of SMDT1,NA,0.267,External,week1
+2141,FOXO-mediated transcription of cell death genes,NA,0.267,External,week1
+2142,D-myo-inositol (1#4#5)-trisphosphate Degradation,NA,0.267,External,week1
+2143,Notch Signaling,NA,0.265,External,week1
+2144,Gustation Pathway,0.333,0.263,External,week1
+2145,SUMOylation of ubiquitinylation proteins,NA,0.254,External,week1
+2146,MAP kinase activation,NA,0.254,External,week1
+2147,Prolactin receptor signaling,NA,0.25,External,week1
+2148,Signaling by Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R),NA,0.25,External,week1
+2149,Protein methylation,NA,0.25,External,week1
+2150,FOXO-mediated transcription of cell cycle genes,NA,0.25,External,week1
+2151,Zygotic genome activation (ZGA),NA,0.25,External,week1
+2152,Leukotriene Biosynthesis,NA,0.25,External,week1
+2153,1D-myo-inositol Hexakisphosphate Biosynthesis II (Mammalian),NA,0.25,External,week1
+2154,D-myo-inositol (1#3#4)-trisphosphate Biosynthesis,NA,0.25,External,week1
+2155,Kinesins,NA,0.245,External,week1
+2156,MSP-RON Signaling Pathway,NA,0.245,External,week1
+2157,Signaling by FGFR3,NA,0.243,External,week1
+2158,Metabolism of amine-derived hormones,NA,0.234,External,week1
+2159,Formation of definitive endoderm,NA,0.234,External,week1
+2160,Formation of the nephric duct,NA,0.234,External,week1
+2161,DAG and IP3 signaling,NA,0.233,External,week1
+2162,Signaling by FGFR4,NA,0.233,External,week1
+2163,RNA Polymerase III Transcription,NA,0.233,External,week1
+2164,RET signaling,NA,0.233,External,week1
+2165,Regulation of beta-cell development,NA,0.223,External,week1
+2166,Signaling by Activin,NA,0.22,External,week1
+2167,GABA synthesis# release# reuptake and degradation,NA,0.22,External,week1
+2168,SUMOylation of transcription factors,NA,0.207,External,week1
+2169,Receptor-type tyrosine-protein phosphatases,NA,0.207,External,week1
+2170,Synthesis# secretion# and deacylation of Ghrelin,NA,0.207,External,week1
+2171,Class I peroxisomal membrane protein import,NA,0.207,External,week1
+2172,Formation of ATP by chemiosmotic coupling,NA,0.207,External,week1
+2173,Synaptic adhesion-like molecules,NA,0.194,External,week1
+2174,Citric acid cycle (TCA cycle),NA,0.194,External,week1
+2175,Apelin Liver Signaling Pathway,NA,0.194,External,week1
+2176,Dilated Cardiomyopathy Signaling Pathway,-1,0,External,week1
+2177,Neurovascular Coupling Signaling Pathway,1,0,External,week1
+2178,SNARE Signaling Pathway,0,0,External,week1
+2179,Chaperone Mediated Autophagy Signaling Pathway,-3.272,0,External,week1
+2180,NFKBIE Signaling Pathway,-0.775,0,External,week1
+2181,LPS/IL-1 Mediated Inhibition of RXR Function,1.134,0,External,week1
+2182,p53 Signaling,NA,0,External,week1
+2183,PI3K Cascade,NA,0,External,week1
+2184,Signaling by Insulin receptor,NA,0,External,week1
+2185,Neurotransmitter release cycle,NA,0,External,week1
+2186,Signaling by ERBB2,NA,0,External,week1
+2187,Potassium Channels,2,0,External,week1
+2188,Degradation of the extracellular matrix,NA,0,External,week1
+2189,Extracellular matrix organization,NA,0,External,week1
+2190,Defensins,NA,0,External,week1
+2191,Eukaryotic Translation Elongation,NA,0,External,week1
+2192,Glycosaminoglycan metabolism,1.633,0,External,week1
+2193,MTOR signalling,NA,0,External,week1
+2194,Plasma lipoprotein assembly# remodeling# and clearance,NA,0,External,week1
+2195,SRP-dependent cotranslational protein targeting to membrane,NA,0,External,week1
+2196,Cellular hexose transport,NA,0,External,week1
+2197,Metabolism of porphyrins,NA,0,External,week1
+2198,Metabolism of non-coding RNA,NA,0,External,week1
+2199,Arachidonic acid metabolism,NA,0,External,week1
+2200,Integrin cell surface interactions,NA,0,External,week1
+2201,Binding and Uptake of Ligands by Scavenger Receptors,-1.342,0,External,week1
+2202,Visual phototransduction,NA,0,External,week1
+2203,Selenoamino acid metabolism,-1.342,0,External,week1
+2204,WNT ligand biogenesis and trafficking,NA,0,External,week1
+2205,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by IGFBPs,NA,0,External,week1
+2206,Glutamate binding# activation of AMPA receptors and synaptic plasticity,NA,0,External,week1
+2207,Class C/3 (Metabotropic glutamate/pheromone receptors),NA,0,External,week1
+2208,SIRT1 negatively regulates rRNA expression,NA,0,External,week1
+2209,ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,NA,0,External,week1
+2210,NoRC negatively regulates rRNA expression,NA,0,External,week1
+2211,TAK1-dependent IKK and NF-kappa-B activation,NA,0,External,week1
+2212,Cell junction organization,1,0,External,week1
+2213,Mitophagy,NA,0,External,week1
+2214,B-WICH complex positively regulates rRNA expression,NA,0,External,week1
+2215,DNA methylation,NA,0,External,week1
+2216,Signaling by Retinoic Acid,NA,0,External,week1
+2217,Cardiac conduction,0.816,0,External,week1
+2218,Activated PKN1 stimulates transcription of AR regulated genes KLK2 and KLK3,NA,0,External,week1
+2219,Fanconi Anemia Pathway,NA,0,External,week1
+2220,TP53 Regulates Transcription of Cell Cycle Genes,NA,0,External,week1
+2221,TP53 Regulates Transcription of DNA Repair Genes,NA,0,External,week1
+2222,Keratinization,0.447,0,External,week1
+2223,Regulation of TP53 Expression and Degradation,NA,0,External,week1
+2224,Signaling by MET,NA,0,External,week1
+2225,Intra-Golgi and retrograde Golgi-to-ER traffic,1.667,0,External,week1
+2226,mRNA Capping,NA,0,External,week1
+2227,Eukaryotic Translation Initiation,-2.236,0,External,week1
+2228,Eukaryotic Translation Termination,NA,0,External,week1
+2229,RNA Polymerase I Transcription,NA,0,External,week1
+2230,Nucleosome assembly,NA,0,External,week1
+2231,TBC/RABGAPs,NA,0,External,week1
+2232,Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors,NA,0,External,week1
+2233,RAB geranylgeranylation,NA,0,External,week1
+2234,Cristae formation,NA,0,External,week1
+2235,Transcriptional Regulation by E2F6,NA,0,External,week1
+2236,Post-translational protein phosphorylation,NA,0,External,week1
+2237,Glycogen metabolism,NA,0,External,week1
+2238,Signaling by NTRK2 (TRKB),NA,0,External,week1
+2239,Signaling by NOTCH3,NA,0,External,week1
+2240,Meiotic recombination,NA,0,External,week1
+2241,Endosomal Sorting Complex Required For Transport (ESCRT),NA,0,External,week1
+2242,Nonsense-Mediated Decay (NMD),NA,0,External,week1
+2243,FOXO-mediated transcription of oxidative stress# metabolic and neuronal genes,NA,0,External,week1
+2244,Late endosomal microautophagy,NA,0,External,week1
+2245,EGR2 and SOX10-mediated initiation of Schwann cell myelination,NA,0,External,week1
+2246,Response of EIF2AK4 (GCN2) to amino acid deficiency,NA,0,External,week1
+2247,RAS processing,NA,0,External,week1
+2248,Sensory processing of sound by inner hair cells of the cochlea,NA,0,External,week1
+2249,Sensory perception of taste,NA,0,External,week1
+2250,Azathioprine ADME,NA,0,External,week1
+2251,Retinoid metabolism and transport,NA,0,External,week1
+2252,Amyloid fiber formation,2,0,External,week1
+2253,Mitochondrial Dysfunction,0,0,External,week1
+2254,Cohesin Chromatin Regulation Pathway,0.632,0,External,week1
+2255,Inositol phosphate metabolism,NA,0,External,week1
+2256,Post-translational modification: synthesis of GPI-anchored proteins,NA,0,External,week1
+2257,Pyruvate metabolism,NA,0,External,week1
+2258,Paracetamol ADME,NA,0,External,week1
+2259,M-decay: degradation of maternal mRNAs by maternally stored factors,NA,0,External,week1
+2260,Transcriptional and post-translational regulation of MITF-M expression and activity,NA,0,External,week1
+2261,Respiratory electron transport,-1,0,External,week1
+2262,Regulation of endogenous retroelements,NA,0,External,week1
+2263,TRIM21 Intracellular Antibody Signaling Pathway,0.447,0,External,week1
+2264,PXR/RXR Activation,NA,0,External,week1
+2265,TR/RXR Activation,1,0,External,week1
+2266,Role of BRCA1 in DNA Damage Response,NA,0,External,week1
+2267,Role of NFAT in Regulation of the Immune Response,-1.147,0,External,week1
+2268,FcŒ≥RIIB Signaling in B Lymphocytes,-0.447,0,External,week1
+2269,CCR5 Signaling in Macrophages,-1,0,External,week1
+2270,Calcium-induced T Lymphocyte Apoptosis,-2.646,0,External,week1
+2271,Cytotoxic T Lymphocyte-mediated Apoptosis of Target Cells,-1.633,0,External,week1
+2272,CTLA4 Signaling in Cytotoxic T Lymphocytes,1.46,0,External,week1
+2273,T Helper Cell Differentiation,NA,0,External,week1
+2274,CD28 Signaling in T Helper Cells,-0.632,0,External,week1
+2275,IL-15 Signaling,-0.577,0,External,week1
+2276,Role of Cytokines in Mediating Communication between Immune Cells,NA,0,External,week1
+2277,Dendritic Cell Maturation,0.577,0,External,week1
+2278,ICOS-ICOSL Signaling in T Helper Cells,-2.828,0,External,week1
+2279,Lipid Antigen Presentation by CD1,-2.828,0,External,week1
+2280,Cell Cycle Regulation by BTG Family Proteins,NA,0,External,week1
+2281,Mitotic Roles of Polo-Like Kinase,NA,0,External,week1
+2282,Maturity Onset Diabetes of Young (MODY) Signaling,NA,0,External,week1
+2283,ATM Signaling,NA,0,External,week1
+2284,Type I Diabetes Mellitus Signaling,0.302,0,External,week1
+2285,Allograft Rejection Signaling,NA,0,External,week1
+2286,Autoimmune Thyroid Disease Signaling,NA,0,External,week1
+2287,Graft-versus-Host Disease Signaling,NA,0,External,week1
+2288,p70S6K Signaling,0.277,0,External,week1
+2289,G Protein Signaling Mediated by Tubby,-0.775,0,External,week1
+2290,Communication between Innate and Adaptive Immune Cells,-0.535,0,External,week1
+2291,Systemic Lupus Erythematosus Signaling,NA,0,External,week1
+2292,CDC42 Signaling,0.277,0,External,week1
+2293,Phospholipase C Signaling,0,0,External,week1
+2294,Altered T Cell and B Cell Signaling in Rheumatoid Arthritis,NA,0,External,week1
+2295,B Cell Development,NA,0,External,week1
+2296,Neuroprotective Role of THOP1 in Alzheimer's Disease,NA,0,External,week1
+2297,Regulation of IL-2 Expression in Activated and Anergic T Lymphocytes,-2.357,0,External,week1
+2298,NUR77 Signaling in T Lymphocytes,-1.897,0,External,week1
+2299,PKCŒ∏ Signaling in T Lymphocytes,-2.138,0,External,week1
+2300,Role of Lipids/Lipid Rafts in the Pathogenesis of Influenza,NA,0,External,week1
+2301,Antiproliferative Role of TOB in T Cell Signaling,2.646,0,External,week1
+2302,OX40 Signaling Pathway,-2.236,0,External,week1
+2303,PI3K Signaling in B Lymphocytes,0,0,External,week1
+2304,Assembly of RNA Polymerase II Complex,NA,0,External,week1
+2305,Spliceosomal Cycle,NA,0,External,week1
+2306,Role of JAK2 in Hormone-like Cytokine Signaling,NA,0,External,week1
+2307,Hematopoiesis from Pluripotent Stem Cells,NA,0,External,week1
+2308,nNOS Signaling in Skeletal Muscle Cells,NA,0,External,week1
+2309,Heparan Sulfate Biosynthesis,NA,0,External,week1
+2310,Retinoate Biosynthesis I,NA,0,External,week1
+2311,Heparan Sulfate Biosynthesis (Late Stages),NA,0,External,week1
+2312,Androgen Biosynthesis,NA,0,External,week1
+2313,Glutathione Redox Reactions I,NA,0,External,week1
+2314,Ubiquinol-10 Biosynthesis (Eukaryotic),NA,0,External,week1
+2315,Pyrimidine Deoxyribonucleotides De Novo Biosynthesis I,NA,0,External,week1
+2316,Triacylglycerol Degradation,NA,0,External,week1
+2317,D-myo-inositol (1#4#5)-Trisphosphate Biosynthesis,NA,0,External,week1
+2318,Phospholipases,NA,0,External,week1
+2319,Chondroitin Sulfate Biosynthesis,NA,0,External,week1
+2320,Dermatan Sulfate Biosynthesis,NA,0,External,week1
+2321,Glutathione-mediated Detoxification,NA,0,External,week1
+2322,Superpathway of D-myo-inositol (1#4#5)-trisphosphate Metabolism,NA,0,External,week1
+2323,Serotonin Degradation,NA,0,External,week1
+2324,Retinol Biosynthesis,NA,0,External,week1
+2325,Glycolysis I,NA,0,External,week1
+2326,Histamine Degradation,NA,0,External,week1
+2327,Chondroitin Sulfate Biosynthesis (Late Stages),NA,0,External,week1
+2328,Noradrenaline and Adrenaline Degradation,NA,0,External,week1
+2329,Pregnenolone Biosynthesis,NA,0,External,week1
+2330,Acetone Degradation I (to Methylglyoxal),NA,0,External,week1
+2331,Fatty Acid Œ±-oxidation,NA,0,External,week1
+2332,Ethanol Degradation IV,NA,0,External,week1
+2333,Ethanol Degradation II,NA,0,External,week1
+2334,Inhibition of Matrix Metalloproteases,NA,0,External,week1
+2335,Role of p14/p19ARF in Tumor Suppression,NA,0,External,week1
+2336,Oxidative Phosphorylation,-1.342,0,External,week1
+2337,HIPPO signaling,NA,0,External,week1
+2338,PCP (Planar Cell Polarity) Pathway,NA,0,External,week1
+2339,WNT/Ca+ pathway,NA,0,External,week1
+2340,SAPK/JNK Signaling,-0.832,0,External,week1
+2341,Amyloid Processing,NA,0,External,week1
+2342,GABA Receptor Signaling,NA,0,External,week1
+2343,IL-4 Signaling,-1.528,0,External,week1
+2344,B Cell Receptor Signaling,-0.535,0,External,week1
+2345,Phototransduction Pathway,NA,0,External,week1
+2346,Dopamine Receptor Signaling,NA,0,External,week1
+2347,T Cell Receptor Signaling,-2.6,0,External,week1
+2348,GPCR-Mediated Integration of Enteroendocrine Signaling Exemplified by an L Cell,NA,0,External,week1
+2349,GP6 Signaling Pathway,-1.342,0,External,week1
+2350,Th17 Activation Pathway,1,0,External,week1
+2351,SPINK1 Pancreatic Cancer Pathway,NA,0,External,week1
+2352,Systemic Lupus Erythematosus in T Cell Signaling Pathway,0.688,0,External,week1
+2353,Xenobiotic Metabolism AHR Signaling Pathway,NA,0,External,week1
+2354,Xenobiotic Metabolism CAR Signaling Pathway,1.414,0,External,week1
+2355,Xenobiotic Metabolism PXR Signaling Pathway,1.667,0,External,week1
+2356,Kinetochore Metaphase Signaling Pathway,NA,0,External,week1
+2357,Coronavirus Replication Pathway,NA,0,External,week1
+2358,Neutrophil degranulation,4.642,9.89,External,week2
+2359,Regulation of Actin-based Motility by Rho,2.646,4.39,External,week2
+2360,TNFR2 Signaling,1,3.96,External,week2
+2361,Sirtuin Signaling Pathway,0.905,3.85,External,week2
+2362,TNF signaling,2.449,3.74,External,week2
+2363,Glutamate Biosynthesis II,NA,3.67,External,week2
+2364,Glutamate Degradation X,NA,3.67,External,week2
+2365,Role of Osteoclasts in Rheumatoid Arthritis Signaling Pathway,2.138,3.56,External,week2
+2366,CD40 Signaling,0,3.35,External,week2
+2367,Interleukin-4 and Interleukin-13 signaling,1.134,2.9,External,week2
+2368,Activation of Matrix Metalloproteinases,2,2.88,External,week2
+2369,Leukotriene Biosynthesis,NA,2.74,External,week2
+2370,1D-myo-inositol Hexakisphosphate Biosynthesis II (Mammalian),NA,2.74,External,week2
+2371,D-myo-inositol (1#3#4)-trisphosphate Biosynthesis,NA,2.74,External,week2
+2372,Role of Osteoblasts# Osteoclasts and Chondrocytes in Rheumatoid Arthritis,NA,2.67,External,week2
+2373,RHOA Signaling,1.134,2.65,External,week2
+2374,Actin Nucleation by ARP-WASP Complex,2,2.63,External,week2
+2375,Collagen degradation,2.236,2.61,External,week2
+2376,Mitochondrial biogenesis,-0.447,2.61,External,week2
+2377,Synthesis of Lipoxins (LX),NA,2.51,External,week2
+2378,Arginine Biosynthesis IV,NA,2.51,External,week2
+2379,Superpathway of Inositol Phosphate Compounds,2.333,2.49,External,week2
+2380,April Mediated Signaling,1,2.49,External,week2
+2381,B Cell Activating Factor Signaling,NA,2.45,External,week2
+2382,IL-8 Signaling,2.333,2.43,External,week2
+2383,Integrin Signaling,2.828,2.42,External,week2
+2384,Glioma Invasiveness Signaling,1,2.41,External,week2
+2385,Superpathway of D-myo-inositol (1#4#5)-trisphosphate Metabolism,NA,2.41,External,week2
+2386,3-phosphoinositide Biosynthesis,1.89,2.33,External,week2
+2387,Interleukin-2 family signaling,0,2.31,External,week2
+2388,Inositol phosphate metabolism,1,2.28,External,week2
+2389,IL-17A Signaling in Fibroblasts,0.447,2.19,External,week2
+2390,Degradation of the extracellular matrix,1.342,2.17,External,week2
+2391,DDX58/IFIH1-mediated induction of interferon-alpha/beta,1.342,2.17,External,week2
+2392,TNFR1 Signaling,NA,2.15,External,week2
+2393,D-myo-inositol (1#4#5#6)-Tetrakisphosphate Biosynthesis,1.633,2.15,External,week2
+2394,D-myo-inositol (3#4#5#6)-tetrakisphosphate Biosynthesis,1.633,2.15,External,week2
+2395,PTEN Signaling,-1.342,2.13,External,week2
+2396,Production of Nitric Oxide and Reactive Oxygen Species in Macrophages,1.134,2.12,External,week2
+2397,Peroxisomal lipid metabolism,NA,2.07,External,week2
+2398,PDGF Signaling,0.447,2.04,External,week2
+2399,Interleukin-3# Interleukin-5 and GM-CSF signaling,0,2.04,External,week2
+2400,CD27 Signaling in Lymphocytes,1,2.04,External,week2
+2401,IL-15 Production,2.236,2.04,External,week2
+2402,3-phosphoinositide Degradation,1.89,2.01,External,week2
+2403,Nicotinate metabolism,NA,1.99,External,week2
+2404,Semaphorin Signaling in Neurons,NA,1.96,External,week2
+2405,Polyamine Regulation in Colon Cancer,0,1.96,External,week2
+2406,D-myo-inositol-5-phosphate Metabolism,1.633,1.95,External,week2
+2407,Fcgamma receptor (FCGR) dependent phagocytosis,0,1.94,External,week2
+2408,RANK Signaling in Osteoclasts,0.447,1.92,External,week2
+2409,Clathrin-mediated endocytosis,2.449,1.92,External,week2
+2410,Assembly of RNA Polymerase I Complex,NA,1.89,External,week2
+2411,Œ≥-glutamyl Cycle,NA,1.89,External,week2
+2412,UDP-N-acetyl-D-galactosamine Biosynthesis II,NA,1.89,External,week2
+2413,4-1BB Signaling in T Lymphocytes,NA,1.88,External,week2
+2414,Sulfite Oxidation IV,NA,1.83,External,week2
+2415,RHO GTPase cycle,3.051,1.8,External,week2
+2416,RAC Signaling,2,1.79,External,week2
+2417,Glutamate and glutamine metabolism,NA,1.76,External,week2
+2418,DNA Double-Strand Break Repair by Homologous Recombination,NA,1.76,External,week2
+2419,Signaling by Rho Family GTPases,1.89,1.75,External,week2
+2420,TWEAK Signaling,NA,1.75,External,week2
+2421,Phenylalanine Degradation IV (Mammalian# via Side Chain),NA,1.7,External,week2
+2422,Mitophagy,NA,1.69,External,week2
+2423,Semaphorin Neuronal Repulsive Signaling Pathway,2.236,1.66,External,week2
+2424,D-myo-inositol (1#4#5)-trisphosphate Degradation,NA,1.65,External,week2
+2425,NAD Signaling Pathway,2.449,1.63,External,week2
+2426,Formation of WDR5-containing histone-modifying complexes,NA,1.63,External,week2
+2427,Ethanol Degradation II,NA,1.63,External,week2
+2428,Sertoli Cell-Germ Cell Junction Signaling Pathway (Enhanced),1.414,1.62,External,week2
+2429,NOD1/2 Signaling Pathway,-0.378,1.61,External,week2
+2430,TAK1-dependent IKK and NF-kappa-B activation,NA,1.58,External,week2
+2431,TBC/RABGAPs,NA,1.58,External,week2
+2432,Toll-like Receptor Signaling,NA,1.58,External,week2
+2433,Irritable Bowel Syndrome Signaling Pathway,3,1.56,External,week2
+2434,Bile acid and bile salt metabolism,NA,1.55,External,week2
+2435,Arachidonic acid metabolism,NA,1.55,External,week2
+2436,tRNA Splicing,NA,1.55,External,week2
+2437,Noradrenaline and Adrenaline Degradation,NA,1.55,External,week2
+2438,4-hydroxyproline Degradation I,NA,1.54,External,week2
+2439,PI3K/AKT Signaling,0.447,1.53,External,week2
+2440,Intra-Golgi and retrograde Golgi-to-ER traffic,1.134,1.51,External,week2
+2441,Fc epsilon receptor (FCERI) signaling,-0.816,1.49,External,week2
+2442,Histone Modification Signaling Pathway,2.333,1.48,External,week2
+2443,Antimicrobial peptides,NA,1.46,External,week2
+2444,iNOS Signaling,NA,1.46,External,week2
+2445,Sperm Motility,NA,1.43,External,week2
+2446,Pancreatic Adenocarcinoma Signaling,2,1.43,External,week2
+2447,HIF1Œ± Signaling,1.633,1.43,External,week2
+2448,Signaling by the B Cell Receptor (BCR),0,1.4,External,week2
+2449,Cell surface interactions at the vascular wall,0.378,1.4,External,week2
+2450,RAF/MAP kinase cascade,1.633,1.4,External,week2
+2451,Oxidative Stress Induced Senescence,-1,1.39,External,week2
+2452,Germ Cell-Sertoli Cell Junction Signaling,NA,1.39,External,week2
+2453,Phagosome Maturation,NA,1.39,External,week2
+2454,B-WICH complex positively regulates rRNA expression,NA,1.39,External,week2
+2455,Interleukin-1 family signaling,2.236,1.38,External,week2
+2456,IL-6 Signaling,0.447,1.38,External,week2
+2457,Proline catabolism,NA,1.36,External,week2
+2458,Interconversion of 2-oxoglutarate and 2-hydroxyglutarate,NA,1.36,External,week2
+2459,Proline Degradation,NA,1.36,External,week2
+2460,Uridine-5'-phosphate Biosynthesis,NA,1.36,External,week2
+2461,Autophagy,0.378,1.36,External,week2
+2462,G alpha (q) signalling events,1.633,1.35,External,week2
+2463,RHOGDI Signaling,-2.236,1.35,External,week2
+2464,Lymphotoxin Œ≤ Receptor Signaling,NA,1.33,External,week2
+2465,FcŒ≥ Receptor-mediated Phagocytosis in Macrophages and Monocytes,2,1.32,External,week2
+2466,Glycation Signaling Pathway,1.134,1.32,External,week2
+2467,Complement cascade,-0.447,1.3,External,week2
+2468,Glycogen metabolism,NA,1.29,External,week2
+2469,Putrescine Degradation III,NA,1.29,External,week2
+2470,CGAS-STING Signaling Pathway,1.342,1.28,External,week2
+2471,Glutaminergic Receptor Signaling Pathway (Enhanced),1,1.27,External,week2
+2472,GABAergic Receptor Signaling Pathway (Enhanced),-0.447,1.26,External,week2
+2473,RAR Activation,0.905,1.25,External,week2
+2474,Neuroinflammation Signaling Pathway,0.816,1.25,External,week2
+2475,Neurotransmitter uptake and metabolism In glial cells,NA,1.24,External,week2
+2476,Serotonin Degradation,1,1.24,External,week2
+2477,Ethanol Degradation IV,NA,1.23,External,week2
+2478,Role of Chondrocytes in Rheumatoid Arthritis Signaling Pathway,0.447,1.22,External,week2
+2479,Sumoylation Pathway,NA,1.21,External,week2
+2480,Acute Phase Response Signaling,0,1.2,External,week2
+2481,COPI-mediated anterograde transport,1,1.2,External,week2
+2482,Potassium Channels,1,1.19,External,week2
+2483,IL-2 Signaling,NA,1.19,External,week2
+2484,SIRT1 negatively regulates rRNA expression,NA,1.17,External,week2
+2485,Actin Cytoskeleton Signaling,2.449,1.17,External,week2
+2486,Cytosolic sensors of pathogen-associated DNA,NA,1.17,External,week2
+2487,Semaphorin interactions,NA,1.17,External,week2
+2488,Peroxisomal protein import,NA,1.17,External,week2
+2489,Mitochondrial Dysfunction,-1.667,1.16,External,week2
+2490,RAB geranylgeranylation,NA,1.16,External,week2
+2491,Stearate Biosynthesis I (Animals),NA,1.16,External,week2
+2492,FOXO-mediated transcription of oxidative stress# metabolic and neuronal genes,NA,1.15,External,week2
+2493,NAD Biosynthesis from 2-amino-3-carboxymuconate Semialdehyde,NA,1.15,External,week2
+2494,Protein Citrullination,NA,1.15,External,week2
+2495,Pyruvate Fermentation to Lactate,NA,1.15,External,week2
+2496,Myo-inositol Biosynthesis,NA,1.15,External,week2
+2497,Melatonin Degradation II,NA,1.15,External,week2
+2498,Arginine Degradation I (Arginase Pathway),NA,1.15,External,week2
+2499,Acetate Conversion to Acetyl-CoA,NA,1.15,External,week2
+2500,ILK Signaling,0,1.14,External,week2
+2501,LPS/IL-1 Mediated Inhibition of RXR Function,1,1.14,External,week2
+2502,Extracellular matrix organization,2,1.14,External,week2
+2503,S100 Family Signaling Pathway,3,1.14,External,week2
+2504,Induction of Apoptosis by HIV1,NA,1.14,External,week2
+2505,Transcriptional regulation by RUNX1,1.342,1.14,External,week2
+2506,Transport of inorganic cations/anions and amino acids/oligopeptides,2,1.13,External,week2
+2507,PPAR Signaling,-1,1.13,External,week2
+2508,Macroautophagy,NA,1.12,External,week2
+2509,NoRC negatively regulates rRNA expression,NA,1.12,External,week2
+2510,Tryptophan Degradation X (Mammalian# via Tryptamine),NA,1.12,External,week2
+2511,Surfactant metabolism,NA,1.1,External,week2
+2512,Wound Healing Signaling Pathway,1.134,1.1,External,week2
+2513,Axonal Guidance Signaling,NA,1.1,External,week2
+2514,Airway Inflammation in Asthma,NA,1.08,External,week2
+2515,SLC15A4:TASL-dependent IRF5 activation,NA,1.07,External,week2
+2516,Trehalose Degradation II (Trehalase),NA,1.07,External,week2
+2517,GDP-mannose Biosynthesis,NA,1.07,External,week2
+2518,Microautophagy Signaling Pathway,2,1.07,External,week2
+2519,HMGB1 Signaling,0,1.06,External,week2
+2520,Binding and Uptake of Ligands by Scavenger Receptors,-1,1.06,External,week2
+2521,Hepatic Fibrosis Signaling Pathway,2.121,1.06,External,week2
+2522,Signaling by NOTCH2,NA,1.05,External,week2
+2523,Necroptosis Signaling Pathway,1.342,1.05,External,week2
+2524,Transcriptional Regulation by NPAS4,NA,1.03,External,week2
+2525,Cholecystokinin/Gastrin-mediated Signaling,NA,1.03,External,week2
+2526,Senescence-Associated Secretory Phenotype (SASP),NA,1.02,External,week2
+2527,RNA Polymerase I Transcription,NA,1.02,External,week2
+2528,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,0,1.01,External,week2
+2529,Extra-nuclear estrogen signaling,NA,1.01,External,week2
+2530,Erythrocytes take up oxygen and release carbon dioxide,NA,1.01,External,week2
+2531,Fructose metabolism,NA,1.01,External,week2
+2532,Regulation of CDH19 Expression and Function,NA,1.01,External,week2
+2533,Mitochondrial Uncoupling,NA,1.01,External,week2
+2534,Ceramide Biosynthesis,NA,1.01,External,week2
+2535,Salvage Pathways of Pyrimidine Deoxyribonucleotides,NA,1.01,External,week2
+2536,Glycogen Biosynthesis II (from UDP-D-Glucose),NA,1.01,External,week2
+2537,Fc Epsilon RI Signaling,1,1,External,week2
+2538,Colorectal Cancer Metastasis Signaling,1.633,0.987,External,week2
+2539,GŒ±q Signaling,2,0.987,External,week2
+2540,Pre-NOTCH Expression and Processing,NA,0.986,External,week2
+2541,Hypoxia Signaling in the Cardiovascular System,NA,0.973,External,week2
+2542,Inhibition of Matrix Metalloproteases,NA,0.973,External,week2
+2543,NGF-stimulated transcription,NA,0.954,External,week2
+2544,Dopamine Degradation,NA,0.954,External,week2
+2545,Complement System,NA,0.954,External,week2
+2546,Miro GTPase Cycle,NA,0.954,External,week2
+2547,Netrin Signaling,2.236,0.947,External,week2
+2548,Transcriptional Regulation by VENTX,NA,0.936,External,week2
+2549,Glycerophospholipid biosynthesis,2,0.925,External,week2
+2550,Malate-aspartate shuttle,NA,0.906,External,week2
+2551,GDP-glucose Biosynthesis,NA,0.906,External,week2
+2552,Cardiac Œ≤-adrenergic Signaling,1,0.902,External,week2
+2553,PI Metabolism,NA,0.902,External,week2
+2554,Activation of anterior HOX genes in hindbrain during early embryogenesis,NA,0.902,External,week2
+2555,Activation of gene expression by SREBF (SREBP),NA,0.901,External,week2
+2556,Neurovascular Coupling Signaling Pathway,0.816,0.892,External,week2
+2557,TP53 Regulates Metabolic Genes,NA,0.891,External,week2
+2558,Signaling by SCF-KIT,NA,0.884,External,week2
+2559,Intrinsic Prothrombin Activation Pathway,NA,0.884,External,week2
+2560,Ion channel transport,1.342,0.881,External,week2
+2561,Glucose metabolism,NA,0.88,External,week2
+2562,TP53 Regulates Transcription of Cell Death Genes,NA,0.868,External,week2
+2563,Urea cycle,NA,0.863,External,week2
+2564,Interleukin-9 signaling,NA,0.863,External,week2
+2565,Glucose and Glucose-1-phosphate Degradation,NA,0.863,External,week2
+2566,ABRA Signaling Pathway,NA,0.858,External,week2
+2567,Regulation of mitotic cell cycle,NA,0.858,External,week2
+2568,RHO GTPases Activate WASPs and WAVEs,NA,0.852,External,week2
+2569,Role of Osteoblasts in Rheumatoid Arthritis Signaling Pathway,1.633,0.849,External,week2
+2570,Atherosclerosis Signaling,2,0.848,External,week2
+2571,Telomere Maintenance,NA,0.848,External,week2
+2572,IL-17 Signaling,0.447,0.839,External,week2
+2573,MIF Regulation of Innate Immunity,NA,0.837,External,week2
+2574,Erythrocytes take up carbon dioxide and release oxygen,NA,0.825,External,week2
+2575,Aspartate and asparagine metabolism,NA,0.825,External,week2
+2576,NAD biosynthesis II (from tryptophan),NA,0.825,External,week2
+2577,NAD Phosphorylation and Dephosphorylation,NA,0.825,External,week2
+2578,Role of RIG1-like Receptors in Antiviral Innate Immunity,NA,0.822,External,week2
+2579,ERBB Signaling,NA,0.808,External,week2
+2580,XBP1(S) activates chaperone genes,NA,0.808,External,week2
+2581,Regulation of the Epithelial Mesenchymal Transition by Growth Factors Pathway,1.342,0.806,External,week2
+2582,Nucleosome assembly,NA,0.794,External,week2
+2583,PFKFB4 Signaling Pathway,NA,0.794,External,week2
+2584,Presynaptic depolarization and calcium channel opening,NA,0.79,External,week2
+2585,Reversible hydration of carbon dioxide,NA,0.79,External,week2
+2586,Lysine catabolism,NA,0.79,External,week2
+2587,MITF-M-dependent gene expression,NA,0.789,External,week2
+2588,CDX Gastrointestinal Cancer Signaling Pathway,0.447,0.787,External,week2
+2589,G alpha (s) signalling events,2,0.786,External,week2
+2590,Iron homeostasis signaling pathway,NA,0.786,External,week2
+2591,G-Protein Coupled Receptor Signaling,2.138,0.781,External,week2
+2592,Signaling by ERBB2,NA,0.78,External,week2
+2593,Signaling by NOTCH3,NA,0.78,External,week2
+2594,Meiotic recombination,NA,0.78,External,week2
+2595,MYC Mediated Apoptosis Signaling,NA,0.78,External,week2
+2596,nNOS Signaling in Skeletal Muscle Cells,NA,0.78,External,week2
+2597,PIP3 activates AKT signaling,2,0.771,External,week2
+2598,IL-1 Signaling,NA,0.77,External,week2
+2599,Transcriptional regulation of granulopoiesis,NA,0.766,External,week2
+2600,Amyloid Processing,NA,0.766,External,week2
+2601,Small Cell Lung Cancer Signaling,NA,0.761,External,week2
+2602,Death Receptor Signaling,NA,0.761,External,week2
+2603,Trafficking and processing of endosomal TLR,NA,0.758,External,week2
+2604,Cytosolic iron-sulfur cluster assembly,NA,0.758,External,week2
+2605,SUMOylation of immune response proteins,NA,0.758,External,week2
+2606,Advanced glycosylation endproduct receptor signaling,NA,0.758,External,week2
+2607,Cholesterol Biosynthesis I,NA,0.758,External,week2
+2608,Cholesterol Biosynthesis II (via 24#25-dihydrolanosterol),NA,0.758,External,week2
+2609,Cholesterol Biosynthesis III (via Desmosterol),NA,0.758,External,week2
+2610,Apoptotic execution phase,NA,0.753,External,week2
+2611,Natural Killer Cell Signaling,0.447,0.744,External,week2
+2612,ATM Signaling,NA,0.743,External,week2
+2613,Type II Diabetes Mellitus Signaling,NA,0.736,External,week2
+2614,Tryptophan catabolism,NA,0.729,External,week2
+2615,Nucleotide biosynthesis,NA,0.729,External,week2
+2616,Colanic Acid Building Blocks Biosynthesis,NA,0.729,External,week2
+2617,Meiotic synapsis,NA,0.716,External,week2
+2618,Signaling by PTK6,NA,0.716,External,week2
+2619,Amino acids regulate mTORC1,NA,0.716,External,week2
+2620,DNA Replication Pre-Initiation,NA,0.709,External,week2
+2621,Relaxin Signaling,NA,0.709,External,week2
+2622,NLR signaling pathways,NA,0.704,External,week2
+2623,DNA Damage/Telomere Stress Induced Senescence,NA,0.704,External,week2
+2624,EGF Signaling,NA,0.704,External,week2
+2625,Gustation Pathway,2,0.704,External,week2
+2626,Interleukin-15 signaling,NA,0.702,External,week2
+2627,Fatty Acid Activation,NA,0.702,External,week2
+2628,Cargo recognition for clathrin-mediated endocytosis,NA,0.701,External,week2
+2629,Apoptosis Signaling,NA,0.701,External,week2
+2630,Molecular Mechanisms of Cancer,3,0.697,External,week2
+2631,CSDE1 Signaling Pathway,NA,0.693,External,week2
+2632,Neurexins and neuroligins,NA,0.693,External,week2
+2633,Triacylglycerol Biosynthesis,NA,0.693,External,week2
+2634,RUNX1 regulates megakaryocyte differentiation and platelet function,NA,0.681,External,week2
+2635,Caspase activation via Death Receptors in the presence of ligand,NA,0.678,External,week2
+2636,Processing of SMDT1,NA,0.678,External,week2
+2637,Extrinsic Prothrombin Activation Pathway,NA,0.678,External,week2
+2638,Metabolism of polyamines,NA,0.67,External,week2
+2639,Phase II - Conjugation of compounds,NA,0.669,External,week2
+2640,Sphingolipid metabolism,NA,0.661,External,week2
+2641,Iron uptake and transport,NA,0.66,External,week2
+2642,RAN Signaling,NA,0.654,External,week2
+2643,ERK/MAPK Signaling,0,0.65,External,week2
+2644,Assembly of collagen fibrils and other multimeric structures,NA,0.649,External,week2
+2645,Role of Macrophages# Fibroblasts and Endothelial Cells in Rheumatoid Arthritis,1.134,0.647,External,week2
+2646,HOTAIR Regulatory Pathway,2,0.646,External,week2
+2647,CXCR4 Signaling,NA,0.64,External,week2
+2648,O-linked glycosylation,NA,0.639,External,week2
+2649,Primary Immunodeficiency Signaling,NA,0.639,External,week2
+2650,Chronic Myeloid Leukemia Signaling,0.816,0.637,External,week2
+2651,RORA activates gene expression,NA,0.632,External,week2
+2652,Gastrin-CREB signalling pathway via PKC and MAPK,NA,0.632,External,week2
+2653,Airway Pathology in Chronic Obstructive Pulmonary Disease,NA,0.632,External,week2
+2654,NAFLD Signaling Pathway,1.342,0.63,External,week2
+2655,Transcriptional Regulation by MECP2,NA,0.629,External,week2
+2656,Glyoxylate metabolism and glycine degradation,NA,0.612,External,week2
+2657,FOXO-mediated transcription,NA,0.612,External,week2
+2658,Œ≥-linolenate Biosynthesis II (Animals),NA,0.612,External,week2
+2659,Mitochondrial L-carnitine Shuttle Pathway,NA,0.612,External,week2
+2660,HER-2 Signaling in Breast Cancer,0.447,0.61,External,week2
+2661,Mitochondrial protein import,NA,0.609,External,week2
+2662,ERB2-ERBB3 Signaling,NA,0.609,External,week2
+2663,ESR-mediated signaling,NA,0.604,External,week2
+2664,Sphingosine-1-phosphate Signaling,NA,0.604,External,week2
+2665,Ribonucleotide Reductase Signaling Pathway,1,0.6,External,week2
+2666,WNT/Œ≤-catenin Signaling,NA,0.6,External,week2
+2667,Neuregulin Signaling,NA,0.597,External,week2
+2668,Bladder Cancer Signaling,NA,0.597,External,week2
+2669,Antioxidant Action of Vitamin C,NA,0.597,External,week2
+2670,Receptor-type tyrosine-protein phosphatases,NA,0.593,External,week2
+2671,Maturation of TCA enzymes and regulation of TCA cycle,NA,0.593,External,week2
+2672,Formation of ATP by chemiosmotic coupling,NA,0.593,External,week2
+2673,Serotonin Receptor Signaling,2.333,0.591,External,week2
+2674,MSP-RON Signaling in Macrophages Pathway,NA,0.59,External,week2
+2675,Collagen biosynthesis and modifying enzymes,NA,0.59,External,week2
+2676,Oxidative Ethanol Degradation III,NA,0.59,External,week2
+2677,TNFR2 non-canonical NF-kB pathway,NA,0.581,External,week2
+2678,Agrin Interactions at Neuromuscular Junction,NA,0.581,External,week2
+2679,IL-17A Signaling in Airway Cells,NA,0.581,External,week2
+2680,Mitotic Metaphase and Anaphase,1.342,0.578,External,week2
+2681,Synthesis of DNA,NA,0.577,External,week2
+2682,Synaptic adhesion-like molecules,NA,0.575,External,week2
+2683,Endoplasmic Reticulum Stress Pathway,NA,0.575,External,week2
+2684,Role of JAK1 and JAK3 in Œ≥c Cytokine Signaling,NA,0.572,External,week2
+2685,p38 MAPK Signaling,NA,0.564,External,week2
+2686,GM-CSF Signaling,NA,0.564,External,week2
+2687,Tight Junction Signaling,NA,0.563,External,week2
+2688,Osteoarthritis Pathway,0,0.56,External,week2
+2689,Protein Sorting Signaling Pathway,1,0.558,External,week2
+2690,Insertion of tail-anchored proteins into the endoplasmic reticulum membrane,NA,0.557,External,week2
+2691,cAMP-mediated signaling,2,0.555,External,week2
+2692,Breast Cancer Regulation by Stathmin1,1.508,0.554,External,week2
+2693,TCR signaling,NA,0.552,External,week2
+2694,Nucleotide salvage,NA,0.541,External,week2
+2695,Differential Regulation of Cytokine Production in Intestinal Epithelial Cells by IL-17A and IL-17F,NA,0.541,External,week2
+2696,NAD Salvage Pathway II,NA,0.541,External,week2
+2697,Fatty Acid Œ±-oxidation,NA,0.541,External,week2
+2698,COPII-mediated vesicle transport,NA,0.538,External,week2
+2699,ROBO SLIT Signaling Pathway,NA,0.534,External,week2
+2700,Dopamine-DARPP32 Feedback in cAMP Signaling,1,0.533,External,week2
+2701,Cachexia Signaling Pathway,2.646,0.531,External,week2
+2702,Interleukin-7 signaling,NA,0.526,External,week2
+2703,Other interleukin signaling,NA,0.526,External,week2
+2704,RHO GTPases Activate NADPH Oxidases,NA,0.526,External,week2
+2705,Interleukin-6 family signaling,NA,0.526,External,week2
+2706,Regulation of RUNX1 Expression and Activity,NA,0.526,External,week2
+2707,Histamine Degradation,NA,0.526,External,week2
+2708,LXR/RXR Activation,NA,0.522,External,week2
+2709,Cardiac conduction,NA,0.516,External,week2
+2710,Response to elevated platelet cytosolic Ca2+,NA,0.516,External,week2
+2711,HGF Signaling,NA,0.516,External,week2
+2712,Cellular response to hypoxia,NA,0.515,External,week2
+2713,Plasma lipoprotein assembly# remodeling# and clearance,NA,0.515,External,week2
+2714,Pancreatic Secretion Signaling Pathway,2,0.513,External,week2
+2715,MyD88 cascade initiated on plasma membrane,NA,0.511,External,week2
+2716,Signaling by NTRK2 (TRKB),NA,0.511,External,week2
+2717,Mitochondrial RNA degradation,NA,0.511,External,week2
+2718,Pregnenolone Biosynthesis,NA,0.511,External,week2
+2719,14-3-3-mediated Signaling,NA,0.511,External,week2
+2720,GABA Receptor Signaling,NA,0.511,External,week2
+2721,GNRH Signaling,NA,0.509,External,week2
+2722,Signaling by NOTCH1,NA,0.507,External,week2
+2723,Leukocyte Extravasation Signaling,1,0.5,External,week2
+2724,VDR/RXR Activation,NA,0.5,External,week2
+2725,NF-Œ∫B Activation by Viruses,NA,0.5,External,week2
+2726,Chromatin organization,1.342,0.498,External,week2
+2727,Fertilization,NA,0.497,External,week2
+2728,Metabolism of porphyrins,NA,0.497,External,week2
+2729,DNA methylation,NA,0.497,External,week2
+2730,Interleukin-20 family signaling,NA,0.497,External,week2
+2731,IL-17A Signaling in Gastric Cells,NA,0.497,External,week2
+2732,The Visual Cycle,NA,0.497,External,week2
+2733,D-myo-inositol (1#4#5)-Trisphosphate Biosynthesis,NA,0.497,External,week2
+2734,Histidine Degradation VI,NA,0.497,External,week2
+2735,Ferroptosis Signaling Pathway,NA,0.494,External,week2
+2736,TREM1 Signaling,NA,0.492,External,week2
+2737,Class I MHC mediated antigen processing and presentation,1.89,0.489,External,week2
+2738,G alpha (12/13) signalling events,NA,0.485,External,week2
+2739,Caveolar-mediated Endocytosis Signaling,NA,0.485,External,week2
+2740,BMAL1:CLOCK#NPAS2 activates circadian gene expression,NA,0.484,External,week2
+2741,Cholesterol biosynthesis,NA,0.484,External,week2
+2742,Syndecan interactions,NA,0.484,External,week2
+2743,White Adipose Tissue Browning Pathway,NA,0.483,External,week2
+2744,TCF dependent signaling in response to WNT,1,0.482,External,week2
+2745,Cardiac Hypertrophy Signaling,2,0.478,External,week2
+2746,Role of PKR in Interferon Induction and Antiviral Response,NA,0.478,External,week2
+2747,Dopamine Receptor Signaling,NA,0.478,External,week2
+2748,Mitotic G2-G2/M phases,1,0.474,External,week2
+2749,RHO GTPases Activate Formins,NA,0.473,External,week2
+2750,Sulfur amino acid metabolism,NA,0.471,External,week2
+2751,Activated PKN1 stimulates transcription of AR regulated genes KLK2 and KLK3,NA,0.471,External,week2
+2752,CDP-diacylglycerol Biosynthesis I,NA,0.471,External,week2
+2753,Glycolysis I,NA,0.471,External,week2
+2754,Oxytocin in Brain Signaling Pathway,1,0.465,External,week2
+2755,Role of JAK family kinases in IL-6-type Cytokine Signaling,NA,0.464,External,week2
+2756,JAK/STAT Signaling,NA,0.464,External,week2
+2757,BEX2 Signaling Pathway,NA,0.464,External,week2
+2758,Cohesin Chromatin Regulation Pathway,1,0.464,External,week2
+2759,Deubiquitination,1.342,0.46,External,week2
+2760,Paracetamol ADME,NA,0.458,External,week2
+2761,Ubiquinol-10 Biosynthesis (Eukaryotic),NA,0.458,External,week2
+2762,Gluconeogenesis I,NA,0.458,External,week2
+2763,PEDF Signaling,NA,0.458,External,week2
+2764,Beta-catenin independent WNT signaling,NA,0.453,External,week2
+2765,Mitotic Prometaphase,2,0.453,External,week2
+2766,Sheddase Signaling Pathway,1,0.453,External,week2
+2767,Xenobiotic Metabolism Signaling,NA,0.452,External,week2
+2768,Integrin cell surface interactions,NA,0.451,External,week2
+2769,LPS-stimulated MAPK Signaling,NA,0.451,External,week2
+2770,Granulocyte Adhesion and Diapedesis,NA,0.449,External,week2
+2771,C-type lectin receptors (CLRs),NA,0.448,External,week2
+2772,Protein ubiquitination,NA,0.447,External,week2
+2773,Signaling by NTRK3 (TRKC),NA,0.447,External,week2
+2774,Signaling by CSF3 (G-CSF),NA,0.447,External,week2
+2775,Regulation of CDH11 Expression and Function,NA,0.447,External,week2
+2776,Glutathione Redox Reactions I,NA,0.447,External,week2
+2777,Phosphatidylglycerol Biosynthesis II (Non-plastidic),NA,0.447,External,week2
+2778,Superpathway of Cholesterol Biosynthesis,NA,0.447,External,week2
+2779,VEGF Family Ligand-Receptor Interactions,NA,0.445,External,week2
+2780,Class A/1 (Rhodopsin-like receptors),2.449,0.442,External,week2
+2781,HIPPO signaling,NA,0.438,External,week2
+2782,BAG2 Signaling Pathway,NA,0.438,External,week2
+2783,Clathrin-mediated Endocytosis Signaling,NA,0.437,External,week2
+2784,Role of Tissue Factor in Cancer,1,0.437,External,week2
+2785,Signaling by ALK,NA,0.435,External,week2
+2786,Endosomal Sorting Complex Required For Transport (ESCRT),NA,0.435,External,week2
+2787,Signaling by CSF1 (M-CSF) in myeloid cells,NA,0.435,External,week2
+2788,MyD88 dependent cascade initiated on endosome,NA,0.435,External,week2
+2789,Regulation of mRNA stability by proteins that bind AU-rich elements,NA,0.426,External,week2
+2790,Amyloid fiber formation,NA,0.426,External,week2
+2791,Superpathway of Melatonin Degradation,NA,0.426,External,week2
+2792,Regulation of Cellular Mechanics by Calpain Protease,NA,0.426,External,week2
+2793,Activin Inhibin Signaling Pathway,1,0.425,External,week2
+2794,RIPK1-mediated regulated necrosis,NA,0.425,External,week2
+2795,Chromatin modifications during the maternal to zygotic transition (MZT),NA,0.425,External,week2
+2796,Dilated Cardiomyopathy Signaling Pathway,NA,0.424,External,week2
+2797,PTEN Regulation,NA,0.424,External,week2
+2798,Opioid Signalling,NA,0.42,External,week2
+2799,RAB GEFs exchange GTP for GDP on RABs,NA,0.42,External,week2
+2800,KEAP1-NFE2L2 pathway,NA,0.415,External,week2
+2801,Ceramide Signaling,NA,0.414,External,week2
+2802,Toll Like Receptor 3 (TLR3) Cascade,NA,0.414,External,week2
+2803,MAPK targets/ Nuclear events mediated by MAP kinases,NA,0.414,External,week2
+2804,Cristae formation,NA,0.414,External,week2
+2805,Inhibition of Angiogenesis by TSP1,NA,0.414,External,week2
+2806,mTOR Signaling,NA,0.414,External,week2
+2807,Protein Kinase A Signaling,0,0.41,External,week2
+2808,MAPK6/MAPK4 signaling,NA,0.408,External,week2
+2809,Acute Myeloid Leukemia Signaling,NA,0.408,External,week2
+2810,Cargo concentration in the ER,NA,0.404,External,week2
+2811,Transcriptional Regulation by E2F6,NA,0.404,External,week2
+2812,Late endosomal microautophagy,NA,0.404,External,week2
+2813,Multiple Sclerosis Signaling Pathway,2,0.403,External,week2
+2814,EPH-Ephrin signaling,NA,0.403,External,week2
+2815,Regulation of TP53 Activity through Phosphorylation,NA,0.403,External,week2
+2816,Factors involved in megakaryocyte development and platelet production,NA,0.403,External,week2
+2817,Post-translational modification: synthesis of GPI-anchored proteins,NA,0.403,External,week2
+2818,Apelin Adipocyte Signaling Pathway,NA,0.403,External,week2
+2819,IL-10 Signaling,NA,0.402,External,week2
+2820,Oxytocin in Spinal Neurons Signaling Pathway,NA,0.394,External,week2
+2821,GPVI-mediated activation cascade,NA,0.394,External,week2
+2822,PRC2 methylates histones and DNA,NA,0.394,External,week2
+2823,Oncogene Induced Senescence,NA,0.394,External,week2
+2824,Nucleotide catabolism,NA,0.394,External,week2
+2825,Coagulation System,NA,0.394,External,week2
+2826,IL-9 Signaling,NA,0.394,External,week2
+2827,Fatty Acid Œ≤-oxidation I,NA,0.394,External,week2
+2828,CLEAR Signaling Pathway,1.342,0.39,External,week2
+2829,p75 NTR receptor-mediated signalling,NA,0.389,External,week2
+2830,Epithelial Adherens Junction Signaling,NA,0.389,External,week2
+2831,Immunogenic Cell Death Signaling Pathway,NA,0.386,External,week2
+2832,Transcriptional regulation by RUNX3,NA,0.386,External,week2
+2833,Striated Muscle Contraction,NA,0.385,External,week2
+2834,Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors,NA,0.385,External,week2
+2835,Mitochondrial translation,NA,0.381,External,week2
+2836,HEY1 Signaling Pathway,NA,0.377,External,week2
+2837,ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,NA,0.376,External,week2
+2838,Fatty acyl-CoA biosynthesis,NA,0.376,External,week2
+2839,Mitochondrial Fatty Acid Beta-Oxidation,NA,0.376,External,week2
+2840,Methylglyoxal Degradation III,NA,0.376,External,week2
+2841,Superpathway of Methionine Degradation,NA,0.376,External,week2
+2842,Mitochondrial protein degradation,NA,0.376,External,week2
+2843,UVA-Induced MAPK Signaling,NA,0.376,External,week2
+2844,Protein folding,NA,0.37,External,week2
+2845,Salvage Pathways of Pyrimidine Ribonucleotides,NA,0.37,External,week2
+2846,Inhibition of ARE-Mediated mRNA Degradation Pathway,NA,0.369,External,week2
+2847,Xenobiotic Metabolism General Signaling Pathway,NA,0.369,External,week2
+2848,MyD88-independent TLR4 cascade,NA,0.367,External,week2
+2849,Cell Cycle Regulation by BTG Family Proteins,NA,0.367,External,week2
+2850,MIF-mediated Glucocorticoid Regulation,NA,0.367,External,week2
+2851,tRNA Charging,NA,0.367,External,week2
+2852,Notch Signaling,NA,0.367,External,week2
+2853,S Phase,NA,0.365,External,week2
+2854,Transcriptional Regulatory Network in Embryonic Stem Cells,NA,0.365,External,week2
+2855,Neuropathic Pain Signaling in Dorsal Horn Neurons,NA,0.36,External,week2
+2856,Cellular Effects of Sildenafil (Viagra),-2.111,0.36,External,week2
+2857,Formation of Fibrin Clot (Clotting Cascade),NA,0.359,External,week2
+2858,MAP kinase activation,NA,0.359,External,week2
+2859,Xenobiotic Metabolism PXR Signaling Pathway,1,0.358,External,week2
+2860,Pyroptosis Signaling Pathway,NA,0.355,External,week2
+2861,Xenobiotic Metabolism CAR Signaling Pathway,2,0.355,External,week2
+2862,Coronavirus Replication Pathway,NA,0.354,External,week2
+2863,Neurotransmitter release cycle,NA,0.351,External,week2
+2864,Class C/3 (Metabotropic glutamate/pheromone receptors),NA,0.351,External,week2
+2865,ABC-family proteins mediated transport,NA,0.351,External,week2
+2866,Response of EIF2AK4 (GCN2) to amino acid deficiency,NA,0.351,External,week2
+2867,Mouse Embryonic Stem Cell Pluripotency,NA,0.351,External,week2
+2868,Senescence Pathway,2.236,0.349,External,week2
+2869,TRIM21 Intracellular Antibody Signaling Pathway,0.333,0.347,External,week2
+2870,Regulation of endogenous retroelements,NA,0.346,External,week2
+2871,DAG and IP3 signaling,NA,0.343,External,week2
+2872,RNA Polymerase III Transcription,NA,0.343,External,week2
+2873,Mechanisms of Viral Exit from Host Cells,NA,0.343,External,week2
+2874,IGF-1 Signaling,NA,0.341,External,week2
+2875,Glioblastoma Multiforme Signaling,NA,0.339,External,week2
+2876,B Cell Receptor Signaling,1.342,0.338,External,week2
+2877,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,NA,0.336,External,week2
+2878,Regulation of beta-cell development,NA,0.336,External,week2
+2879,Phagosome Formation,3.317,0.33,External,week2
+2880,DAP12 interactions,NA,0.328,External,week2
+2881,Transport of vitamins# nucleosides# and related molecules,NA,0.328,External,week2
+2882,Smooth Muscle Contraction,NA,0.328,External,week2
+2883,Oncostatin M Signaling,NA,0.328,External,week2
+2884,Orexin Signaling Pathway,2,0.328,External,week2
+2885,Autism Signaling Pathway,0.447,0.325,External,week2
+2886,Oxidative Phosphorylation,NA,0.323,External,week2
+2887,Elastic fibre formation,NA,0.321,External,week2
+2888,Collagen chain trimerization,NA,0.321,External,week2
+2889,Aspirin ADME,NA,0.321,External,week2
+2890,Acetone Degradation I (to Methylglyoxal),NA,0.321,External,week2
+2891,Signaling by Insulin receptor,NA,0.314,External,week2
+2892,Interleukin-10 signaling,NA,0.314,External,week2
+2893,Pyrimidine Ribonucleotides De Novo Biosynthesis,NA,0.314,External,week2
+2894,Signaling by ROBO receptors,NA,0.313,External,week2
+2895,Tumor Microenvironment Pathway,NA,0.308,External,week2
+2896,Parkinson's Signaling Pathway,0.447,0.307,External,week2
+2897,SUMOylation of DNA replication proteins,NA,0.307,External,week2
+2898,Signaling by Retinoic Acid,NA,0.307,External,week2
+2899,Pathogen Induced Cytokine Storm Signaling Pathway,1.342,0.307,External,week2
+2900,Phase I - Functionalization of compounds,NA,0.306,External,week2
+2901,Kinetochore Metaphase Signaling Pathway,NA,0.306,External,week2
+2902,HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA),NA,0.302,External,week2
+2903,PD-1# PD-L1 cancer immunotherapy pathway,NA,0.302,External,week2
+2904,Heme signaling,NA,0.301,External,week2
+2905,Aryl Hydrocarbon Receptor Signaling,NA,0.299,External,week2
+2906,Role of MAPK Signaling in Promoting the Pathogenesis of Influenza,NA,0.298,External,week2
+2907,G alpha (z) signalling events,NA,0.295,External,week2
+2908,DNA Damage Bypass,NA,0.295,External,week2
+2909,Complex IV assembly,NA,0.295,External,week2
+2910,Amyotrophic Lateral Sclerosis Signaling,NA,0.294,External,week2
+2911,Nonsense-Mediated Decay (NMD),NA,0.29,External,week2
+2912,Major pathway of rRNA processing in the nucleolus and cytosol,NA,0.289,External,week2
+2913,Pyruvate metabolism,NA,0.289,External,week2
+2914,nNOS Signaling in Neurons,NA,0.289,External,week2
+2915,GPCR-Mediated Nutrient Sensing in Enteroendocrine Cells,NA,0.286,External,week2
+2916,Pulmonary Fibrosis Idiopathic Signaling Pathway,0.447,0.284,External,week2
+2917,Hepatitis B Chronic Liver Pathogenesis Signaling Pathway,NA,0.283,External,week2
+2918,Glucocorticoid Receptor Signaling,NA,0.283,External,week2
+2919,Signaling by TGFBR3,NA,0.283,External,week2
+2920,Virus Entry via Endocytic Pathways,NA,0.279,External,week2
+2921,Gap junction trafficking and regulation,NA,0.277,External,week2
+2922,Transcriptional regulation by RUNX2,NA,0.277,External,week2
+2923,NR1H2 and NR1H3-mediated signaling,NA,0.277,External,week2
+2924,UVC-Induced MAPK Signaling,NA,0.277,External,week2
+2925,FAT10 Cancer Signaling Pathway,NA,0.277,External,week2
+2926,NGF Signaling,NA,0.275,External,week2
+2927,Cardiac Hypertrophy Signaling (Enhanced),1.89,0.275,External,week2
+2928,Macrophage Alternative Activation Signaling Pathway,NA,0.272,External,week2
+2929,Hepatic Fibrosis / Hepatic Stellate Cell Activation,NA,0.272,External,week2
+2930,Eukaryotic Translation Elongation,NA,0.272,External,week2
+2931,Eukaryotic Translation Termination,NA,0.272,External,week2
+2932,Retinoate Biosynthesis I,NA,0.271,External,week2
+2933,Role of NANOG in Mammalian Embryonic Stem Cell Pluripotency,NA,0.268,External,week2
+2934,Gap Junction Signaling,-0.447,0.266,External,week2
+2935,Regulation of Apoptosis,NA,0.266,External,week2
+2936,Signaling by EGFR,NA,0.266,External,week2
+2937,IL-33 Signaling Pathway,NA,0.261,External,week2
+2938,Retinol Biosynthesis,NA,0.26,External,week2
+2939,UVB-Induced MAPK Signaling,NA,0.26,External,week2
+2940,Adrenergic Receptor Signaling Pathway (Enhanced),NA,0.258,External,week2
+2941,PPARŒ±/RXRŒ± Activation,NA,0.258,External,week2
+2942,Sensory processing of sound by outer hair cells of the cochlea,NA,0.255,External,week2
+2943,Somitogenesis,NA,0.255,External,week2
+2944,Synaptic Long Term Depression,NA,0.253,External,week2
+2945,Glycosaminoglycan metabolism,NA,0.251,External,week2
+2946,Deadenylation-dependent mRNA decay,NA,0.25,External,week2
+2947,CNTF Signaling,NA,0.25,External,week2
+2948,FAT10 Signaling Pathway,NA,0.25,External,week2
+2949,Cell Cycle Checkpoints,2,0.248,External,week2
+2950,Folate Signaling Pathway,NA,0.245,External,week2
+2951,G Beta Gamma Signaling,NA,0.245,External,week2
+2952,Neuroprotective Role of THOP1 in Alzheimer's Disease,NA,0.245,External,week2
+2953,Ephrin Receptor Signaling,NA,0.242,External,week2
+2954,TR/RXR Activation,NA,0.241,External,week2
+2955,Circadian Clock,NA,0.24,External,week2
+2956,Cytoprotection by HMOX1,NA,0.24,External,week2
+2957,Role of CHK Proteins in Cell Cycle Checkpoint Control,NA,0.24,External,week2
+2958,Pulmonary Healing Signaling Pathway,NA,0.24,External,week2
+2959,Mitotic G1 phase and G1/S transition,NA,0.238,External,week2
+2960,Signaling by ERBB4,NA,0.236,External,week2
+2961,fMLP Signaling in Neutrophils,NA,0.235,External,week2
+2962,IL-27 Signaling Pathway,NA,0.232,External,week2
+2963,GŒ±12/13 Signaling,NA,0.232,External,week2
+2964,NIK-->noncanonical NF-kB signaling,NA,0.231,External,week2
+2965,GABA receptor activation,NA,0.231,External,week2
+2966,Endometrial Cancer Signaling,NA,0.231,External,week2
+2967,Thyroid Hormone Metabolism II (via Conjugation and/or Degradation),NA,0.231,External,week2
+2968,Dermatan Sulfate Biosynthesis (Late Stages),NA,0.231,External,week2
+2969,PCP (Planar Cell Polarity) Pathway,NA,0.231,External,week2
+2970,Gamma carboxylation# hypusinylation# hydroxylation# and arylsulfatase activation,NA,0.227,External,week2
+2971,Visual phototransduction,NA,0.227,External,week2
+2972,Retinoic acid Mediated Apoptosis Signaling,NA,0.227,External,week2
+2973,MSP-RON Signaling Pathway,NA,0.222,External,week2
+2974,Chondroitin Sulfate Biosynthesis (Late Stages),NA,0.218,External,week2
+2975,Thrombopoietin Signaling,NA,0.214,External,week2
+2976,Triacylglycerol Degradation,NA,0.214,External,week2
+2977,Hedgehog ligand biogenesis,NA,0.21,External,week2
+2978,Role of JAK2 in Hormone-like Cytokine Signaling,NA,0.21,External,week2
+2979,Activation of IRF by Cytosolic Pattern Recognition Receptors,NA,0.206,External,week2
+2980,PXR/RXR Activation,NA,0.202,External,week2
+2981,Mitotic Roles of Polo-Like Kinase,NA,0.202,External,week2
+2982,Complex I biogenesis,NA,0.198,External,week2
+2983,Glutamate Receptor Signaling,NA,0.198,External,week2
+2984,SPINK1 General Cancer Pathway,NA,0.198,External,week2
+2985,Oxytocin Signaling Pathway,1,0,External,week2
+2986,ID1 Signaling Pathway,NA,0,External,week2
+2987,IL-13 Signaling Pathway,NA,0,External,week2
+2988,SNARE Signaling Pathway,NA,0,External,week2
+2989,Macrophage Classical Activation Signaling Pathway,NA,0,External,week2
+2990,MicroRNA Biogenesis Signaling Pathway,NA,0,External,week2
+2991,Neutrophil Extracellular Trap Signaling Pathway,0.816,0,External,week2
+2992,Circadian Rhythm Signaling,NA,0,External,week2
+2993,Huntington's Disease Signaling,NA,0,External,week2
+2994,Chaperone Mediated Autophagy Signaling Pathway,0,0,External,week2
+2995,Myelination Signaling Pathway,0,0,External,week2
+2996,DHCR24 Signaling Pathway,NA,0,External,week2
+2997,Acetylcholine Receptor Signaling Pathway,NA,0,External,week2
+2998,NFKBIE Signaling Pathway,NA,0,External,week2
+2999,NRF2-mediated Oxidative Stress Response,NA,0,External,week2
+3000,p53 Signaling,NA,0,External,week2
+3001,G alpha (i) signalling events,NA,0,External,week2
+3002,Translocation of SLC2A4 (GLUT4) to the plasma membrane,NA,0,External,week2
+3003,Integration of energy metabolism,NA,0,External,week2
+3004,SRP-dependent cotranslational protein targeting to membrane,NA,0,External,week2
+3005,Signaling by VEGF,NA,0,External,week2
+3006,Degradation of beta-catenin by the destruction complex,NA,0,External,week2
+3007,Metabolism of water-soluble vitamins and cofactors,NA,0,External,week2
+3008,trans-Golgi Network Vesicle Budding,NA,0,External,week2
+3009,Generic Transcription Pathway,1.633,0,External,week2
+3010,Asparagine N-linked glycosylation,NA,0,External,week2
+3011,Gene Silencing by RNA,NA,0,External,week2
+3012,MHC class II antigen presentation,NA,0,External,week2
+3013,Selenoamino acid metabolism,NA,0,External,week2
+3014,SUMOylation of DNA damage response and repair proteins,NA,0,External,week2
+3015,L1CAM interactions,NA,0,External,week2
+3016,Transcriptional regulation of white adipocyte differentiation,NA,0,External,week2
+3017,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by IGFBPs,NA,0,External,week2
+3018,Regulation of lipid metabolism by PPARalpha,NA,0,External,week2
+3019,Platelet homeostasis,NA,0,External,week2
+3020,Transport of bile salts and organic acids# metal ions and amine compounds,NA,0,External,week2
+3021,Activation of NMDA receptors and postsynaptic events,NA,0,External,week2
+3022,Hedgehog 'off' state,NA,0,External,week2
+3023,Cilium Assembly,NA,0,External,week2
+3024,Hedgehog 'on' state,NA,0,External,week2
+3025,TP53 Regulates Transcription of DNA Repair Genes,NA,0,External,week2
+3026,Keratinization,NA,0,External,week2
+3027,Signaling by MET,NA,0,External,week2
+3028,RNA polymerase II transcribes snRNA genes,NA,0,External,week2
+3029,Mitotic Prophase,NA,0,External,week2
+3030,Processing of Capped Intron-Containing Pre-mRNA,NA,0,External,week2
+3031,Eukaryotic Translation Initiation,NA,0,External,week2
+3032,Regulation of RUNX2 expression and activity,NA,0,External,week2
+3033,Neddylation,NA,0,External,week2
+3034,Post-translational protein phosphorylation,NA,0,External,week2
+3035,Signaling by NOTCH4,NA,0,External,week2
+3036,Interferon alpha/beta signaling,NA,0,External,week2
+3037,Hepatic Cholestasis,NA,0,External,week2
+3038,FXR/RXR Activation,NA,0,External,week2
+3039,BBSome Signaling Pathway,2.449,0,External,week2
+3040,Sleep REM Signaling Pathway,NA,0,External,week2
+3041,WNT/SHH Axonal Guidance Signaling Pathway,NA,0,External,week2
+3042,Nuclear Cytoskeleton Signaling Pathway,NA,0,External,week2
+3043,Hematoma Resolution Signaling Pathway,NA,0,External,week2
+3044,Mitochondrial Division Signaling Pathway,NA,0,External,week2
+3045,Ribosomal Quality Control Signaling Pathway,NA,0,External,week2
+3046,PKR-mediated signaling,NA,0,External,week2
+3047,Cyclophilin Signaling Pathway,NA,0,External,week2
+3048,Lung Ionic Balance Signaling Pathway,2.646,0,External,week2
+3049,Role of BRCA1 in DNA Damage Response,NA,0,External,week2
+3050,Erythropoietin Signaling Pathway,NA,0,External,week2
+3051,Œ±-Adrenergic Signaling,NA,0,External,week2
+3052,IL-12 Signaling and Production in Macrophages,NA,0,External,week2
+3053,Role of NFAT in Regulation of the Immune Response,NA,0,External,week2
+3054,FcŒ≥RIIB Signaling in B Lymphocytes,NA,0,External,week2
+3055,CCR5 Signaling in Macrophages,NA,0,External,week2
+3056,IL-3 Signaling,NA,0,External,week2
+3057,CTLA4 Signaling in Cytotoxic T Lymphocytes,NA,0,External,week2
+3058,CCR3 Signaling in Eosinophils,NA,0,External,week2
+3059,CD28 Signaling in T Helper Cells,NA,0,External,week2
+3060,IL-15 Signaling,NA,0,External,week2
+3061,Dendritic Cell Maturation,NA,0,External,week2
+3062,Reelin Signaling in Neurons,NA,0,External,week2
+3063,Angiopoietin Signaling,NA,0,External,week2
+3064,Endothelin-1 Signaling,NA,0,External,week2
+3065,Renin-Angiotensin Signaling,NA,0,External,week2
+3066,Docosahexaenoic Acid (DHA) Signaling,NA,0,External,week2
+3067,Thrombin Signaling,NA,0,External,week2
+3068,CDK5 Signaling,NA,0,External,week2
+3069,ICOS-ICOSL Signaling in T Helper Cells,NA,0,External,week2
+3070,Corticotropin Releasing Hormone Signaling,NA,0,External,week2
+3071,Maturity Onset Diabetes of Young (MODY) Signaling,NA,0,External,week2
+3072,Human Embryonic Stem Cell Pluripotency,NA,0,External,week2
+3073,Androgen Signaling,NA,0,External,week2
+3074,Aldosterone Signaling in Epithelial Cells,NA,0,External,week2
+3075,Growth Hormone Signaling,NA,0,External,week2
+3076,Prolactin Signaling,NA,0,External,week2
+3077,CREB Signaling in Neurons,2.646,0,External,week2
+3078,Renal Cell Carcinoma Signaling,NA,0,External,week2
+3079,Type I Diabetes Mellitus Signaling,NA,0,External,week2
+3080,Thyroid Cancer Signaling,NA,0,External,week2
+3081,Non-Small Cell Lung Cancer Signaling,NA,0,External,week2
+3082,p70S6K Signaling,NA,0,External,week2
+3083,ERK5 Signaling,NA,0,External,week2
+3084,G Protein Signaling Mediated by Tubby,NA,0,External,week2
+3085,Communication between Innate and Adaptive Immune Cells,-1,0,External,week2
+3086,Systemic Lupus Erythematosus Signaling,NA,0,External,week2
+3087,CDC42 Signaling,1,0,External,week2
+3088,FAK Signaling,2.496,0,External,week2
+3089,EIF2 Signaling,NA,0,External,week2
+3090,AMPK Signaling,NA,0,External,week2
+3091,PAK Signaling,NA,0,External,week2
+3092,Hereditary Breast Cancer Signaling,NA,0,External,week2
+3093,Phospholipase C Signaling,NA,0,External,week2
+3094,Ovarian Cancer Signaling,NA,0,External,week2
+3095,Altered T Cell and B Cell Signaling in Rheumatoid Arthritis,NA,0,External,week2
+3096,Regulation of eIF4 and p70S6K Signaling,NA,0,External,week2
+3097,Estrogen-Dependent Breast Cancer Signaling,NA,0,External,week2
+3098,Leptin Signaling in Obesity,NA,0,External,week2
+3099,Role of NFAT in Cardiac Hypertrophy,NA,0,External,week2
+3100,B Cell Development,NA,0,External,week2
+3101,Regulation of IL-2 Expression in Activated and Anergic T Lymphocytes,NA,0,External,week2
+3102,Role of WNT/GSK-3Œ≤ Signaling in the Pathogenesis of Influenza,NA,0,External,week2
+3103,PKCŒ∏ Signaling in T Lymphocytes,1,0,External,week2
+3104,Role of MAPK Signaling in the Pathogenesis of Influenza,NA,0,External,week2
+3105,OX40 Signaling Pathway,NA,0,External,week2
+3106,PI3K Signaling in B Lymphocytes,NA,0,External,week2
+3107,P2Y Purinergic Receptor Signaling Pathway,NA,0,External,week2
+3108,Cyclins and Cell Cycle Regulation,NA,0,External,week2
+3109,Paxillin Signaling,NA,0,External,week2
+3110,Sertoli Cell-Sertoli Cell Junction Signaling,NA,0,External,week2
+3111,Telomerase Signaling,NA,0,External,week2
+3112,eNOS Signaling,NA,0,External,week2
+3113,Ephrin B Signaling,NA,0,External,week2
+3114,GDNF Family Ligand-Receptor Interactions,NA,0,External,week2
+3115,Heparan Sulfate Biosynthesis,NA,0,External,week2
+3116,Nicotine Degradation III,NA,0,External,week2
+3117,Heparan Sulfate Biosynthesis (Late Stages),NA,0,External,week2
+3118,Melatonin Degradation I,NA,0,External,week2
+3119,Phospholipases,NA,0,External,week2
+3120,Chondroitin Sulfate Biosynthesis,NA,0,External,week2
+3121,Dermatan Sulfate Biosynthesis,NA,0,External,week2
+3122,Nicotine Degradation II,NA,0,External,week2
+3123,GŒ±i Signaling,NA,0,External,week2
+3124,Remodeling of Epithelial Adherens Junctions,NA,0,External,week2
+3125,Agranulocyte Adhesion and Diapedesis,NA,0,External,week2
+3126,Regulation of the Epithelial-Mesenchymal Transition Pathway,NA,0,External,week2
+3127,TEC Kinase Signaling,0.447,0,External,week2
+3128,STAT3 Pathway,NA,0,External,week2
+3129,Adipogenesis pathway,NA,0,External,week2
+3130,Unfolded protein response,NA,0,External,week2
+3131,Estrogen Receptor Signaling,0.816,0,External,week2
+3132,Cell Cycle: G1/S Checkpoint Regulation,NA,0,External,week2
+3133,SAPK/JNK Signaling,2,0,External,week2
+3134,Nitric Oxide Signaling in the Cardiovascular System,NA,0,External,week2
+3135,Protein Ubiquitination Pathway,NA,0,External,week2
+3136,IL-4 Signaling,NA,0,External,week2
+3137,Insulin Receptor Signaling,NA,0,External,week2
+3138,Chemokine Signaling,NA,0,External,week2
+3139,Neurotrophin/TRK Signaling,NA,0,External,week2
+3140,TGF-Œ≤ Signaling,NA,0,External,week2
+3141,NF-Œ∫B Signaling,1.342,0,External,week2
+3142,T Cell Receptor Signaling,-1,0,External,week2
+3143,Th1 and Th2 Activation Pathway,NA,0,External,week2
+3144,Th1 Pathway,NA,0,External,week2
+3145,Th2 Pathway,NA,0,External,week2
+3146,GP6 Signaling Pathway,NA,0,External,week2
+3147,IL-7 Signaling Pathway,NA,0,External,week2
+3148,Opioid Signaling Pathway,1,0,External,week2
+3149,Adrenomedullin signaling pathway,NA,0,External,week2
+3150,Th17 Activation Pathway,NA,0,External,week2
+3151,Endocannabinoid Neuronal Synapse Pathway,NA,0,External,week2
+3152,Endocannabinoid Developing Neuron Pathway,NA,0,External,week2
+3153,Endocannabinoid Cancer Inhibition Pathway,NA,0,External,week2
+3154,Apelin Endothelial Signaling Pathway,NA,0,External,week2
+3155,T Cell Exhaustion Signaling Pathway,NA,0,External,week2
+3156,Synaptogenesis Signaling Pathway,2,0,External,week2
+3157,Systemic Lupus Erythematosus in T Cell Signaling Pathway,2.236,0,External,week2
+3158,Systemic Lupus Erythematosus in B Cell Signaling Pathway,0.816,0,External,week2
+3159,Xenobiotic Metabolism AHR Signaling Pathway,NA,0,External,week2
+3160,Insulin Secretion Signaling Pathway,2,0,External,week2
+3161,Coronavirus Pathogenesis Pathway,NA,0,External,week2
+3162,MSP-RON Signaling in Cancer Cells Pathway,NA,0,External,week2
+3163,Calcium Signaling,NA,0,External,week2
+3164,Eicosanoid Signaling,2,0,External,week2
+3165,Role of MAPK Signaling in Inhibiting the Pathogenesis of Influenza,NA,0,External,week2
