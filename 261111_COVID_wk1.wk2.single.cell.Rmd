@@ -1,0 +1,1167 @@
+---
+title: "R Notebook"
+output: html_notebook
+---
+
+# Packages
+
+```{r message=FALSE, warning=FALSE}
+library(dplyr)
+library(ggplot2)
+library(tidyverse)
+library(ggpubr)
+library(Seurat)
+library(ggsci)
+library(gtsummary)
+library(ggh4x)
+library(gt)
+library(Matrix)
+# library(hdf5r)
+library(lobstr)
+library(SingleCellExperiment)
+library(patchwork)
+library(dittoSeq)
+library(tidyr)
+library(purrr)
+
+library(scran)
+library(scDblFinder)
+library(destiny)
+# library(infercnv)	# identifying large-scale chromosomal copy number variations
+# library(CellChat)
+library(DropletUtils)
+library(future)
+library(harmony)
+library(readr)
+library(Matrix)
+library(future.apply)
+# library(kBET)
+library(scCustomize)
+library(openxlsx)
+library(SCINA)
+
+library(rstatix)
+library(ggrastr)
+library(ggrepel)
+library(cowplot)
+library(gdata)
+
+
+
+library(vegan)
+library(pheatmap)
+library(DESeq2)
+library(edgeR)
+library(dendextend)
+library(gplots)
+library(fs)
+library(grid)
+library(circlize)
+library(ComplexHeatmap)
+library(stringr)
+library(RColorBrewer)
+library(pROC)
+library(caret)
+library(randomForest)
+library(glmnet)
+library(readxl)
+library(scales)
+# library(ggformula)
+library(fgsea)
+library(tools)
+# library(clusterProfiler)
+# library(enrichplot)
+library(msigdbr)
+library(DOSE)
+library(ggnewscale)
+```
+
+
+# Load
+
+```{r setup}
+
+path.to.run <- paste0("/gpfs/data/segallab/data.seq/scrnaseq")
+
+## Need to add "setup" to the chunk, change the wd to a folder Diff from where the .Rmd is
+knitr::opts_knit$set(root.dir = path.to.run)
+
+# # to parallelize
+# plan(multicore, workers = 8)  # change to the number of CPUs/ntasks you request
+## instead of multisession which opens multiple R session, multicore uses Linux forking. Fast, lower overhead
+
+# Increase allowSize of objects sent to workers (here, 50 GB)
+# 1 GB = 1024^3 bytes
+# options(future.globals.maxSize = 100 * 1024^3)
+```
+
+
+```{r}
+set.seed(40)
+
+# Increase allowSize of objects sent to workers (here, 50 GB)
+# 1 GB = 1024^3 bytes
+# options(future.globals.maxSize = 100 * 1024^3)
+
+my.cols <- c("Dead" = "firebrick1", "Alive" = "#776bcd",
+             "Deceased" = "firebrick1")
+comp <- list(c("Alive", "Dead"))
+
+# mem.maxVSize(vsize = 64000)
+# 
+# load('~/Documents/Single Cell COVID/.RData')
+```
+
+
+```{r}
+master <- read.csv("output2026/261029_COVID_new.master.csv")
+
+table(master$cell.type2, useNA = "ifany")
+```
+
+
+
+# Single Cell
+
+# PBMC Week 1
+
+```{r}
+my.seurat.PBMC.azi.wk1 <- readRDS('output2026/260209_COVID_pbmc.week1.my.seurat.PBMC.azi.wk1.rds')
+
+my.seurat.PBMC.azi.wk1$dead_or_alive <- factor(my.seurat.PBMC.azi.wk1$dead_or_alive,
+                                               levels = c("Alive", "Dead"),
+                                               labels = c("Alive", "Deceased"))
+
+```
+
+## UMAPs
+
+
+```{r}
+# make a UMAP with colors based on one grouping (like sample type, or dead/alive) and labels based on another (like celltype annotations)
+
+df.ctypes.wk1 <- cbind(
+  Embeddings(my.seurat.PBMC.azi.wk1, "umap.runharmony.pbmc"),
+  my.seurat.PBMC.azi.wk1@meta.data
+)
+
+# Centroids for labels
+label_pos <- df.ctypes.wk1 %>%
+  group_by(monaco.broad) %>%
+  summarize(
+    x = mean(umaprunharmonypbmc_1),
+    y = mean(umaprunharmonypbmc_2)
+  )
+
+# Define colors
+# colors <- my.cols
+
+```
+
+
+```{r}
+pdf("output2026/260930_COVID_wk1.umaps.pdf", width = 18, height = 9)
+
+ggplot(df.ctypes.wk1, aes(x = umaprunharmonypbmc_1, y = umaprunharmonypbmc_2)) +
+  geom_point(aes(color = dead_or_alive,
+                 alpha = ifelse(dead_or_alive == "Deceased", 0.05, 0.1))) +
+  scale_alpha_identity() +
+  scale_color_manual(values = c("Dead" = "tomato", 
+                                "Alive" = "#776bcd",
+                                "Deceased" = "tomato")) +
+  geom_text_repel(data = label_pos, aes(x = x, y = y, label = monaco.broad),
+            color = "black", fontface = "bold", size = 13) +
+  # ggtitle("PBMC: Week 1") +
+  labs(x = "UMAP_1", y = "UMAP_2") +
+  theme_classic() +
+  theme(
+    plot.title = element_text(size = 23, face = "bold"),
+    # legend.title = element_blank(),
+    # legend.text = element_text(size = 18),
+    legend.position = "none",
+    axis.text.x = element_text(size=18, face="bold"),
+    axis.text.y = element_text(size=18, face="bold"),
+    axis.title.x = element_text(size=26, face="bold"),
+    axis.title.y = element_text(size=26, face="bold")
+  )
+
+dev.off()
+```
+
+
+
+```{r}
+p_main <- ggplot(df.ctypes.wk1, aes(x = umaprunharmonypbmc_1, y = umaprunharmonypbmc_2)) +
+  ggrastr::rasterise(
+    geom_point(aes(color = dead_or_alive,
+                   alpha = ifelse(dead_or_alive == "Deceased", 0.03, 0.04))),
+    dpi = 300   # only the points get rasterized
+  ) +
+  scale_alpha_identity() +
+  scale_color_manual(values = c("Dead" = "tomato",
+                                 "Alive" = "cornflowerblue",
+                                 "Deceased" = "tomato")) +
+  geom_text_repel(data = label_pos, aes(x = x, y = y, label = monaco.broad),
+                   color = "black", fontface = "bold", size = 13) +
+  labs(x = "UMAP_1", y = "UMAP_2") +
+  theme_classic() +
+  theme(
+    legend.position = "none",
+    axis.text.x = element_text(size = 18, face = "bold"),
+    axis.text.y = element_text(size = 18, face = "bold"),
+    axis.title.x = element_text(size = 26, face = "bold"),
+    axis.title.y = element_text(size = 26, face = "bold")
+  )
+
+# legend with larger symbols & text
+p_legend_src <- ggplot(df.ctypes.wk1,
+                        aes(x = umaprunharmonypbmc_1, y = umaprunharmonypbmc_2,
+                            color = dead_or_alive)) +
+  geom_point() +
+  scale_color_manual(values = c("Dead" = "tomato",
+                                 "Alive" = "cornflowerblue",
+                                 "Deceased" = "tomato")) +
+  guides(color = guide_legend(override.aes = list(size = 8, alpha = 1))) +
+  theme(
+    legend.title = element_blank(),
+    legend.text = element_text(size = 44, face = "bold"),
+    legend.key = element_blank(),
+    legend.key.size = unit(2, "cm")
+  )
+
+legend_grob <- cowplot::get_legend(p_legend_src)
+
+# exact data coords
+final_plot <- p_main +
+  annotation_custom(legend_grob, xmin = 5, xmax = 5, ymin = -11, ymax = -11)
+
+pdf("output2026/261001_COVID_wk1.umaps.sq.pdf", width = 14, height = 14)
+print(final_plot)
+dev.off()
+```
+
+
+
+
+
+## Genes
+
+```{r}
+# ---------------------------
+# 1. Get KEGG apoptosis genes
+# ---------------------------
+apoptosis_genes <- c("AIFM1","AKT1","AKT2","AKT3","APAF1","ATM","BAD","BAX","BCL2","BCL2L1","BID","BIRC2","BIRC3","CAPN1","CAPN2","CASP10","CASP3","CASP6","CASP7","CASP8","CASP9","CFLAR","CHUK","CSF2RB","CYCS","DFFA","DFFB","ENDOG","FADD","FAS","FASLG","IKBKB","IKBKG","IL1A","IL1B","IL1R1","IL1RAP","IL3","IL3RA","IRAK1","IRAK2","IRAK3","IRAK4","MAP3K14","MYD88","NFKB1","NFKB2","NFKBIA","NTRK1","PIK3CA","PIK3CB","PIK3CD","PIK3CG","PIK3R1","PIK3R2","PIK3R3","PIK3R5","PPP3CA","PPP3CB","PPP3CC","PPP3R1","PPP3R2","PRKACA","PRKACB","PRKACG","PRKAR1A","PRKAR1B","PRKAR2A","PRKAR2B","RELA","RIPK1","TNF","TNFRSF10A","TNFRSF10B","TNFRSF10C","TNFRSF10D","TNFRSF1A","TNFSF10","TP53","TRADD","TRAF2")
+
+# ---------------------------
+# 2. Define other gene sets
+# ---------------------------
+exhaustion_genes <- c("SARM1"," GPR34"," NLRP12"," NLRC5"," m6A"," IL10","PDCD1","SIRT3","PPARGC1A","HAVCR2","LAG3","TIGIT","TOX","CTLA4")
+senescence_genes <- c("CDKN2A"," CDKN1A"," GLB1"," ZFP36"," IL1A"," IL6"," CXCL12"," MMP9"," CD38"," RB1"," PROM2"," MLF1"," SOCS1"," CDC6"," SIRT1"," SIRT3"," SIRT6","CX3CR1","PRKAA1/2","CDKN1A","TP53")
+
+
+Idents(my.seurat.PBMC.azi.wk1) <- "dead_or_alive"
+
+# ---------------------------
+# 5. Filter genes that exist
+# ---------------------------
+apoptosis_genes1   <- apoptosis_genes[apoptosis_genes %in% rownames(my.seurat.PBMC.azi.wk1)] # 81
+exhaustion_genes1  <- exhaustion_genes[exhaustion_genes %in% rownames(my.seurat.PBMC.azi.wk1)] # 9
+senescence_genes1  <- senescence_genes[senescence_genes %in% rownames(my.seurat.PBMC.azi.wk1)] # 4
+```
+
+## Filter low expressed genes
+Check for filters
+
+
+```{r}
+counts <- GetAssayData(my.seurat.PBMC.azi.wk1, layer="counts", assay="RNA")   
+genes.percent.expression <- rowMeans(counts>0 )*100   
+hist(genes.percent.expression, breaks = 60)
+```
+
+
+```{r}
+# select genes expressed in at least 5% of cells
+genes.filter <- names(genes.percent.expression[genes.percent.expression>=5])  
+
+```
+
+
+## ID significance
+
+```{r}
+
+all_genes1 <- unique(c(exhaustion_genes1, senescence_genes1, apoptosis_genes1))
+all_genes1 <- all_genes1[all_genes1 %in% genes.filter]
+
+
+# ---------------------------
+# 4. Create long dataframe for stats
+# ---------------------------
+df_list1 <- lapply(all_genes1, function(g) {
+  data.frame(
+    gene = g,
+    celltype = my.seurat.PBMC.azi.wk1$monaco.broad,
+    expr = FetchData(my.seurat.PBMC.azi.wk1, vars = g, layer = "data")[,1],
+    group = my.seurat.PBMC.azi.wk1$dead_or_alive
+  )
+})
+
+df1 <- do.call(rbind, df_list1)
+```
+
+```{r}
+# ---------------------------
+# 5. Compute p-values (Wilcoxon test per gene)
+# ---------------------------
+
+
+stats.wk1 <- df1 %>%
+  group_by(gene, celltype) %>%
+  summarise(
+    p = wilcox.test(expr[group == "Deceased"],
+                    expr[group == "Alive"])$p.value,
+    .groups = "drop"
+  ) %>%
+  mutate(
+    p.adj = p.adjust(p, method = "BH"),
+    group1 = "Deceased",
+    group2 = "Alive",
+    p_label = paste0("p.adj = ", signif(p.adj, 3))
+  )
+
+stats.wk1 <- stats.wk1[!is.nan(stats.wk1$p),] # some NaN pvals, probably not enough cells/samples
+```
+
+```{r}
+# write.csv(stats.wk1, "output2026/260902_COVID_pbmc.wk1.dotplot.stats.filt5perc.csv")
+```
+
+## Genes signif and in 5%
+
+```{r}
+stats.wk1 <- read.csv("output2026/260902_COVID_pbmc.wk1.dotplot.stats.filt5perc.csv")
+
+```
+
+```{r}
+# just a list of the 4 cell types we want
+celltypes <- c("CD4+ T cells", "CD8+ T cells")
+```
+
+
+```{r}
+stats.wk1.02 <- stats.wk1[stats.wk1$p.adj < 0.2 &
+                            stats.wk1$celltype %in% celltypes,]
+# table(stats.wk1.02$gene, stats.wk1.02$celltype, useNA = "ifany")
+stats.wk1.02.df <- stats.wk1.02 %>% group_by(celltype) %>% summarise(FDR_0.2=n())
+stats.wk1.02.df
+```
+
+
+```{r}
+# I only want to plot the genes that reach significance in at least 1 of my 4 cell types
+apoptosis_genes1 <- (apoptosis_genes1[apoptosis_genes1 %in% stats.wk1.02$gene]) # 78 when no filt, 67 when 5%, 55 when 10%
+exhaustion_genes1 <- (exhaustion_genes1[exhaustion_genes1 %in% stats.wk1.02$gene]) # 9 when no filt, 6 when 5%, 1 when 10%
+senescence_genes1 <- (senescence_genes1[senescence_genes1 %in% stats.wk1.02$gene]) # 4 when no filt, 4 when 5%, 1 when 10%
+```
+
+
+
+## Dot plots
+
+
+```{r}
+pdf("output2026/260903_COVID_apoptosis.wk1.filt5perc.pdf", height = 9, width = 4)
+DotPlot(
+  wk1.neut,
+  features = apoptosis_genes1[apoptosis_genes1 %in% stats.wk1.5perc.02.neut$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("Neutrophils") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.mono,
+  features = apoptosis_genes1[apoptosis_genes1 %in% stats.wk1.5perc.02.mono$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("Monocytes") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.cd4,
+  features = apoptosis_genes1[apoptosis_genes1 %in% stats.wk1.5perc.02.cd4$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("CD4+ T cells") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.cd8,
+  features = apoptosis_genes1[apoptosis_genes1 %in% stats.wk1.5perc.02.cd8$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("CD8+ T cells") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+dev.off()
+```
+
+
+
+```{r}
+pdf("output2026/260915_COVID_exhaustion.wk1.filt5perc.pdf", 
+    height = 4, width = 4)
+DotPlot(
+  wk1.neut,
+  features = exhaustion_genes1[exhaustion_genes1 %in% stats.wk1.5perc.02.neut$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("Neutrophils") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.mono,
+  features = exhaustion_genes1[exhaustion_genes1 %in% stats.wk1.5perc.02.mono$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("Monocytes") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+p <- DotPlot(
+  wk1.mono,
+  features = exhaustion_genes1[exhaustion_genes1 %in% stats.wk1.5perc.02.mono$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("Monocytes") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+p$data$pct.exp.log <- log10(p$data$pct.exp)
+p$data$pct.exp.log <- log10(p$data$pct.exp)
+dot.data <- p$data
+pct.lim <- range(dot.data$pct.exp, na.rm = TRUE)
+     
+ggplot(dot.data,
+                aes(id, features.plot,
+                    size = pct.exp.log,
+                    color = avg.exp.scaled)) +
+         geom_point() +
+         scale_size_area(
+             max_size = 6,
+             limits = log10(pct.lim),
+             breaks = log10(c(1, 3, 5, 10, 20, 40, 60, 80, 100)),
+             labels = c(1, 3, 5, 10, 20, 40, 60, 80, 100),
+             name = "% expressed (log dot size)"
+         ) +
+         scale_color_gradient(
+             low = "lightslateblue",
+             high = "orange"
+         ) +
+         ggtitle("Monocytes") +
+         theme(
+             axis.title = element_blank(),
+             axis.text.x = element_text(angle = 0, size = 12, face = "bold"),
+             axis.text.y = element_text(size = 12, face = "bold"),
+             panel.grid = element_blank(),
+             panel.background = element_rect(fill = "white", color = NA),
+             plot.background = element_rect(fill = "white", color = NA),
+             axis.line = element_line(color = "black", linewidth = 0.5),
+             legend.text = element_text(size = 11),
+             plot.title = element_text(size = 13, face = "bold", hjust = 0.5)
+         )
+
+ggplot(dot.data,
+                aes(id, features.plot,
+                    size = pct.exp.log,
+                    color = avg.exp.scaled)) +
+         geom_point() +
+         scale_size_area(
+             max_size = 6,
+             limits = log10(pct.lim),
+             breaks = log10(c(1, 3, 5, 10, 20, 40, 60, 80, 100)),
+             labels = c(1, 3, 5, 10, 20, 40, 60, 80, 100),
+             name = "% expressed (log10 dot size)"
+         ) +
+         scale_color_gradient(
+             low = "lightslateblue",
+             high = "orange"
+         ) +
+         ggtitle("Monocytes") +
+         theme(
+             axis.title = element_blank(),
+             axis.text.x = element_text(angle = 0, size = 12, face = "bold"),
+             axis.text.y = element_text(size = 12, face = "bold"),
+             panel.grid = element_blank(),
+             panel.background = element_rect(fill = "white", color = NA),
+             plot.background = element_rect(fill = "white", color = NA),
+             axis.line = element_line(color = "black", linewidth = 0.5),
+             legend.text = element_text(size = 11),
+             plot.title = element_text(size = 13, face = "bold", hjust = 0.5)
+         )
+
+
+
+
+DotPlot(
+  wk1.cd4,
+  features = exhaustion_genes1[exhaustion_genes1 %in% stats.wk1.5perc.02.cd4$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("CD4+ T cells") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.cd8,
+  features = exhaustion_genes1[exhaustion_genes1 %in% stats.wk1.5perc.02.cd8$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("CD8+ T cells") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+dev.off()
+```
+
+```{r}
+# moving forward with 5% filter, but need to check they exist first
+length(senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.neut$gene])
+length(senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.mono$gene])
+length(senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.cd4$gene])
+length(senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.cd8$gene])
+```
+
+```{r}
+pdf("output2026/260903_COVID_senescence.wk1.filt5perc.pdf", 
+    height = 4, width = 4)
+# DotPlot(
+#   wk1.neut,
+#   features = senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.neut$gene],
+#   assay = "RNA",
+#   group.by = "dead_or_alive", 
+#   # scale = FALSE, # average expression
+#   scale = TRUE, # more z score like
+#   cols = c("lightslateblue", "orange")
+# ) + coord_flip() +
+#   ggtitle("Neutrophils") +
+#   theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+#         axis.title.x = element_text(size = 12, face="bold"),
+#         plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.mono,
+  features = senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.mono$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("Monocytes") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.cd4,
+  features = senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.cd4$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("CD4+ T cells") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+
+DotPlot(
+  wk1.cd8,
+  features = senescence_genes1[senescence_genes1 %in% stats.wk1.5perc.02.cd8$gene],
+  assay = "RNA",
+  group.by = "dead_or_alive", 
+  # scale = FALSE, # average expression
+  scale = TRUE, # more z score like
+  cols = c("lightslateblue", "orange")
+) + coord_flip() +
+  ggtitle("CD8+ T cells") +
+  theme(axis.text.x = element_text(size = 12, face="bold", angle = 90),
+        axis.title.x = element_text(size = 12, face="bold"),
+        plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
+dev.off()
+```
+
+
+## Facet dotplots
+
+```{r}
+wk1.cd4 <- subset(my.seurat.PBMC.azi.wk1, monaco.broad == "CD4+ T cells")
+wk1.cd8 <- subset(my.seurat.PBMC.azi.wk1, monaco.broad == "CD8+ T cells")
+```
+
+
+```{r}
+
+## Split once (much faster than repeated subset())
+# seurat.list.wk1 <- SplitObject(my.seurat.PBMC.azi.wk1, split.by = "monaco.broad")
+seurat.list.wk1 <- list(wk1.cd4, wk1.cd8)
+names(seurat.list.wk1) <- c("CD4+ T cells", "CD8+ T cells")
+
+
+```
+
+```{r}
+## ---- 1. Function to build dot-plot data for one gene set ----
+build_geneset_data <- function(genes, celltypes, stats_df, seurat_list) {
+  dot.data <- list()
+  for (ct in celltypes) {
+    genes.keep <- stats_df$gene[stats_df$celltype == ct]
+    sig.genes  <- genes[genes %in% genes.keep]
+    if (length(sig.genes) == 0) next
+
+    p <- DotPlot(
+      seurat_list[[ct]],
+      features = sig.genes,
+      group.by = "dead_or_alive",
+      cols = c("lightslateblue", "orange")
+    )
+
+    missing <- setdiff(genes, p$data$features.plot)
+    if (length(missing) > 0) {
+      p$data <- bind_rows(
+        p$data,
+        expand.grid(features.plot = missing, id = unique(p$data$id)) %>%
+          mutate(avg.exp = NA, avg.exp.scaled = NA, pct.exp = NA)
+      )
+    }
+
+    p$data$features.plot <- factor(p$data$features.plot, levels = rev(genes))
+    p$data$pct.exp.log  <- log10(p$data$pct.exp)
+    dot.data[[ct]] <- p$data
+  }
+  dot.data
+}
+
+## ---- 2. Build data for the 3 gene sets ----
+## (swap in the correct stats df for each set if they differ)
+dot.data.exh <- build_geneset_data(exhaustion_genes1, celltypes, stats.wk1.02, seurat.list.wk1)
+dot.data.sen <- build_geneset_data(senescence_genes1, celltypes, stats.wk1.02, seurat.list.wk1)
+dot.data.apo <- build_geneset_data(apoptosis_genes1,  celltypes, stats.wk1.02, seurat.list.wk1)
+
+## ---- 3. Shared scales across ALL three gene sets ----
+all.data  <- bind_rows(c(dot.data.exh, dot.data.sen, dot.data.apo)) %>% as.data.frame()
+pct.lim   <- range(all.data$pct.exp, na.rm = TRUE)
+color.lim <- range(all.data$avg.exp.scaled, na.rm = TRUE)
+
+## ---- 4. Plotting function (shared scales enforced explicitly) ----
+make_dotplot <- function(df, ct, pct.lim, color.lim, show.y = TRUE) {
+  ggplot(df, aes(id, features.plot, size = pct.exp.log, color = avg.exp.scaled)) +
+    geom_point() +
+    scale_size_area(
+      max_size = 6,
+      limits = log10(pct.lim),
+      breaks = log10(c(1, 3, 5, 10, 20, 40, 60, 80, 100)),
+      labels = c(1, 3, 5, 10, 20, 40, 60, 80, 100),
+      name = "% expressed"
+    ) +
+    scale_color_gradient(
+      low = "lightslateblue", high = "orange", limits = color.lim
+    ) +
+    ggtitle(ct) +
+    theme(
+      axis.title = element_blank(),
+      axis.text.x = element_text(angle = 0, size = 7.2, face = "bold"),
+      axis.text.y = if (show.y) element_text(size = 9.5, face = "bold") else element_blank(),
+      axis.ticks.y = element_line(),
+      panel.grid = element_blank(),
+      panel.background = element_rect(fill = "white", color = NA),
+      plot.background  = element_rect(fill = "white", color = NA),
+      axis.line = element_line(color = "black", linewidth = 0.5),
+      legend.text = element_text(size = 9),
+      legend.title = element_text(size = 9),
+      legend.key.height = unit(0.4, "cm"),
+      plot.title = element_text(size = 10, face = "bold", hjust = 0.5)
+    )
+}
+
+## ---- 5. Assemble one horizontal "row" per gene set ----
+build_row <- function(dot.data.list, pct.lim, color.lim) {
+  cts <- names(dot.data.list)
+  plist <- vector("list", length(cts))
+  for (i in seq_along(cts)) {
+    plist[[i]] <- make_dotplot(
+      dot.data.list[[cts[i]]], cts[i], pct.lim, color.lim,
+      show.y = (i == 1)
+    )
+  }
+  wrap_plots(plist, nrow = 1)
+}
+
+exhaustion.row  <- build_row(dot.data.exh, pct.lim, color.lim)
+senescence.row  <- build_row(dot.data.sen, pct.lim, color.lim)
+apoptosis.row   <- build_row(dot.data.apo, pct.lim, color.lim)
+```
+
+```{r}
+## ---- 6. Final combined layout ----
+## exhaustion (top-left) / senescence (bottom-left) | apoptosis (right, full height)
+
+# For the left stack, if exhaustion/senescence have very different gene counts
+
+n.exh <- length(exhaustion_genes1)   # 6
+n.sen <- length(senescence_genes1)   # 4
+n.apo <- length(apoptosis_genes1)    # 67
+
+left.total   <- n.exh + n.sen        # 10
+spacer.units <- n.apo - left.total   # 57 -> makes left column's total "unit count" match apoptosis's
+
+left.stack <- exhaustion.row / senescence.row / plot_spacer() +
+  plot_layout(heights = c(n.exh, n.sen, spacer.units))
+
+final.plot <- (left.stack | apoptosis.row) +
+  plot_layout(guides = "collect", widths = c(1, 1))
+
+pdf("output2026/260930_COVID_wk1.exhaustion.senescence.apoptosis.log.sig02.facet.pdf", width = 8, height = 11)
+print(final.plot)
+dev.off()
+
+
+
+```
+
+
+
+# PBMC Week 2
+
+```{r}
+# just Week 2
+my.seurat.PBMC.azi.wk2 <- readRDS('output2026/260209_COVID_pbmc.week2.my.seurat.PBMC.azi.wk2.rds')
+
+
+my.seurat.PBMC.azi.wk2$dead_or_alive <- factor(my.seurat.PBMC.azi.wk2$dead_or_alive,
+                                               levels = c("Alive", "Dead"),
+                                               labels = c("Alive", "Deceased"))
+
+Idents(my.seurat.PBMC.azi.wk2) <- "dead_or_alive"
+```
+
+## UMAPs
+
+
+```{r}
+# make a UMAP with colors based on one grouping (like sample type, or dead/alive) and labels based on another (like celltype annotations)
+
+df.ctypes.wk2 <- cbind(
+  Embeddings(my.seurat.PBMC.azi.wk2, "umap.runharmony.pbmc"),
+  my.seurat.PBMC.azi.wk2@meta.data
+)
+
+# Centroids for labels
+label_pos2 <- df.ctypes.wk2 %>%
+  group_by(monaco.broad) %>%
+  summarize(
+    x = mean(umaprunharmonypbmc_1),
+    y = mean(umaprunharmonypbmc_2)
+  )
+
+# Define colors
+# colors <- my.cols
+
+```
+
+
+```{r}
+pdf("output2026/2609230_COVID_wk2.umaps.pdf", width = 18, height = 9)
+
+ggplot(df.ctypes.wk2, aes(x = umaprunharmonypbmc_1, y = umaprunharmonypbmc_2)) +
+  geom_point(aes(color = dead_or_alive,
+                 alpha = ifelse(dead_or_alive == "Deceased", 0.05, 0.1))) +
+  scale_alpha_identity() +
+  scale_color_manual(values = c("Dead" = "tomato", 
+                               "Alive" = "#776bcd",
+                              "Deceased" = "tomato")) +
+  geom_text_repel(data = label_pos2, aes(x = x, y = y, label = monaco.broad),
+            color = "black", fontface = "bold", size = 13) +
+  # ggtitle("PBMC: Week 2") +
+  labs(x = "UMAP_1", y = "UMAP_2") +
+  theme_classic() +
+  theme(
+    plot.title = element_text(size = 23, face = "bold"),
+    # legend.title = element_blank(),
+    # legend.text = element_text(size = 18),
+    legend.position = "none",
+    axis.text.x = element_text(size=18, face="bold"),
+    axis.text.y = element_text(size=18, face="bold"),
+    axis.title.x = element_text(size=26, face="bold"),
+    axis.title.y = element_text(size=26, face="bold")
+  )
+
+dev.off()
+```
+
+```{r}
+p_main2 <- ggplot(df.ctypes.wk2, aes(x = umaprunharmonypbmc_1, y = umaprunharmonypbmc_2)) +
+  ggrastr::rasterise(
+    geom_point(aes(color = dead_or_alive,
+                   alpha = ifelse(dead_or_alive == "Deceased", 0.04, 0.04))),
+    dpi = 300   # only the points get rasterized
+  ) +
+  scale_alpha_identity() +
+  scale_color_manual(values = c("Dead" = "tomato",
+                                 "Alive" = "cornflowerblue",
+                                 "Deceased" = "tomato")) +
+  geom_text_repel(data = label_pos2, aes(x = x, y = y, label = monaco.broad),
+                   color = "black", fontface = "bold", size = 13) +
+  labs(x = "UMAP_1", y = "UMAP_2") +
+  theme_classic() +
+  theme(
+    legend.position = "none",
+    axis.text.x = element_text(size = 18, face = "bold"),
+    axis.text.y = element_text(size = 18, face = "bold"),
+    axis.title.x = element_text(size = 26, face = "bold"),
+    axis.title.y = element_text(size = 26, face = "bold")
+  )
+
+# legend with larger symbols & text
+p_legend_src2 <- ggplot(df.ctypes.wk2,
+                        aes(x = umaprunharmonypbmc_1, y = umaprunharmonypbmc_2,
+                            color = dead_or_alive)) +
+  geom_point() +
+  scale_color_manual(values = c("Dead" = "tomato",
+                                 "Alive" = "cornflowerblue",
+                                 "Deceased" = "tomato")) +
+  guides(color = guide_legend(override.aes = list(size = 8, alpha = 1))) +
+  theme(
+    legend.title = element_blank(),
+    legend.text = element_text(size = 44, face = "bold"),
+    legend.key = element_blank(),
+    legend.key.size = unit(2, "cm")
+  )
+
+legend_grob2 <- cowplot::get_legend(p_legend_src2)
+
+# exact data coords
+final_plot2 <- p_main2 +
+  annotation_custom(legend_grob2, xmin = 5, xmax = 5, ymin = -11, ymax = -11)
+
+pdf("output2026/261001_COVID_wk2.umaps.pdf", width = 18, height = 9)
+print(final_plot2)
+dev.off()
+```
+
+
+## Genes
+
+```{r}
+# ---------------------------
+# 1. Get KEGG apoptosis genes
+# ---------------------------
+# apoptosis_genes <- c("AIFM1","AKT1","AKT2","AKT3","APAF1","ATM","BAD","BAX","BCL2","BCL2L1","BID","BIRC2","BIRC3","CAPN1","CAPN2","CASP10","CASP3","CASP6","CASP7","CASP8","CASP9","CFLAR","CHUK","CSF2RB","CYCS","DFFA","DFFB","ENDOG","FADD","FAS","FASLG","IKBKB","IKBKG","IL1A","IL1B","IL1R1","IL1RAP","IL3","IL3RA","IRAK1","IRAK2","IRAK3","IRAK4","MAP3K14","MYD88","NFKB1","NFKB2","NFKBIA","NTRK1","PIK3CA","PIK3CB","PIK3CD","PIK3CG","PIK3R1","PIK3R2","PIK3R3","PIK3R5","PPP3CA","PPP3CB","PPP3CC","PPP3R1","PPP3R2","PRKACA","PRKACB","PRKACG","PRKAR1A","PRKAR1B","PRKAR2A","PRKAR2B","RELA","RIPK1","TNF","TNFRSF10A","TNFRSF10B","TNFRSF10C","TNFRSF10D","TNFRSF1A","TNFSF10","TP53","TRADD","TRAF2")
+
+# ---------------------------
+# 2. Define other gene sets
+# ---------------------------
+# exhaustion_genes <- c("SARM1"," GPR34"," NLRP12"," NLRC5"," m6A"," IL10","PDCD1","SIRT3","PPARGC1A","HAVCR2","LAG3","TIGIT","TOX","CTLA4")
+# senescence_genes <- c("CDKN2A"," CDKN1A"," GLB1"," ZFP36"," IL1A"," IL6"," CXCL12"," MMP9"," CD38"," RB1"," PROM2"," MLF1"," SOCS1"," CDC6"," SIRT1"," SIRT3"," SIRT6","CX3CR1","PRKAA1/2","CDKN1A","TP53")
+
+
+Idents(my.seurat.PBMC.azi.wk2) <- "dead_or_alive"
+
+# ---------------------------
+# 5. Filter genes that exist
+# ---------------------------
+apoptosis_genes2   <- apoptosis_genes[apoptosis_genes %in% rownames(my.seurat.PBMC.azi.wk2)]
+exhaustion_genes2  <- exhaustion_genes[exhaustion_genes %in% rownames(my.seurat.PBMC.azi.wk2)]
+senescence_genes2  <- senescence_genes[senescence_genes %in% rownames(my.seurat.PBMC.azi.wk2)]
+```
+
+
+## Filter low expressed genes
+
+Check for filters
+
+```{r}
+counts2 <- GetAssayData(my.seurat.PBMC.azi.wk2, layer="counts", assay="RNA")   
+genes.percent.expression2 <- rowMeans(counts>0 )*100   
+hist(genes.percent.expression2, breaks = 60)
+```
+
+
+```{r}
+genes.filter2 <- names(genes.percent.expression2[genes.percent.expression2>=5])  #select genes expressed in at least 1% of cells
+# counts.sub <- counts[genes.filter,]
+# filt.seurat.PBMC.azi.wk1 <- CreateSeuratObject(counts=counts.sub)
+```
+
+
+
+## ID significance
+
+```{r}
+
+all_genes2 <- unique(c(exhaustion_genes2, senescence_genes2, apoptosis_genes2))
+all_genes2 <- all_genes2[all_genes2 %in% genes.filter2]
+
+
+# ---------------------------
+# 4. Create long dataframe for stats
+# ---------------------------
+df_list2 <- lapply(all_genes2, function(g) {
+  data.frame(
+    gene = g,
+    celltype = my.seurat.PBMC.azi.wk2$monaco.broad,
+    expr = FetchData(my.seurat.PBMC.azi.wk2, vars = g, layer = "data")[,1],
+    group = my.seurat.PBMC.azi.wk2$dead_or_alive
+  )
+})
+
+df2 <- do.call(rbind, df_list2)
+```
+
+```{r}
+# ---------------------------
+# 5. Compute p-values (Wilcoxon test per gene)
+# ---------------------------
+
+
+stats.wk2 <- df2 %>%
+  group_by(gene, celltype) %>%
+  summarise(
+    p = wilcox.test(expr[group == "Deceased"],
+                    expr[group == "Alive"])$p.value,
+    .groups = "drop"
+  ) %>%
+  mutate(
+    p.adj = p.adjust(p, method = "BH"),
+    group1 = "Deceased",
+    group2 = "Alive",
+    p_label = paste0("p.adj = ", signif(p.adj, 3))
+  )
+
+stats.wk2 <- stats.wk2[!is.nan(stats.wk2$p),] # some NaN pvals, probably not enough cells/samples
+```
+
+```{r}
+write.csv(stats.wk2, "output2026/260903_COVID_pbmc.wk2.dotplot.stats.filt5perc.csv")
+```
+
+## Genes signif and in 5%
+
+```{r}
+stats.wk2 <- read.csv("output2026/260903_COVID_pbmc.wk2.dotplot.stats.filt5perc.csv")
+```
+
+
+```{r}
+# just a list of the 4 cell types we want
+celltypes <- c("CD4+ T cells", "CD8+ T cells")
+```
+
+
+```{r}
+stats.wk2.02 <- stats.wk2[stats.wk2$p.adj < 0.2 &
+                            stats.wk2$celltype %in% celltypes,]
+# table(stats.wk2.02$gene, stats.wk2.02$celltype, useNA = "ifany")
+stats.wk2.02.df <- stats.wk2.02 %>% group_by(celltype) %>% summarise(FDR_0.2=n())
+stats.wk2.02.df
+```
+
+
+```{r}
+apoptosis_genes2 <- (apoptosis_genes2[apoptosis_genes2 %in% stats.wk2.02$gene]) 
+exhaustion_genes2 <- (exhaustion_genes2[exhaustion_genes2 %in% stats.wk2.02$gene])
+senescence_genes2 <- (senescence_genes2[senescence_genes2 %in% stats.wk2.02$gene])
+```
+
+
+## Facet dotplots
+
+```{r}
+wk2.cd4 <- subset(my.seurat.PBMC.azi.wk2, monaco.broad == "CD4+ T cells")
+wk2.cd8 <- subset(my.seurat.PBMC.azi.wk2, monaco.broad == "CD8+ T cells")
+```
+
+```{r}
+
+## Split once (much faster than repeated subset())
+# seurat.list.wk1 <- SplitObject(my.seurat.PBMC.azi.wk1, split.by = "monaco.broad")
+seurat.list.wk2 <- list(wk2.cd4, wk2.cd8)
+names(seurat.list.wk2) <- c("CD4+ T cells", "CD8+ T cells")
+
+
+# Neutrophils, Monocytes, Basophils, Dendritic cells, Progenitors, CD4+ T cells, CD8+ T cells, NK cells, T cells, B cells
+
+```
+
+
+```{r}
+## ---- 1. Function to build dot-plot data for one gene set ----
+build_geneset_data <- function(genes, celltypes, stats_df, seurat_list) {
+  dot.data <- list()
+  for (ct in celltypes) {
+    genes.keep <- stats_df$gene[stats_df$celltype == ct]
+    sig.genes  <- genes[genes %in% genes.keep]
+    if (length(sig.genes) == 0) next
+
+    p <- DotPlot(
+      seurat_list[[ct]],
+      features = sig.genes,
+      group.by = "dead_or_alive",
+      cols = c("lightslateblue", "orange")
+    )
+
+    missing <- setdiff(genes, p$data$features.plot)
+    if (length(missing) > 0) {
+      p$data <- bind_rows(
+        p$data,
+        expand.grid(features.plot = missing, id = unique(p$data$id)) %>%
+          mutate(avg.exp = NA, avg.exp.scaled = NA, pct.exp = NA)
+      )
+    }
+
+    p$data$features.plot <- factor(p$data$features.plot, levels = rev(genes))
+    p$data$pct.exp.log  <- log10(p$data$pct.exp)
+    dot.data[[ct]] <- p$data
+  }
+  dot.data
+}
+
+## ---- 2. Build data for the 3 gene sets ----
+## (swap in the correct stats df for each set if they differ)
+dot.data.exh <- build_geneset_data(exhaustion_genes2, celltypes, stats.wk2.02, seurat.list.wk2)
+dot.data.sen <- build_geneset_data(senescence_genes2, celltypes, stats.wk2.02, seurat.list.wk2)
+dot.data.apo <- build_geneset_data(apoptosis_genes2,  celltypes, stats.wk2.02, seurat.list.wk2)
+
+## ---- 3. Shared scales across ALL three gene sets ----
+all.data  <- bind_rows(c(dot.data.exh, dot.data.sen, dot.data.apo)) %>% as.data.frame()
+pct.lim   <- range(all.data$pct.exp, na.rm = TRUE)
+color.lim <- range(all.data$avg.exp.scaled, na.rm = TRUE)
+
+## ---- 4. Plotting function (shared scales enforced explicitly) ----
+make_dotplot <- function(df, ct, pct.lim, color.lim, show.y = TRUE) {
+  ggplot(df, aes(id, features.plot, size = pct.exp.log, color = avg.exp.scaled)) +
+    geom_point() +
+    scale_size_area(
+      max_size = 6,
+      limits = log10(pct.lim),
+      breaks = log10(c(1, 3, 5, 10, 20, 40, 60, 80, 100)),
+      labels = c(1, 3, 5, 10, 20, 40, 60, 80, 100),
+      name = "% expressed"
+    ) +
+    scale_color_gradient(
+      low = "lightslateblue", high = "orange", limits = color.lim
+    ) +
+    ggtitle(ct) +
+    theme(
+      axis.title = element_blank(),
+      axis.text.x = element_text(angle = 0, size = 7.2, face = "bold"),
+      axis.text.y = if (show.y) element_text(size = 9.5, face = "bold") else element_blank(),
+      axis.ticks.y = element_line(),
+      panel.grid = element_blank(),
+      panel.background = element_rect(fill = "white", color = NA),
+      plot.background  = element_rect(fill = "white", color = NA),
+      axis.line = element_line(color = "black", linewidth = 0.5),
+      legend.text = element_text(size = 9),
+      legend.title = element_text(size = 9),
+      legend.key.height = unit(0.4, "cm"),
+      plot.title = element_text(size = 10, face = "bold", hjust = 0.5)
+    )
+}
+
+## ---- 5. Assemble one horizontal "row" per gene set ----
+build_row <- function(dot.data.list, pct.lim, color.lim) {
+  cts <- names(dot.data.list)
+  plist <- vector("list", length(cts))
+  for (i in seq_along(cts)) {
+    plist[[i]] <- make_dotplot(
+      dot.data.list[[cts[i]]], cts[i], pct.lim, color.lim,
+      show.y = (i == 1)
+    )
+  }
+  wrap_plots(plist, nrow = 1)
+}
+
+exhaustion.row  <- build_row(dot.data.exh, pct.lim, color.lim)
+senescence.row  <- build_row(dot.data.sen, pct.lim, color.lim)
+apoptosis.row   <- build_row(dot.data.apo, pct.lim, color.lim)
+```
+
+```{r}
+## ---- 6. Final combined layout ----
+## exhaustion (top-left) / senescence (bottom-left) | apoptosis (right, full height)
+
+# For the left stack, if exhaustion/senescence have very different gene counts
+
+n.exh <- length(exhaustion_genes2)   # 6
+n.sen <- length(senescence_genes2)   # 4
+n.apo <- length(apoptosis_genes2)    # 67
+
+left.total   <- n.exh + n.sen        # 10
+spacer.units <- n.apo - left.total   # 57 -> makes left column's total "unit count" match apoptosis's
+
+left.stack <- exhaustion.row / senescence.row / plot_spacer() +
+  plot_layout(heights = c(n.exh, n.sen, spacer.units))
+
+final.plot2 <- (left.stack | apoptosis.row) +
+  plot_layout(guides = "collect", widths = c(1, 1))
+
+pdf("output2026/260930_COVID_wk2.exhaustion.senescence.apoptosis.log.sig02.facet.pdf", width = 8, height = 11)
+print(final.plot2)
+dev.off()
+
+
+
+```
+
